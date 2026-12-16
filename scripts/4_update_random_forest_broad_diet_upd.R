@@ -13,10 +13,15 @@ library(data.table)
 library(dplyr)
 library(ordinal)
 library(emmeans)
+library(readxl)
 
 # set working directory
-project_root <- normalizePath(getwd(), mustWork = TRUE)
+root_env <- Sys.getenv("DEVFISH_ROOT", unset = "")
+if (!nzchar(root_env)) root_env <- getwd()
+project_root <- normalizePath(root_env, mustWork = TRUE)
 setwd(project_root)
+source(file.path(project_root, "scripts", "pipeline_config.R"))
+dir.create(pipeline$figure_dir, recursive = TRUE, showWarnings = FALSE)
 
 # function to source script into temporary environment
 source_into_env <- function(file) {
@@ -28,8 +33,8 @@ source_into_env <- function(file) {
 }
 
 # run all 3 *immediately after*, so rm() does not delete function
-out1 <- source_into_env(file.path(project_root, "scripts", "1_combine and tidy modern interactions.R"))
-out3 <- source_into_env(file.path(project_root, "scripts", "3_tidy and combine modern and Devonian trait data.R"))
+out1 <- source_into_env(file.path(project_root, "scripts", "1_combine and tidy modern interactions_upd.R"))
+out3 <- source_into_env(file.path(project_root, "scripts", "3_tidy and combine modern and Devonian trait data_upd.R"))
 
 # Pull traits out of each environment and tidy
 ints <- out1$ints
@@ -142,7 +147,7 @@ rf_model <- ranger(
   probability = TRUE,         # if class probabilities
   importance = "impurity",    # or "permutation" for more accurate variable importance
   num.trees = 500,
-  num.threads = parallel::detectCores()
+  num.threads = pipeline$threads
 )
 
 preds <- predict(rf_model, data = data.frame(interact = response, predictors)) # predictions on data on which model trained (not cross validation)
@@ -162,13 +167,13 @@ n_features <- rf_model$num.independent.variables
 
 # compare to performance if only use unique consumer-resource combinations in testing data
 set.seed(987)
-sing <- spSP_single(all, 20, 0.7)
+sing <- spSP_single(all, pipeline$rf_repeats, 0.7)
 singT <- rf_SPlist(sing, "impurity", 600, 3, 10, FALSE, 0.8, 0.6) 
 mean(singT)
 
 # compare to performance if only use unique consumer-resource combinations in training and testing data
 set.seed(528)
-sing2 <- spSP_2single(all, 20, 0.7)
+sing2 <- spSP_2single(all, pipeline$rf_repeats, 0.7)
 sing2T <- rf_SPlist(sing2, "impurity", 600, 3, 10, FALSE, 0.8, 0.6) 
 mean(sing2T)
 
@@ -198,18 +203,16 @@ data.frame(table(ch$pred,ch$obs,ch$grp)) # Got more right than wrong in all cate
 
 ## optimise with no species-resource duplicates and no case weights ##
 hyper_grid4 <- expand.grid(
-  mtry = floor(n_features * c(.4,.5, .6,.7,.8)),
-  min.node.size = c(1, 3, 5, 10, 20), 
+  mtry = floor(n_features * c(.4, .7)),
+  min.node.size = c(1, 10), 
   replace = c(TRUE, FALSE),                               
-  sample.fraction = c(0.5,.63,.8,1), #c(.63, .8, 1),  
-  num.trees = c(200,400,600, 800),
-  ALPHA = seq(0.3,0.7,0.1)
+  sample.fraction = c(.63, .8),
+  num.trees = c(400, 800),
+  ALPHA = c(0.5, 0.7)
 )
 
-hyper_grid4$mean_TSS <- NA_real_
-
-for (i in seq_len(nrow(hyper_grid4))) {
-  hyper_grid4$mean_TSS[i] <- rf_SPlist(
+hyper_grid4$mean_TSS <- unlist(parallel::mclapply(seq_len(nrow(hyper_grid4)), function(i) {
+  rf_SPlist(
     rwSP           = sing2,
     importance     = "impurity",
     num.trees      = hyper_grid4$num.trees[i],
@@ -219,8 +222,7 @@ for (i in seq_len(nrow(hyper_grid4))) {
     sample.fraction= hyper_grid4$sample.fraction[i],
     ALPHA          = hyper_grid4$ALPHA[i]
   )
-  print(i)
-}
+}, mc.cores = pipeline$grid_workers))
 
 hyper_grid4[which.max(hyper_grid4$mean_TSS), ]
 
@@ -230,23 +232,20 @@ mean(unlist(sing3T)) #TSS ~0.46
 
 ## as above but with case weights so each resource group equally consumed in training data ##
 # create list of lists; list within list has 3 objects: train, test, weights
-singW <- spSP_2singleW(all, 5, 0.7)
+singW <- spSP_2singleW(all, pipeline$rf_repeats, 0.7)
 
 # new hypergrid to search
 hyper_grid5 <- expand.grid(
-  mtry = floor(n_features * c(.2,.3,.4,.5, .6)),
-  min.node.size = c(1, 3, 5, 10), 
+  mtry = floor(n_features * c(.3, .5)),
+  min.node.size = c(1, 5), 
   replace = c(TRUE, FALSE),                               
-  sample.fraction = c(.63,.8,1), #c(.63, .8, 1),  
-  num.trees = c(200,400,600, 800),
-  ALPHA = seq(0.3,0.8,0.1)
+  sample.fraction = c(.63, .8),
+  num.trees = c(400, 800),
+  ALPHA = c(0.5, 0.7)
 )
 
-hyper_grid5$mean_TSS <- NA_real_
-
-# run
-for (i in seq_len(nrow(hyper_grid5))) {
-  hyper_grid5$mean_TSS[i] <- rf_w(
+hyper_grid5$mean_TSS <- unlist(parallel::mclapply(seq_len(nrow(hyper_grid5)), function(i) {
+  rf_w(
     rwSP           = singW,
     importance     = "impurity",
     num.trees      = hyper_grid5$num.trees[i],
@@ -256,20 +255,19 @@ for (i in seq_len(nrow(hyper_grid5))) {
     sample.fraction= hyper_grid5$sample.fraction[i],
     ALPHA          = hyper_grid5$ALPHA[i]
   )
-  print(i)
-}
+}, mc.cores = pipeline$grid_workers))
 
 hyper_grid5[which.max(hyper_grid5$mean_TSS), ]
 
 # 
 set.seed(8)
-singW <- spSP_2singleW(all, 20, 0.7)
+singW <- spSP_2singleW(all, pipeline$rf_repeats, 0.7)
 singWrep <- rf_wTab(singW, "impurity", 600, 3, 1, FALSE, 1, 0.5) # rwSP, importance, num.trees, mtry, min.node.size, replace, sample.fraction, ALPHA
 mean(singWrep[[1]])
 
 # combined tables
-tabs_added <- Reduce(`+`, singWrep[[2]][1:20])
-tabs_mean <- tabs_added/20
+tabs_added <- Reduce(`+`, singWrep[[2]][seq_len(pipeline$rf_repeats)])
+tabs_mean <- tabs_added/pipeline$rf_repeats
 
 # calculate TSS for each subtable
 print(paste("detritus" ,TSS(tabs_mean[, , "detritus"]), sep = " : "))
@@ -280,26 +278,23 @@ print(paste("vertebrates" ,TSS(tabs_mean[, , "vertebrates"]), sep = " : "))
 
 ## include duplicates with weighting in training data, but only unique combinations in testing data
 set.seed(8)
-dubsing <- dubsingWE(all, 20, 0.7) # use dubsingW or dubsingWE, depending on how to weight
+dubsing <- dubsingWE(all, pipeline$rf_repeats, 0.7) # use dubsingW or dubsingWE, depending on how to weight
 dubsingRF <- rf_wTab(dubsing, "impurity", 600, 3, 1, FALSE, 1, 0.5)
 mean(dubsingRF[[1]]) #TSS ~0.48
 
 # hyper grid search
 # new hypergrid to search
 hyper_grid6 <- expand.grid(
-  mtry = floor(n_features * c(.2,.3,.4,.5)),
-  min.node.size = c(1, 3, 6, 10), 
+  mtry = floor(n_features * c(.3, .5)),
+  min.node.size = c(1, 6), 
   replace = c(TRUE, FALSE),                               
-  sample.fraction = c(.63,.8,.9,1), #c(.63, .8, 1),  
-  num.trees = c(400,600, 800),
-  ALPHA = seq(0.3,0.7,0.1)
+  sample.fraction = c(.63, .8),
+  num.trees = c(400, 800),
+  ALPHA = c(0.5, 0.7)
 )
 
-hyper_grid6$mean_TSS <- NA_real_
-
-# run
-for (i in seq_len(nrow(hyper_grid6))) {
-  hyper_grid6$mean_TSS[i] <- rf_w(
+hyper_grid6$mean_TSS <- unlist(parallel::mclapply(seq_len(nrow(hyper_grid6)), function(i) {
+  rf_w(
     rwSP           = dubsing,
     importance     = "impurity",
     num.trees      = hyper_grid6$num.trees[i],
@@ -309,23 +304,22 @@ for (i in seq_len(nrow(hyper_grid6))) {
     sample.fraction= hyper_grid6$sample.fraction[i],
     ALPHA          = hyper_grid6$ALPHA[i]
   )
-  print(i)
-}
+}, mc.cores = pipeline$grid_workers))
 
 set.seed(9)
-dubsingW1 <- dubsingW(all, 20, 0.7)
+dubsingW1 <- dubsingW(all, pipeline$rf_repeats, 0.7)
 dubsingRFw <- rf_wTab(dubsingW1, "impurity", 800, 3, 3, FALSE, 0.8, 0.5)
 mean(dubsingRFw[[1]]) #TSS ~0.47
 
 set.seed(11)
-dubsing <- dubsingWE(all, 20, 0.7)
+dubsing <- dubsingWE(all, pipeline$rf_repeats, 0.7)
 dubsingRF <- rf_wTab(dubsing, "impurity", 800, 3, 3, FALSE, 0.8, 0.5)
 mean(dubsingRF[[1]]) #TSS ~0.48
 
 # check performance by resource type
 # combine tables
-tabs_added <- Reduce(`+`, dubsingRF[[2]][1:20])
-tabs_mean <- tabs_added/20
+tabs_added <- Reduce(`+`, dubsingRF[[2]][seq_len(pipeline$rf_repeats)])
+tabs_mean <- tabs_added/pipeline$rf_repeats
 
 # calculate TSS for each subtable
 print(paste("detritus" ,TSS(tabs_mean[, , "detritus"]), sep = " : "))
@@ -344,7 +338,7 @@ modRF <- ranger(
       data            = allMod[[1]][[1]],
       probability     = TRUE,
       importance      = "impurity",
-      num.trees       = 800,
+      num.trees         = 800,
       mtry            = 3,
       min.node.size   = 3,
       replace         = FALSE,
@@ -352,7 +346,8 @@ modRF <- ranger(
       verbose         = FALSE,
       seed            = 123,
       respect.unordered.factors = 'order',
-      case.weights    = allMod[[1]][[3]]
+      case.weights    = allMod[[1]][[3]],
+      num.threads     = pipeline$threads
       )
     
 # Devonian data and fix names
@@ -552,21 +547,8 @@ res_sp$TSS
 res_test <- do.call(rbind, res_sp$predictions)
 
 # identify species that currently have all 0 predictions
-species_all_zero <- res_test %>%
-  group_by(consumer) %>%
-  summarise(all_zero = all(pred == 0), .groups = "drop") %>%
-  filter(all_zero) %>%
-  pull(consumer)
-
-# for those species, set pred = 1 at the max prob_pos
-res_test_adjusted <- res_test %>%
-  group_by(consumer) %>%
-  mutate(pred = if_else(
-    consumer %in% species_all_zero & prob_pos == max(prob_pos),
-    1, pred
-  )) %>%
-  ungroup()
-res_test <- res_test_adjusted
+# Keep the held-out predictions unchanged. A post-hoc all-zero adjustment
+# would invalidate the held-out performance estimate and bias diet breadth.
 res_test <- res_test[, c("consumer", "resource_group", "interact", "pred")] # includes duplicate records for species in > 1 community
 perf_tab <- table(Predicted = res_test$pred, Actual = res_test$interact)
 TSS(perf_tab) # TSS = 0.5
@@ -604,7 +586,7 @@ barplot(yvals2,
         xlab = "# food groups consumed", 
         ylab = "prop. fish spp.", 
         main = "",
-        ylim = c(0, max(yvals)*1.1)   
+        ylim = c(0, max(yvals2)*1.1)   
 )
 
 abline(h = 0, lwd = 2) 
@@ -776,7 +758,7 @@ perm_climate <- perm_lm_fl(
   full_formula    = mean_breadth ~ time + habitat + climate,
   reduced_formula = mean_breadth ~ time + habitat,
   data = obsagg,
-  n_perm = 10000
+  n_perm = pipeline$permutation_repeats
 )
 paste("F = ", perm_climate$F_obs,"; p = ", perm_climate$p_perm, sep = "") 
 
@@ -786,7 +768,7 @@ perm_time <- perm_lm_fl(
   full_formula    = mean_breadth ~ time + habitat + climate,
   reduced_formula = mean_breadth ~ habitat + climate,
   data = obsagg,
-  n_perm = 10000
+  n_perm = pipeline$permutation_repeats
 )
 paste("F = ", perm_time$F_obs,"; p = ", perm_time$p_perm, sep = "") 
 
@@ -796,7 +778,7 @@ perm_habitat <- perm_lm_fl(
   full_formula    = mean_breadth ~ time + habitat + climate,
   reduced_formula = mean_breadth ~ time + climate,
   data = obsagg,
-  n_perm = 10000
+  n_perm = pipeline$permutation_repeats
 )
 paste("F = ", perm_habitat$F_obs,"; p = ", perm_habitat$p_perm, sep = "") 
 
@@ -807,7 +789,7 @@ perm_climate <- perm_lm_fl(
   full_formula    = mean_breadth ~ time + habitat + climate,
   reduced_formula = mean_breadth ~ time + habitat,
   data = pragg,
-  n_perm = 10000
+  n_perm = pipeline$permutation_repeats
 )
 paste("F = ", perm_climate$F_obs,"; p = ", perm_climate$p_perm, sep = "") 
 
@@ -820,7 +802,7 @@ perm_time <- perm_lm_fl(
   full_formula    = mean_breadth ~ time + habitat + climate,
   reduced_formula = mean_breadth ~ habitat + climate,
   data = pragg,
-  n_perm = 10000
+  n_perm = pipeline$permutation_repeats
 )
 paste("F = ", perm_time$F_obs,"; p = ", perm_time$p_perm, sep = "") 
 
@@ -830,7 +812,7 @@ perm_habitat <- perm_lm_fl(
   full_formula    = mean_breadth ~ time + habitat + climate,
   reduced_formula = mean_breadth ~ time + climate,
   data = pragg,
-  n_perm = 10000
+  n_perm = pipeline$permutation_repeats
 )
 paste("F = ", perm_habitat$F_obs,"; p = ", perm_habitat$p_perm, sep = "") 
 

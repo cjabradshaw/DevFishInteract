@@ -38,6 +38,28 @@ Do not rename columns in the input files casually. The model scripts depend on n
 
 Run the stages from the repository root in this order.
 
+For a cache-aware run using the updated modelling and inference stages:
+
+```sh
+Rscript --vanilla scripts/run_pipeline.R
+```
+
+By default, stages with existing outputs are skipped. To force a complete
+rerun:
+
+```sh
+DEVFISH_FORCE=1 Rscript --vanilla scripts/run_pipeline.R
+```
+
+The original numbered scripts remain available for comparison. The runner
+uses portable preprocessing variants
+`1_combine and tidy modern interactions_upd.R`,
+`2_trait_imputation_upd.R`, and
+`3_tidy and combine modern and Devonian trait data_upd.R`, followed by
+`4_update_random_forest_broad_diet_upd.R`,
+`5_fit models to resource groups_upd.R`, and
+`6_Holm-adjusted p_upd.R` for the revised workflow.
+
 ### 1. combine and tidy modern interactions
 
 File: `scripts/1_combine and tidy modern interactions.R`
@@ -238,6 +260,25 @@ For interactive inspection instead of PDF output, omit the `pdf()`/`dev.off()` w
 When modifying plot code inside script 4, run the analysis through the point where the required object is created, then select only the plotting block and click **Run**. For example, the first diet-breadth plot uses `yvals`, the second uses `yvals2`, and the resource-group plots use `yvals3` and `yvals4`. The latter two are created during the same script run and are not currently saved as standalone RDS files.
 
 ## validation and troubleshooting
+
+Run the focused smoke tests from the repository root:
+
+```sh
+Rscript --vanilla tests/test_pipeline.R
+```
+
+The revised resource-group analysis writes:
+
+```text
+out/resource_group_design_diagnostics.csv
+out/resource_group_model_results.csv
+out/resource_group_model_results_holm.csv
+```
+
+The design diagnostics report empty time/habitat/climate cells and fixed-effect
+matrix rank before model results are interpreted. Resource-group inference now
+uses grouped binomial models (`cbind(k, n - k)`) rather than treating
+proportions with unequal denominators as ordinary least-squares responses.
 
 Check that a script parses without executing the analysis:
 

@@ -9,7 +9,10 @@ library(data.table)
 library(dplyr)
 
 # set wd
-setwd("~/Documents/GitHub/DevFishInteract/data/")
+root_env <- Sys.getenv("DEVFISH_ROOT", unset = "")
+if (!nzchar(root_env)) root_env <- getwd()
+project_root <- normalizePath(root_env, mustWork = TRUE)
+setwd(file.path(project_root, "data"))
 
 # read in files
 bm <- fread("modern_networks/Braco_Morto_Acima_interactions_added.csv",header =TRUE, select = 1:4)

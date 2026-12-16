@@ -1,2 +1,9 @@
 figs/*
 out/*
+scripts/legacy_scripts/*
+scripts/1_combine and tidy modern interactions.R
+scripts/2_trait_imputation.R
+scripts/3_tidy and combine modern and Devonian trait data.R
+scripts/4_update_random_forest_broad_diet.R
+scripts/5_fit models to resource groups.R
+scripts/6_Holm-adjusted p.R

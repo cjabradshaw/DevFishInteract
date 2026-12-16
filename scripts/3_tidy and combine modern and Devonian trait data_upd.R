@@ -8,14 +8,17 @@
 # restrict to only fish as consumers
 
 # set wd
-setwd("~/Documents/GitHub/DevFishInteract/")
+root_env <- Sys.getenv("DEVFISH_ROOT", unset = "")
+if (!nzchar(root_env)) root_env <- getwd()
+project_root <- normalizePath(root_env, mustWork = TRUE)
+setwd(project_root)
 
 # get interaction data for modern fish from 7 communities
-source("scripts/1_combine and tidy modern interactions.R")
+source(file.path(project_root, "scripts", "1_combine and tidy modern interactions_upd.R"))
 
 # get trait data for modern fish
 # Set folder path
-setwd("~/Documents/GitHub/DevFishInteract/data/traits/")
+setwd(file.path(project_root, "data", "traits"))
 
 # list all RDS files in folder
 rds_files <- list.files(pattern = "\\.[rR][dD][sS]$", full.names = TRUE)
@@ -51,8 +54,7 @@ traits2 <- as.data.frame(traits2)
 traits2 <- traits2[,c("Species","source_file")]
 names(traits2) <- c("Species", "community")
 
-setwd("~/Documents/GitHub/DevFishInteract/out")
-saveRDS(traits2, "species_site.rds")
+saveRDS(traits2, file.path(project_root, "out", "species_site.rds"))
                            
 
 ##########################
@@ -65,8 +67,7 @@ length(unique(traits$Species)) # some fish found in > 1 assemblage
 rownames(traits) <- NULL
 
 # get Devonian traits including imputed data
-setwd("~/Documents/GitHub/DevFishInteract/out")
-dev <- readRDS("Mig&GoImp.RDS")
+dev <- readRDS(file.path(project_root, "out", "Mig&GoImp.RDS"))
 
 # add time columns to both
 traits$time <- "modern"
@@ -238,8 +239,7 @@ traits$eye.position[traits$Species=="Bothriolepis canadensis"] <- "raised/top of
 table(traits$spiracle) # good
 table(traits$caudal.fin.shape) # need to fix some caudal fin shapes
 
-setwd("~/Documents/GitHub/DevFishInteract/")
-saveRDS(traits, "out/traits.rds")
+saveRDS(traits, file.path(project_root, "out", "traits.rds"))
 
 
 

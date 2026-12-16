@@ -11,7 +11,10 @@ library(tidyr)
 library(missForest)
 
 # set working directory
-setwd("~/Documents/GitHub/DevFishInteract/data/")
+root_env <- Sys.getenv("DEVFISH_ROOT", unset = "")
+if (!nzchar(root_env)) root_env <- getwd()
+project_root <- normalizePath(root_env, mustWork = TRUE)
+setwd(file.path(project_root, "data"))
 
 # read in trait & taxonomy data 
 traits <- read_excel("traits/Devonian_traits_and_taxonomy-with Canowindra_v1.xlsx")
@@ -204,5 +207,4 @@ data$taxon <- traits$taxon
 site <- traits[,names(traits)%in%c("taxon","site")]
 data <- merge(data,site,by="taxon",all.x=TRUE)
 
-setwd("~/Documents/GitHub/DevFishInteract/")
-saveRDS(data, "out/Mig&GoImp.RDS")
+saveRDS(data, file.path(project_root, "out", "Mig&GoImp.RDS"))
