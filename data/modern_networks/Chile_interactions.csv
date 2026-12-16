@@ -1,0 +1,1210 @@
+predator,prey,consumer_to_species?,resource_to_species?
+Acanthistius pictus,fish,YES,NO
+Acanthistius pictus,invertebrates,YES,NF
+Acanthistius pictus,Helcogrammoides cunninghami,YES,YES
+Acanthistius pictus,Hypsoblennius sordidus,YES,YES
+Acanthistius pictus,invertebrates,YES,NF
+Acanthistius pictus,invertebrates,YES,NF
+Acanthistius pictus,invertebrates,YES,NF
+Acanthistius pictus,invertebrates,YES,NF
+Acanthistius pictus,invertebrates,YES,NF
+Acanthistius pictus,invertebrates,YES,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plankton,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,plants/algae,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,plankton,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,plankton,NF,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,invertebrates,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+Aplodactylus punctatus,plants/algae,YES,NF
+invertebrates,detritus,NF,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,detritus,YES,NF
+Auchenionchus microcirrhis,Helcogrammoides cunninghami,YES,YES
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+Auchenionchus microcirrhis,invertebrates,YES,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+Bovichtus chilensis,invertebrates,YES,NF
+Bovichtus chilensis,invertebrates,YES,NF
+Bovichtus chilensis,invertebrates,YES,NF
+Bovichtus chilensis,invertebrates,YES,NF
+Bovichtus chilensis,invertebrates,YES,NF
+Bovichtus chilensis,invertebrates,YES,NF
+Bovichtus chilensis,invertebrates,YES,NF
+Bovichtus chilensis,invertebrates,YES,NF
+Bovichtus chilensis,invertebrates,YES,NF
+Bovichtus chilensis,invertebrates,YES,NF
+Bovichtus chilensis,invertebrates,YES,NF
+invertebrates,plankton,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,plants/algae,NF,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,Helcogrammoides cunninghami,YES,YES
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+Calliclinus geniguttatus,invertebrates,YES,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,detritus,NF,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,plants/algae,YES,NF
+Cheilodactylus variegatus,Helcogrammoides cunninghami,YES,YES
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,invertebrates,YES,NF
+Cheilodactylus variegatus,plankton,YES,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plankton,NF,NF
+Chromis crusma,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Chromis crusma,detritus,YES,NF
+Chromis crusma,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Chromis crusma,plankton,YES,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,plankton,NF,NF
+invertebrates,plants/algae,NF,NF
+Eptatretus polytrema,detritus,YES,NF
+Eptatretus polytrema,Eptatretus polytrema,YES,YES
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+vertebrates,Aplodactylus punctatus,NF,YES
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,Cheilodactylus variegatus,NF,YES
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,Genypterus chilensis,NF,YES
+vertebrates,Graus nigra,NF,YES
+vertebrates,Hemilutjanus macrophthalmos,NF,YES
+vertebrates,invertebrates,NF,NF
+vertebrates,Isacia conceptionis,NF,YES
+vertebrates,plants/algae,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,plants/algae,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,Paralabrax humeralis,NF,YES
+vertebrates,Paralichthys adspersus,NF,YES
+vertebrates,Paralichthys microps,NF,YES
+vertebrates,Pinguipes chilensis,NF,YES
+vertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,Sebastes oculatus,NF,YES
+vertebrates,Semicossyphus darwini,NF,YES
+vertebrates,Sicyases sanguineus,NF,YES
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,Hypsoblennius sordidus,NF,YES
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,detritus,NF,NF
+Genypterus chilensis,Aplodactylus punctatus,YES,YES
+Genypterus chilensis,Bovichtus chilensis,YES,YES
+Genypterus chilensis,Calliclinus geniguttatus,YES,YES
+Genypterus chilensis,Genypterus chilensis,YES,YES
+Genypterus chilensis,invertebrates,YES,NF
+Genypterus chilensis,invertebrates,YES,NF
+Genypterus chilensis,Pinguipes chilensis,YES,YES
+Genypterus chilensis,invertebrates,YES,NF
+Genypterus chilensis,invertebrates,YES,NF
+Genypterus chilensis,Schroederichthys chilensis,YES,YES
+Genypterus chilensis,Sebastes oculatus,YES,YES
+Genypterus chilensis,Sicyases sanguineus,YES,YES
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Girella laevifrons,plants/algae,YES,NF
+Girella laevifrons,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Girella laevifrons,plants/algae,YES,NF
+Girella laevifrons,plants/algae,YES,NF
+Girella laevifrons,plants/algae,YES,NF
+Girella laevifrons,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,plants/algae,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,plants/algae,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Girella laevifrons,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,plants/algae,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,plants/algae,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,Sicyases sanguineus,YES,YES
+Gobiesox marmoratus,invertebrates,YES,NF
+Gobiesox marmoratus,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,Auchenionchus microcirrhis,YES,YES
+Graus nigra,invertebrates,YES,NF
+Graus nigra,Bovichtus chilensis,YES,YES
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,Girella laevifrons,YES,YES
+Graus nigra,invertebrates,YES,NF
+Graus nigra,Isacia conceptionis,YES,YES
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,Scartichthys viridis,YES,YES
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Graus nigra,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,plankton,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+Helcogrammoides cunninghami,invertebrates,YES,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,Calliclinus geniguttatus,NF,YES
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+Hemilutjanus macrophthalmos,invertebrates,YES,NF
+Hemilutjanus macrophthalmos,invertebrates,YES,NF
+Hemilutjanus macrophthalmos,invertebrates,YES,NF
+Hemilutjanus macrophthalmos,invertebrates,YES,NF
+Hemilutjanus macrophthalmos,invertebrates,YES,NF
+Hemilutjanus macrophthalmos,plants/algae,YES,NF
+Hemilutjanus macrophthalmos,Helcogrammoides cunninghami,YES,YES
+Hemilutjanus macrophthalmos,invertebrates,YES,NF
+Hemilutjanus macrophthalmos,invertebrates,YES,NF
+Hemilutjanus macrophthalmos,Myxodes viridis,YES,NO
+Hemilutjanus macrophthalmos,invertebrates,YES,NF
+Hemilutjanus macrophthalmos,invertebrates,YES,NF
+Hemilutjanus macrophthalmos,invertebrates,YES,NF
+Hemilutjanus macrophthalmos,plankton,YES,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,Myxodes viridis,NF,NO
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,Sicyases sanguineus,NF,YES
+invertebrates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,plankton,NF,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Hypsoblennius sordidus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,plants/algae,YES,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,plants/algae,YES,NF
+Hypsoblennius sordidus,plants/algae,YES,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,invertebrates,YES,NF
+Hypsoblennius sordidus,plants/algae,YES,NF
+Hypsoblennius sordidus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Hypsoblennius sordidus,plants/algae,YES,NF
+Hypsoblennius sordidus,plankton,YES,NF
+Isacia conceptionis,invertebrates,YES,NF
+Isacia conceptionis,invertebrates,YES,NF
+Isacia conceptionis,invertebrates,YES,NF
+Isacia conceptionis,invertebrates,YES,NF
+Isacia conceptionis,invertebrates,YES,NF
+Isacia conceptionis,invertebrates,YES,NF
+Isacia conceptionis,invertebrates,YES,NF
+Isacia conceptionis,plants/algae,YES,NF
+Isacia conceptionis,plants/algae,YES,NF
+Isacia conceptionis,invertebrates,YES,NF
+Isacia conceptionis,invertebrates,YES,NF
+Isacia conceptionis,invertebrates,YES,NF
+Isacia conceptionis,plants/algae,YES,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plankton,NF,NF
+Labrisomus philippii,invertebrates,YES,NF
+Labrisomus philippii,invertebrates,YES,NF
+Labrisomus philippii,invertebrates,YES,NF
+Labrisomus philippii,invertebrates,YES,NF
+Labrisomus philippii,invertebrates,YES,NF
+Labrisomus philippii,invertebrates,YES,NF
+Labrisomus philippii,invertebrates,YES,NF
+Labrisomus philippii,invertebrates,YES,NF
+Labrisomus philippii,invertebrates,YES,NF
+Labrisomus philippii,invertebrates,YES,NF
+Labrisomus philippii,invertebrates,YES,NF
+invertebrates,detritus,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,Helcogrammoides cunninghami,NF,YES
+invertebrates,plants/algae,NF,NF
+invertebrates,Hypsoblennius sordidus,NF,YES
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,Bovichtus chilensis,NF,YES
+vertebrates,invertebrates,NF,NF
+vertebrates,plants/algae,NF,NF
+vertebrates,Genypterus chilensis,NF,YES
+vertebrates,Gobiesox marmoratus,NF,YES
+vertebrates,Graus nigra,NF,YES
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,Myxodes viridis,NF,YES
+vertebrates,Paralichthys adspersus,NF,YES
+vertebrates,Paralichthys microps,NF,YES
+vertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+vertebrates,Pinguipes chilensis,NF,YES
+vertebrates,invertebrates,NF,NF
+vertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+vertebrates,Scartichthys viridis,NF,YES
+vertebrates,Sicyases sanguineus,NF,YES
+vertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,Chromis crusma,NF,YES
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,Myxodes viridis,NF,NO
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plankton,NF,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,Myxodes viridis,NO,NO
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+Myxodes viridis,invertebrates,NO,NF
+invertebrates,detritus,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,plankton,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+Paralabrax humeralis,invertebrates,NF,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,Paralichthys adspersus,YES,YES
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,plants/algae,YES,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralabrax humeralis,invertebrates,YES,NF
+Paralichthys adspersus,invertebrates,YES,NF
+Paralichthys adspersus,invertebrates,YES,NF
+Paralichthys adspersus,invertebrates,YES,NF
+Paralichthys adspersus,invertebrates,YES,NF
+Paralichthys adspersus,invertebrates,YES,NF
+Paralichthys adspersus,invertebrates,YES,NF
+Paralichthys adspersus,Hemilutjanus macrophthalmos,YES,YES
+Paralichthys adspersus,invertebrates,YES,NF
+Paralichthys adspersus,Paralichthys adspersus,YES,YES
+Paralichthys adspersus,invertebrates,YES,NF
+Paralichthys adspersus,invertebrates,YES,NF
+Paralichthys adspersus,Scartichthys viridis,YES,YES
+Paralichthys adspersus,Sebastes oculatus,YES,YES
+Paralichthys adspersus,plankton,YES,NF
+Paralichthys microps,Isacia conceptionis,YES,YES
+Paralichthys microps,invertebrates,YES,NF
+Paralichthys microps,invertebrates,YES,NF
+Paralichthys microps,invertebrates,YES,NF
+Paralichthys microps,invertebrates,YES,NF
+Paralichthys microps,Scartichthys viridis,YES,YES
+Paralichthys microps,Sebastes oculatus,YES,YES
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,plankton,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,Chromis crusma,YES,YES
+Pinguipes chilensis,Helcogrammoides cunninghami,YES,YES
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,plankton,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,Sebastes oculatus,YES,YES
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,YES,NF
+Pinguipes chilensis,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,plankton,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,Chromis crusma,NF,YES
+invertebrates,detritus,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,Scartichthys viridis,NF,YES
+invertebrates,plants/algae,NF,NF
+Scartichthys viridis,invertebrates,YES,NF
+Scartichthys viridis,invertebrates,YES,NF
+Scartichthys viridis,invertebrates,YES,NF
+Scartichthys viridis,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,invertebrates,YES,NF
+Scartichthys viridis,invertebrates,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,invertebrates,YES,NF
+Scartichthys viridis,invertebrates,YES,NF
+Scartichthys viridis,plants/algae,YES,NF
+Scartichthys viridis,plankton,YES,NF
+Schroederichthys chilensis,plants/algae,YES,NF
+Schroederichthys chilensis,invertebrates,YES,NF
+Sebastes oculatus,invertebrates,YES,NF
+Sebastes oculatus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Sebastes oculatus,invertebrates,YES,NF
+Sebastes oculatus,plants/algae,YES,NF
+Sebastes oculatus,Helcogrammoides cunninghami,YES,YES
+Sebastes oculatus,invertebrates,YES,NF
+Sebastes oculatus,invertebrates,YES,NF
+Sebastes oculatus,invertebrates,YES,NF
+Sebastes oculatus,invertebrates,YES,NF
+Sebastes oculatus,invertebrates,YES,NF
+Sebastes oculatus,invertebrates,YES,NF
+Sebastes oculatus,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,plants/algae,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,invertebrates,YES,NF
+Semicossyphus darwini,plants/algae,YES,NF
+invertebrates,plankton,NF,NF
+invertebrates,plants/algae,NF,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,plants/algae,YES,NF
+Sicyases sanguineus,plants/algae,YES,NF
+Sicyases sanguineus,plants/algae,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,plants/algae,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,invertebrates,YES,NF
+Sicyases sanguineus,plants/algae,YES,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,Sicyases sanguineus,NF,YES
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,Helcogrammoides cunninghami,NF,YES
+invertebrates,invertebrates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,invertebrates,NF,NF

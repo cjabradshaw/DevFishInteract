@@ -1,0 +1,3415 @@
+predator,prey,consumer_to_species?,resource_to_species?
+Abudefduf saxatilis,Hyporhamphus unifasciatus,YES,YES
+Abudefduf saxatilis,invertebrates,YES,NF
+Abudefduf saxatilis,invertebrates,YES,NF
+Abudefduf saxatilis,invertebrates,YES,NF
+Abudefduf saxatilis,invertebrates,YES,NF
+Abudefduf saxatilis,invertebrates,YES,NF
+Abudefduf saxatilis,plankton,YES,NF
+Abudefduf saxatilis,plants/algae,YES,NF
+Abudefduf taurus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Abudefduf taurus,invertebrates,YES,NF
+Abudefduf taurus,invertebrates,YES,NF
+Abudefduf taurus,invertebrates,YES,NF
+Abudefduf taurus,invertebrates,YES,NF
+Abudefduf taurus,plants/algae,YES,NF
+Abudefduf taurus,plants/algae,YES,NF
+Acanthostracion polygonium,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Acanthostracion polygonium,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Acanthostracion polygonium,invertebrates,YES,NF
+Acanthostracion polygonium,invertebrates,YES,NF
+Acanthostracion polygonium,invertebrates,YES,NF
+Acanthostracion polygonium,plants/algae,YES,NF
+Acanthostracion quadricornis,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Acanthostracion quadricornis,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Acanthostracion quadricornis,invertebrates,YES,NF
+Acanthostracion quadricornis,invertebrates,YES,NF
+Acanthostracion quadricornis,invertebrates,YES,NF
+Acanthostracion quadricornis,invertebrates,YES,NF
+Acanthostracion quadricornis,invertebrates,YES,NF
+Acanthostracion quadricornis,invertebrates,YES,NF
+Acanthostracion quadricornis,invertebrates,YES,NF
+Acanthostracion quadricornis,invertebrates,YES,NF
+Acanthostracion quadricornis,plants/algae,YES,NF
+Acanthostracion quadricornis,plants/algae,YES,NF
+Acanthostracion quadricornis,detritus,YES,NF
+Acanthostracion quadricornis,gelatinous animals,YES,NF
+Acanthurus bahianus,detritus,YES,NF
+Acanthurus bahianus,plants/algae,YES,NF
+Acanthurus chirurgus,detritus,YES,NF
+Acanthurus chirurgus,invertebrates,YES,NF
+Acanthurus chirurgus,invertebrates,YES,NF
+Acanthurus chirurgus,plants/algae,YES,NF
+Acanthurus chirurgus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Acanthurus coeruleus,detritus,YES,NF
+Acanthurus coeruleus,invertebrates,YES,NF
+Acanthurus coeruleus,plants/algae,YES,NF
+Acanthurus coeruleus,plants/algae,YES,NF
+Acanthurus coeruleus,plankton,YES,NF
+Aetobatus narinari,Abudefduf saxatilis,YES,YES
+Aetobatus narinari,Abudefduf taurus,YES,YES
+Aetobatus narinari,Acanthurus bahianus,YES,YES
+Aetobatus narinari,Acanthurus chirurgus,YES,YES
+Aetobatus narinari,Acanthurus coeruleus,YES,YES
+Aetobatus narinari,Amblycirrhitus pinos,YES,YES
+Aetobatus narinari,Anchoa hepsetus,YES,YES
+Aetobatus narinari,Anisotremus virginicus,YES,YES
+Aetobatus narinari,Antennarius multiocellatus,YES,YES
+Aetobatus narinari,Antennarius striatus,YES,YES
+Aetobatus narinari,Apogon maculatus,YES,YES
+Aetobatus narinari,Atherinomorus stipes,YES,YES
+Aetobatus narinari,Aulostomus maculatus,YES,YES
+Aetobatus narinari,Azurina cyanea,YES,YES
+Aetobatus narinari,Azurina multilineata,YES,YES
+Aetobatus narinari,Bothus ocellatus,YES,YES
+Aetobatus narinari,Brachygenys chrysargyreum,YES,YES
+Aetobatus narinari,Cantherhines pullus,YES,YES
+Aetobatus narinari,Canthigaster rostrata,YES,YES
+Aetobatus narinari,Cephalopholis cruentata,YES,YES
+Aetobatus narinari,Cephalopholis fulva,YES,YES
+Aetobatus narinari,Chaetodon capistratus,YES,YES
+Aetobatus narinari,Chaetodon sedentarius,YES,YES
+Aetobatus narinari,Chaetodon striatus,YES,YES
+Aetobatus narinari,Clepticus parrae,YES,YES
+Aetobatus narinari,Decapterus punctatus,YES,YES
+Aetobatus narinari,Echidna catenata,YES,YES
+Aetobatus narinari,Eques lanceolatus,YES,YES
+Aetobatus narinari,Equetus punctatus,YES,YES
+Aetobatus narinari,Eucinostomus argenteus,YES,YES
+Aetobatus narinari,Gerres cinereus,YES,YES
+Aetobatus narinari,Gramma loreto,YES,YES
+Aetobatus narinari,Gramma melacara,YES,YES
+Aetobatus narinari,Gymnothorax vicinus,YES,YES
+Aetobatus narinari,Haemulon aurolineatum,YES,YES
+Aetobatus narinari,Haemulon carbonarium,YES,YES
+Aetobatus narinari,Haemulon flavolineatum,YES,YES
+Aetobatus narinari,Haemulon vittatum,YES,YES
+Aetobatus narinari,Halichoeres bivittatus,YES,YES
+Aetobatus narinari,Halichoeres garnoti,YES,YES
+Aetobatus narinari,Halichoeres maculipinna,YES,YES
+Aetobatus narinari,Halichoeres radiatus,YES,YES
+Aetobatus narinari,Harengula clupeola,YES,YES
+Aetobatus narinari,Harengula humeralis,YES,YES
+Aetobatus narinari,Hemiramphus balao,YES,YES
+Aetobatus narinari,Hemiramphus brasiliensis,YES,YES
+Aetobatus narinari,Heteroconger longissimus,YES,YES
+Aetobatus narinari,Holocentrus adscensionis,YES,YES
+Aetobatus narinari,Holocentrus rufus,YES,YES
+Aetobatus narinari,Hypoatherina harringtonensis,YES,YES
+Aetobatus narinari,Hypoplectrus aberrans,YES,YES
+Aetobatus narinari,Hypoplectrus chlorurus,YES,YES
+Aetobatus narinari,Hypoplectrus nigricans,YES,YES
+Aetobatus narinari,Hypoplectrus puella,YES,YES
+Aetobatus narinari,Hyporhamphus unifasciatus,YES,YES
+Aetobatus narinari,invertebrates,YES,NF
+Aetobatus narinari,invertebrates,YES,NF
+Aetobatus narinari,invertebrates,YES,NF
+Aetobatus narinari,invertebrates,YES,NF
+Aetobatus narinari,invertebrates,YES,NF
+Aetobatus narinari,invertebrates,YES,NF
+Aetobatus narinari,invertebrates,YES,NF
+Aetobatus narinari,invertebrates,YES,NF
+Aetobatus narinari,Labrisomus nuchipinnis,YES,YES
+Aetobatus narinari,Lutjanus mahogoni,YES,YES
+Aetobatus narinari,Melichthys niger,YES,YES
+Aetobatus narinari,Microspathodon chrysurus,YES,YES
+Aetobatus narinari,Monacanthus ciliatus,YES,YES
+Aetobatus narinari,Mugil curema,YES,YES
+Aetobatus narinari,Mulloidichthys martinicus,YES,YES
+Aetobatus narinari,Myrichthys breviceps,YES,YES
+Aetobatus narinari,Myrichthys ocellatus,YES,YES
+Aetobatus narinari,Myripristis jacobus,YES,YES
+Aetobatus narinari,Neoniphon marianus,YES,YES
+Aetobatus narinari,Neoniphon vexillarium,YES,YES
+Aetobatus narinari,Odontoscion dentex,YES,YES
+Aetobatus narinari,Oligoplites saurus,YES,YES
+Aetobatus narinari,Ophioblennius atlanticus,YES,YES
+Aetobatus narinari,Opisthonema oglinum,YES,YES
+Aetobatus narinari,Opistognathus aurifrons,YES,YES
+Aetobatus narinari,Opistognathus maxillosus,YES,YES
+Aetobatus narinari,Pareques acuminatus,YES,YES
+Aetobatus narinari,Pempheris schomburgkii,YES,YES
+Aetobatus narinari,Phaeoptyx conklini,YES,YES
+Aetobatus narinari,Platybelone argalus,YES,YES
+Aetobatus narinari,Priacanthus arenatus,YES,YES
+Aetobatus narinari,Prognathodes aculeatus,YES,YES
+Aetobatus narinari,Pseudupeneus maculatus,YES,YES
+Aetobatus narinari,Rypticus saponaceus,YES,YES
+Aetobatus narinari,Sargocentron coruscum,YES,YES
+Aetobatus narinari,Scartella cristata,YES,YES
+Aetobatus narinari,Scarus iseri,YES,YES
+Aetobatus narinari,Scorpaena grandicornis,YES,YES
+Aetobatus narinari,Scorpaenodes caribbaeus,YES,YES
+Aetobatus narinari,Serranus tigrinus,YES,YES
+Aetobatus narinari,Sparisoma aurofrenatum,YES,YES
+Aetobatus narinari,Sparisoma radians,YES,YES
+Aetobatus narinari,Sphoeroides spengleri,YES,YES
+Aetobatus narinari,Stegastes fuscus,YES,YES
+Aetobatus narinari,Stegastes leucostictus,YES,YES
+Aetobatus narinari,Stegastes planifrons,YES,YES
+Aetobatus narinari,Stegastes variabilis,YES,YES
+Aetobatus narinari,Strongylura timucu,YES,YES
+Aetobatus narinari,Synodus synodus,YES,YES
+Aetobatus narinari,Thalassoma bifasciatum,YES,YES
+Aetobatus narinari,Xyrichtys novacula,YES,YES
+Aetobatus narinari,Xyrichtys splendens,YES,YES
+Alphestes afer,Acanthurus bahianus,YES,YES
+Alphestes afer,Acanthurus chirurgus,YES,YES
+Alphestes afer,Acanthurus coeruleus,YES,YES
+Alphestes afer,Heteroconger longissimus,YES,YES
+Alphestes afer,invertebrates,YES,NF
+Alphestes afer,invertebrates,YES,NF
+Alphestes afer,invertebrates,YES,NF
+Aluterus schoepfii,invertebrates,YES,NF
+Aluterus schoepfii,invertebrates,YES,NF
+Aluterus schoepfii,plants/algae,YES,NF
+Aluterus schoepfii,gelatinous animals,YES,NF
+Aluterus scriptus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Aluterus scriptus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Aluterus scriptus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Aluterus scriptus,invertebrates,YES,NF
+Aluterus scriptus,invertebrates,YES,NF
+Aluterus scriptus,invertebrates,YES,NF
+Aluterus scriptus,invertebrates,YES,NF
+Aluterus scriptus,plants/algae,YES,NF
+Aluterus scriptus,plants/algae,YES,NF
+Aluterus scriptus,gelatinous animals,YES,NF
+Amblycirrhitus pinos,invertebrates,YES,NF
+Amblycirrhitus pinos,invertebrates,YES,NF
+Amblycirrhitus pinos,invertebrates,YES,NF
+Amblycirrhitus pinos,invertebrates,YES,NF
+Amblycirrhitus pinos,invertebrates,YES,NF
+Amblycirrhitus pinos,invertebrates,YES,NF
+Amblycirrhitus pinos,invertebrates,YES,NF
+Amblycirrhitus pinos,plankton,YES,NF
+Anchoa hepsetus,detritus,YES,NF
+Anchoa hepsetus,invertebrates,YES,NF
+Anchoa hepsetus,plankton,YES,NF
+Anchoa lyolepis,detritus,YES,NF
+Anchoa lyolepis,invertebrates,YES,NF
+Anchoa lyolepis,plankton,YES,NF
+Anisotremus surinamensis,invertebrates,YES,NF
+Anisotremus surinamensis,invertebrates,YES,NF
+Anisotremus surinamensis,invertebrates,YES,NF
+Anisotremus surinamensis,invertebrates,YES,NF
+Anisotremus surinamensis,invertebrates,YES,NF
+Anisotremus surinamensis,invertebrates,YES,NF
+Anisotremus surinamensis,invertebrates,YES,NF
+Anisotremus surinamensis,invertebrates,YES,NF
+Anisotremus surinamensis,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,invertebrates,YES,NF
+Anisotremus virginicus,plankton,YES,NF
+Antennarius multiocellatus,Haemulon carbonarium,YES,YES
+Antennarius multiocellatus,invertebrates,YES,NF
+Antennarius multiocellatus,invertebrates,YES,NF
+Antennarius striatus,Scorpaena inermis,YES,YES
+Apogon maculatus,invertebrates,YES,NF
+Apogon maculatus,invertebrates,YES,NF
+Apogon maculatus,invertebrates,YES,NF
+Apogon maculatus,invertebrates,YES,NF
+Apogon maculatus,invertebrates,YES,NF
+Apogon maculatus,invertebrates,YES,NF
+Apogon maculatus,plankton,YES,NF
+Archosargus rhomboidalis,invertebrates,YES,NF
+Archosargus rhomboidalis,invertebrates,YES,NF
+Archosargus rhomboidalis,invertebrates,YES,NF
+Archosargus rhomboidalis,invertebrates,YES,NF
+Archosargus rhomboidalis,invertebrates,YES,NF
+Archosargus rhomboidalis,invertebrates,YES,NF
+Archosargus rhomboidalis,plants/algae,YES,NF
+Archosargus rhomboidalis,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Atherinomorus stipes,invertebrates,YES,NF
+Atherinomorus stipes,invertebrates,YES,NF
+Atherinomorus stipes,plankton,YES,NF
+Atherinomorus stipes,plants/algae,YES,NF
+Aulostomus maculatus,Acanthurus bahianus,YES,YES
+Aulostomus maculatus,Acanthurus chirurgus,YES,YES
+Aulostomus maculatus,Acanthurus coeruleus,YES,YES
+Aulostomus maculatus,Anchoa hepsetus,YES,YES
+Aulostomus maculatus,Anchoa lyolepis,YES,YES
+Aulostomus maculatus,Apogon maculatus,YES,YES
+Aulostomus maculatus,Azurina cyanea,YES,YES
+Aulostomus maculatus,Coryphopterus glaucofraenum,YES,YES
+Aulostomus maculatus,Elacatinus evelynae,YES,YES
+Aulostomus maculatus,Entomacrodus nigricans,YES,YES
+Aulostomus maculatus,Gnatholepis thompsoni,YES,YES
+Aulostomus maculatus,Gobioclinus guppyi,YES,YES
+Aulostomus maculatus,Haemulon aurolineatum,YES,YES
+Aulostomus maculatus,Haemulon flavolineatum,YES,YES
+Aulostomus maculatus,Holocentrus rufus,YES,YES
+Aulostomus maculatus,invertebrates,YES,NF
+Aulostomus maculatus,Labrisomus nuchipinnis,YES,YES
+Aulostomus maculatus,Myripristis jacobus,YES,YES
+Aulostomus maculatus,Ophioblennius atlanticus,YES,YES
+Aulostomus maculatus,Parablennius marmoreus,YES,YES
+Aulostomus maculatus,Phaeoptyx conklini,YES,YES
+Aulostomus maculatus,Pseudupeneus maculatus,YES,YES
+Aulostomus maculatus,Sargocentron coruscum,YES,YES
+Aulostomus maculatus,Scartella cristata,YES,YES
+Aulostomus maculatus,Stegastes fuscus,YES,YES
+Aulostomus maculatus,Stegastes leucostictus,YES,YES
+Aulostomus maculatus,Stegastes planifrons,YES,YES
+Aulostomus maculatus,Stegastes variabilis,YES,YES
+Aulostomus maculatus,Thalassoma bifasciatum,YES,YES
+Azurina cyanea,invertebrates,YES,NF
+Azurina multilineata,invertebrates,YES,NF
+Azurina multilineata,plankton,YES,NF
+Azurina multilineata,gelatinous animals,YES,NF
+Balistes vetula,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,invertebrates,YES,NF
+Balistes vetula,plants/algae,YES,NF
+Balistes vetula,plants/algae,YES,NF
+Balistes vetula,plankton,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bodianus rufus,invertebrates,YES,NF
+Bothus lunatus,Anchoa hepsetus,YES,YES
+Bothus lunatus,Anchoa lyolepis,YES,YES
+Bothus lunatus,Hyporhamphus unifasciatus,YES,YES
+Bothus lunatus,invertebrates,YES,NF
+Bothus lunatus,invertebrates,YES,NF
+Bothus lunatus,Selar crumenophthalmus,YES,YES
+Bothus ocellatus,Coryphopterus glaucofraenum,YES,YES
+Bothus ocellatus,invertebrates,YES,NF
+Bothus ocellatus,invertebrates,YES,NF
+Bothus ocellatus,invertebrates,YES,NF
+Bothus ocellatus,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,invertebrates,YES,NF
+Brachygenys chrysargyreum,plankton,YES,NF
+Calamus bajonado,invertebrates,YES,NF
+Calamus bajonado,invertebrates,YES,NF
+Calamus bajonado,invertebrates,YES,NF
+Calamus bajonado,invertebrates,YES,NF
+Calamus bajonado,invertebrates,YES,NF
+Calamus bajonado,invertebrates,YES,NF
+Calamus calamus,invertebrates,YES,NF
+Calamus calamus,invertebrates,YES,NF
+Calamus calamus,invertebrates,YES,NF
+Calamus calamus,invertebrates,YES,NF
+Calamus calamus,invertebrates,YES,NF
+Calamus calamus,invertebrates,YES,NF
+Calamus calamus,invertebrates,YES,NF
+Calamus calamus,invertebrates,YES,NF
+Calamus calamus,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Calamus pennatula,invertebrates,YES,NF
+Cantherhines macrocerus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Cantherhines macrocerus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Cantherhines macrocerus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Cantherhines macrocerus,invertebrates,YES,NF
+Cantherhines macrocerus,plants/algae,YES,NF
+Cantherhines macrocerus,plants/algae,YES,NF
+Cantherhines pullus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Cantherhines pullus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Cantherhines pullus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Cantherhines pullus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Cantherhines pullus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Cantherhines pullus,detritus,YES,NF
+Cantherhines pullus,invertebrates,YES,NF
+Cantherhines pullus,invertebrates,YES,NF
+Cantherhines pullus,invertebrates,YES,NF
+Cantherhines pullus,invertebrates,YES,NF
+Cantherhines pullus,invertebrates,YES,NF
+Cantherhines pullus,invertebrates,YES,NF
+Cantherhines pullus,invertebrates,YES,NF
+Cantherhines pullus,invertebrates,YES,NF
+Cantherhines pullus,plants/algae,YES,NF
+Cantherhines pullus,plants/algae,YES,NF
+Canthidermis sufflamen,invertebrates,YES,NF
+Canthidermis sufflamen,invertebrates,YES,NF
+Canthidermis sufflamen,invertebrates,YES,NF
+Canthidermis sufflamen,plants/algae,YES,NF
+Canthidermis sufflamen,gelatinous animals,YES,NF
+Canthigaster rostrata,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Canthigaster rostrata,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Canthigaster rostrata,detritus,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,invertebrates,YES,NF
+Canthigaster rostrata,plants/algae,YES,NF
+Canthigaster rostrata,plants/algae,YES,NF
+Caranx bartholomaei,Halichoeres maculipinna,YES,YES
+Caranx bartholomaei,Ocyurus chrysurus,YES,YES
+Caranx bartholomaei,Sparisoma aurofrenatum,YES,YES
+Caranx bartholomaei,Sparisoma chrysopterum,YES,YES
+Caranx bartholomaei,Sparisoma radians,YES,YES
+Caranx bartholomaei,Sparisoma rubripinne,YES,YES
+Caranx bartholomaei,Sparisoma viride,YES,YES
+Caranx latus,Atherinomorus stipes,YES,YES
+Caranx latus,Harengula clupeola,YES,YES
+Caranx latus,Harengula humeralis,YES,YES
+Caranx latus,Hypoatherina harringtonensis,YES,YES
+Caranx latus,invertebrates,YES,NF
+Caranx latus,invertebrates,YES,NF
+Caranx latus,invertebrates,YES,NF
+Caranx latus,Myripristis jacobus,YES,YES
+Caranx ruber,Acanthurus bahianus,YES,YES
+Caranx ruber,Acanthurus chirurgus,YES,YES
+Caranx ruber,Acanthurus coeruleus,YES,YES
+Caranx ruber,Anchoa hepsetus,YES,YES
+Caranx ruber,Anchoa lyolepis,YES,YES
+Caranx ruber,Atherinomorus stipes,YES,YES
+Caranx ruber,Entomacrodus nigricans,YES,YES
+Caranx ruber,Harengula clupeola,YES,YES
+Caranx ruber,Hypoatherina harringtonensis,YES,YES
+Caranx ruber,Hyporhamphus unifasciatus,YES,YES
+Caranx ruber,invertebrates,YES,NF
+Caranx ruber,invertebrates,YES,NF
+Caranx ruber,invertebrates,YES,NF
+Caranx ruber,invertebrates,YES,NF
+Caranx ruber,invertebrates,YES,NF
+Caranx ruber,invertebrates,YES,NF
+Caranx ruber,Monacanthus ciliatus,YES,YES
+Caranx ruber,Mulloidichthys martinicus,YES,YES
+Caranx ruber,Ophioblennius atlanticus,YES,YES
+Caranx ruber,Pseudupeneus maculatus,YES,YES
+Caranx ruber,Scarus coelestinus,YES,YES
+Caranx ruber,Scarus guacamaia,YES,YES
+Caranx ruber,Scarus iseri,YES,YES
+Caranx ruber,Scarus taeniopterus,YES,YES
+Caranx ruber,Scarus vetula,YES,YES
+Caranx ruber,Sparisoma aurofrenatum,YES,YES
+Caranx ruber,Sparisoma chrysopterum,YES,YES
+Caranx ruber,Sparisoma radians,YES,YES
+Caranx ruber,Sparisoma rubripinne,YES,YES
+Caranx ruber,Sparisoma viride,YES,YES
+Caranx ruber,Stegastes planifrons,YES,YES
+Caranx ruber,plankton,YES,NF
+Caranx ruber,plants/algae,YES,NF
+Carcharhinus acronotus,Abudefduf saxatilis,YES,YES
+Carcharhinus acronotus,Abudefduf taurus,YES,YES
+Carcharhinus acronotus,Acanthurus bahianus,YES,YES
+Carcharhinus acronotus,Acanthurus chirurgus,YES,YES
+Carcharhinus acronotus,Acanthurus coeruleus,YES,YES
+Carcharhinus acronotus,Amblycirrhitus pinos,YES,YES
+Carcharhinus acronotus,Anchoa hepsetus,YES,YES
+Carcharhinus acronotus,Anchoa lyolepis,YES,YES
+Carcharhinus acronotus,Anisotremus virginicus,YES,YES
+Carcharhinus acronotus,Antennarius multiocellatus,YES,YES
+Carcharhinus acronotus,Antennarius striatus,YES,YES
+Carcharhinus acronotus,Apogon maculatus,YES,YES
+Carcharhinus acronotus,Atherinomorus stipes,YES,YES
+Carcharhinus acronotus,Aulostomus maculatus,YES,YES
+Carcharhinus acronotus,Azurina cyanea,YES,YES
+Carcharhinus acronotus,Azurina multilineata,YES,YES
+Carcharhinus acronotus,Brachygenys chrysargyreum,YES,YES
+Carcharhinus acronotus,Cantherhines pullus,YES,YES
+Carcharhinus acronotus,Cephalopholis cruentata,YES,YES
+Carcharhinus acronotus,Cephalopholis fulva,YES,YES
+Carcharhinus acronotus,Chaetodon capistratus,YES,YES
+Carcharhinus acronotus,Chaetodon sedentarius,YES,YES
+Carcharhinus acronotus,Chaetodon striatus,YES,YES
+Carcharhinus acronotus,Clepticus parrae,YES,YES
+Carcharhinus acronotus,Diplodus caudimacula,YES,YES
+Carcharhinus acronotus,Echidna catenata,YES,YES
+Carcharhinus acronotus,Eques lanceolatus,YES,YES
+Carcharhinus acronotus,Equetus punctatus,YES,YES
+Carcharhinus acronotus,Eucinostomus argenteus,YES,YES
+Carcharhinus acronotus,Gerres cinereus,YES,YES
+Carcharhinus acronotus,Gramma loreto,YES,YES
+Carcharhinus acronotus,Gramma melacara,YES,YES
+Carcharhinus acronotus,Gymnothorax vicinus,YES,YES
+Carcharhinus acronotus,Haemulon aurolineatum,YES,YES
+Carcharhinus acronotus,Haemulon carbonarium,YES,YES
+Carcharhinus acronotus,Haemulon flavolineatum,YES,YES
+Carcharhinus acronotus,Haemulon vittatum,YES,YES
+Carcharhinus acronotus,Halichoeres bivittatus,YES,YES
+Carcharhinus acronotus,Halichoeres garnoti,YES,YES
+Carcharhinus acronotus,Halichoeres maculipinna,YES,YES
+Carcharhinus acronotus,Halichoeres radiatus,YES,YES
+Carcharhinus acronotus,Harengula clupeola,YES,YES
+Carcharhinus acronotus,Harengula humeralis,YES,YES
+Carcharhinus acronotus,Hemiramphus balao,YES,YES
+Carcharhinus acronotus,Hemiramphus brasiliensis,YES,YES
+Carcharhinus acronotus,Heteroconger longissimus,YES,YES
+Carcharhinus acronotus,Holocentrus adscensionis,YES,YES
+Carcharhinus acronotus,Holocentrus rufus,YES,YES
+Carcharhinus acronotus,Hypoatherina harringtonensis,YES,YES
+Carcharhinus acronotus,Hypoplectrus aberrans,YES,YES
+Carcharhinus acronotus,Hypoplectrus chlorurus,YES,YES
+Carcharhinus acronotus,Hypoplectrus nigricans,YES,YES
+Carcharhinus acronotus,Hypoplectrus puella,YES,YES
+Carcharhinus acronotus,Hyporhamphus unifasciatus,YES,YES
+Carcharhinus acronotus,Labrisomus nuchipinnis,YES,YES
+Carcharhinus acronotus,Lutjanus mahogoni,YES,YES
+Carcharhinus acronotus,Melichthys niger,YES,YES
+Carcharhinus acronotus,Microspathodon chrysurus,YES,YES
+Carcharhinus acronotus,Monacanthus ciliatus,YES,YES
+Carcharhinus acronotus,Mugil curema,YES,YES
+Carcharhinus acronotus,Mulloidichthys martinicus,YES,YES
+Carcharhinus acronotus,Myrichthys breviceps,YES,YES
+Carcharhinus acronotus,Myrichthys ocellatus,YES,YES
+Carcharhinus acronotus,Myripristis jacobus,YES,YES
+Carcharhinus acronotus,Neoniphon marianus,YES,YES
+Carcharhinus acronotus,Neoniphon vexillarium,YES,YES
+Carcharhinus acronotus,Odontoscion dentex,YES,YES
+Carcharhinus acronotus,Oligoplites saurus,YES,YES
+Carcharhinus acronotus,Ophioblennius atlanticus,YES,YES
+Carcharhinus acronotus,Opisthonema oglinum,YES,YES
+Carcharhinus acronotus,Opistognathus aurifrons,YES,YES
+Carcharhinus acronotus,Opistognathus maxillosus,YES,YES
+Carcharhinus acronotus,Paranthias furcifer,YES,YES
+Carcharhinus acronotus,Pareques acuminatus,YES,YES
+Carcharhinus acronotus,Pempheris schomburgkii,YES,YES
+Carcharhinus acronotus,Phaeoptyx conklini,YES,YES
+Carcharhinus acronotus,Platybelone argalus,YES,YES
+Carcharhinus acronotus,Priacanthus arenatus,YES,YES
+Carcharhinus acronotus,Prognathodes aculeatus,YES,YES
+Carcharhinus acronotus,Pseudupeneus maculatus,YES,YES
+Carcharhinus acronotus,Rypticus saponaceus,YES,YES
+Carcharhinus acronotus,Sargocentron coruscum,YES,YES
+Carcharhinus acronotus,Scartella cristata,YES,YES
+Carcharhinus acronotus,Scarus iseri,YES,YES
+Carcharhinus acronotus,Scarus taeniopterus,YES,YES
+Carcharhinus acronotus,Scorpaena grandicornis,YES,YES
+Carcharhinus acronotus,Scorpaenodes caribbaeus,YES,YES
+Carcharhinus acronotus,Serranus tigrinus,YES,YES
+Carcharhinus acronotus,Sparisoma aurofrenatum,YES,YES
+Carcharhinus acronotus,Sparisoma radians,YES,YES
+Carcharhinus acronotus,Sphoeroides spengleri,YES,YES
+Carcharhinus acronotus,Stegastes fuscus,YES,YES
+Carcharhinus acronotus,Stegastes leucostictus,YES,YES
+Carcharhinus acronotus,Stegastes planifrons,YES,YES
+Carcharhinus acronotus,Stegastes variabilis,YES,YES
+Carcharhinus acronotus,Strongylura timucu,YES,YES
+Carcharhinus acronotus,Synodus foetens,YES,YES
+Carcharhinus acronotus,Synodus synodus,YES,YES
+Carcharhinus acronotus,Thalassoma bifasciatum,YES,YES
+Carcharhinus acronotus,Xyrichtys novacula,YES,YES
+Carcharhinus acronotus,Xyrichtys splendens,YES,YES
+Carcharhinus falciformis,Abudefduf saxatilis,YES,YES
+Carcharhinus falciformis,Abudefduf taurus,YES,YES
+Carcharhinus falciformis,Acanthostracion polygonium,YES,YES
+Carcharhinus falciformis,Acanthostracion quadricornis,YES,YES
+Carcharhinus falciformis,Acanthurus bahianus,YES,YES
+Carcharhinus falciformis,Acanthurus chirurgus,YES,YES
+Carcharhinus falciformis,Aetobatus narinari,YES,YES
+Carcharhinus falciformis,Alphestes afer,YES,YES
+Carcharhinus falciformis,Aluterus schoepfii,YES,YES
+Carcharhinus falciformis,Aluterus scriptus,YES,YES
+Carcharhinus falciformis,Anisotremus surinamensis,YES,YES
+Carcharhinus falciformis,Anisotremus virginicus,YES,YES
+Carcharhinus falciformis,Aulostomus maculatus,YES,YES
+Carcharhinus falciformis,Azurina multilineata,YES,YES
+Carcharhinus falciformis,Balistes vetula,YES,YES
+Carcharhinus falciformis,Bodianus rufus,YES,YES
+Carcharhinus falciformis,Bothus lunatus,YES,YES
+Carcharhinus falciformis,Bothus ocellatus,YES,YES
+Carcharhinus falciformis,Brachygenys chrysargyreum,YES,YES
+Carcharhinus falciformis,Calamus bajonado,YES,YES
+Carcharhinus falciformis,Calamus calamus,YES,YES
+Carcharhinus falciformis,Calamus pennatula,YES,YES
+Carcharhinus falciformis,Cantherhines macrocerus,YES,YES
+Carcharhinus falciformis,Cantherhines pullus,YES,YES
+Carcharhinus falciformis,Canthidermis sufflamen,YES,YES
+Carcharhinus falciformis,Caranx bartholomaei,YES,YES
+Carcharhinus falciformis,Caranx latus,YES,YES
+Carcharhinus falciformis,Caranx ruber,YES,YES
+Carcharhinus falciformis,Carcharhinus acronotus,YES,YES
+Carcharhinus falciformis,Carcharhinus limbatus,YES,YES
+Carcharhinus falciformis,Carcharhinus perezii,YES,YES
+Carcharhinus falciformis,Cephalopholis cruentata,YES,YES
+Carcharhinus falciformis,Cephalopholis fulva,YES,YES
+Carcharhinus falciformis,Chaetodipterus faber,YES,YES
+Carcharhinus falciformis,Chilomycterus antennatus,YES,YES
+Carcharhinus falciformis,Clepticus parrae,YES,YES
+Carcharhinus falciformis,Dactylopterus volitans,YES,YES
+Carcharhinus falciformis,Decapterus punctatus,YES,YES
+Carcharhinus falciformis,Diodon holocanthus,YES,YES
+Carcharhinus falciformis,Diodon hystrix,YES,YES
+Carcharhinus falciformis,Diplodus caudimacula,YES,YES
+Carcharhinus falciformis,Echidna catenata,YES,YES
+Carcharhinus falciformis,Epinephelus adscensionis,YES,YES
+Carcharhinus falciformis,Epinephelus guttatus,YES,YES
+Carcharhinus falciformis,Epinephelus itajara,YES,YES
+Carcharhinus falciformis,Epinephelus striatus,YES,YES
+Carcharhinus falciformis,Eques lanceolatus,YES,YES
+Carcharhinus falciformis,Equetus punctatus,YES,YES
+Carcharhinus falciformis,Eucinostomus argenteus,YES,YES
+Carcharhinus falciformis,Euthynnus alletteratus,YES,YES
+Carcharhinus falciformis,Fistularia tabacaria,YES,YES
+Carcharhinus falciformis,Gerres cinereus,YES,YES
+Carcharhinus falciformis,Gymnothorax moringa,YES,YES
+Carcharhinus falciformis,Gymnothorax vicinus,YES,YES
+Carcharhinus falciformis,Haemulon album,YES,YES
+Carcharhinus falciformis,Haemulon aurolineatum,YES,YES
+Carcharhinus falciformis,Haemulon carbonarium,YES,YES
+Carcharhinus falciformis,Haemulon flavolineatum,YES,YES
+Carcharhinus falciformis,Haemulon macrostomum,YES,YES
+Carcharhinus falciformis,Haemulon parra,YES,YES
+Carcharhinus falciformis,Haemulon plumierii,YES,YES
+Carcharhinus falciformis,Haemulon sciurus,YES,YES
+Carcharhinus falciformis,Haemulon vittatum,YES,YES
+Carcharhinus falciformis,Halichoeres bivittatus,YES,YES
+Carcharhinus falciformis,Halichoeres garnoti,YES,YES
+Carcharhinus falciformis,Halichoeres poeyi,YES,YES
+Carcharhinus falciformis,Halichoeres radiatus,YES,YES
+Carcharhinus falciformis,Harengula clupeola,YES,YES
+Carcharhinus falciformis,Harengula humeralis,YES,YES
+Carcharhinus falciformis,Hemiramphus balao,YES,YES
+Carcharhinus falciformis,Hemiramphus brasiliensis,YES,YES
+Carcharhinus falciformis,Heteropriacanthus cruentatus,YES,YES
+Carcharhinus falciformis,Holacanthus ciliaris,YES,YES
+Carcharhinus falciformis,Holacanthus tricolor,YES,YES
+Carcharhinus falciformis,Holocentrus adscensionis,YES,YES
+Carcharhinus falciformis,Holocentrus rufus,YES,YES
+Carcharhinus falciformis,Hypanus americanus,YES,YES
+Carcharhinus falciformis,invertebrates,YES,NF
+Carcharhinus falciformis,invertebrates,YES,NF
+Carcharhinus falciformis,Kyphosus incisor,YES,YES
+Carcharhinus falciformis,Kyphosus sectatrix,YES,YES
+Carcharhinus falciformis,Lachnolaimus maximus,YES,YES
+Carcharhinus falciformis,Lactophrys bicaudalis,YES,YES
+Carcharhinus falciformis,Lactophrys trigonus,YES,YES
+Carcharhinus falciformis,Lactophrys triqueter,YES,YES
+Carcharhinus falciformis,Lutjanus analis,YES,YES
+Carcharhinus falciformis,Lutjanus apodus,YES,YES
+Carcharhinus falciformis,Lutjanus cyanopterus,YES,YES
+Carcharhinus falciformis,Lutjanus griseus,YES,YES
+Carcharhinus falciformis,Lutjanus jocu,YES,YES
+Carcharhinus falciformis,Lutjanus mahogoni,YES,YES
+Carcharhinus falciformis,Lutjanus synagris,YES,YES
+Carcharhinus falciformis,Malacanthus plumieri,YES,YES
+Carcharhinus falciformis,Megalops atlanticus,YES,YES
+Carcharhinus falciformis,Melichthys niger,YES,YES
+Carcharhinus falciformis,Microspathodon chrysurus,YES,YES
+Carcharhinus falciformis,Monacanthus ciliatus,YES,YES
+Carcharhinus falciformis,Mugil curema,YES,YES
+Carcharhinus falciformis,Mulloidichthys martinicus,YES,YES
+Carcharhinus falciformis,Mustelus canis,YES,YES
+Carcharhinus falciformis,Mycteroperca bonaci,YES,YES
+Carcharhinus falciformis,Mycteroperca tigris,YES,YES
+Carcharhinus falciformis,Mycteroperca venenosa,YES,YES
+Carcharhinus falciformis,Myrichthys breviceps,YES,YES
+Carcharhinus falciformis,Myrichthys ocellatus,YES,YES
+Carcharhinus falciformis,Myripristis jacobus,YES,YES
+Carcharhinus falciformis,Negaprion brevirostris,YES,YES
+Carcharhinus falciformis,Neoniphon marianus,YES,YES
+Carcharhinus falciformis,Neoniphon vexillarium,YES,YES
+Carcharhinus falciformis,Ocyurus chrysurus,YES,YES
+Carcharhinus falciformis,Odontoscion dentex,YES,YES
+Carcharhinus falciformis,Ogcocephalus nasutus,YES,YES
+Carcharhinus falciformis,Oligoplites saurus,YES,YES
+Carcharhinus falciformis,Ophichthus ophis,YES,YES
+Carcharhinus falciformis,Opisthonema oglinum,YES,YES
+Carcharhinus falciformis,Paranthias furcifer,YES,YES
+Carcharhinus falciformis,Pareques acuminatus,YES,YES
+Carcharhinus falciformis,Platybelone argalus,YES,YES
+Carcharhinus falciformis,Pomacanthus arcuatus,YES,YES
+Carcharhinus falciformis,Pomacanthus paru,YES,YES
+Carcharhinus falciformis,Priacanthus arenatus,YES,YES
+Carcharhinus falciformis,Pseudupeneus maculatus,YES,YES
+Carcharhinus falciformis,Rhizoprionodon porosus,YES,YES
+Carcharhinus falciformis,Rypticus saponaceus,YES,YES
+Carcharhinus falciformis,Scarus coelestinus,YES,YES
+Carcharhinus falciformis,Scarus guacamaia,YES,YES
+Carcharhinus falciformis,Scarus iseri,YES,YES
+Carcharhinus falciformis,Scarus taeniopterus,YES,YES
+Carcharhinus falciformis,Scarus vetula,YES,YES
+Carcharhinus falciformis,Scomberomorus cavalla,YES,YES
+Carcharhinus falciformis,Scomberomorus regalis,YES,YES
+Carcharhinus falciformis,Scorpaena brasiliensis,YES,YES
+Carcharhinus falciformis,Scorpaena grandicornis,YES,YES
+Carcharhinus falciformis,Scorpaena plumieri,YES,YES
+Carcharhinus falciformis,Selar crumenophthalmus,YES,YES
+Carcharhinus falciformis,Seriola dumerili,YES,YES
+Carcharhinus falciformis,Serranus tigrinus,YES,YES
+Carcharhinus falciformis,Sparisoma aurofrenatum,YES,YES
+Carcharhinus falciformis,Sparisoma chrysopterum,YES,YES
+Carcharhinus falciformis,Sparisoma radians,YES,YES
+Carcharhinus falciformis,Sparisoma rubripinne,YES,YES
+Carcharhinus falciformis,Sparisoma viride,YES,YES
+Carcharhinus falciformis,Sphyraena barracuda,YES,YES
+Carcharhinus falciformis,Sphyraena picudilla,YES,YES
+Carcharhinus falciformis,Sphyrna tiburo,YES,YES
+Carcharhinus falciformis,Stegastes fuscus,YES,YES
+Carcharhinus falciformis,Strongylura timucu,YES,YES
+Carcharhinus falciformis,Synodus foetens,YES,YES
+Carcharhinus falciformis,Synodus intermedius,YES,YES
+Carcharhinus falciformis,Synodus synodus,YES,YES
+Carcharhinus falciformis,Trachinotus falcatus,YES,YES
+Carcharhinus falciformis,Trachinotus goodei,YES,YES
+Carcharhinus falciformis,Tylosurus acus,YES,YES
+Carcharhinus falciformis,Tylosurus crocodilus,YES,YES
+Carcharhinus falciformis,Xyrichtys novacula,YES,YES
+Carcharhinus leucas,Carcharhinus acronotus,YES,YES
+Carcharhinus leucas,Carcharhinus limbatus,YES,YES
+Carcharhinus leucas,Carcharhinus perezii,YES,YES
+Carcharhinus leucas,detritus,YES,NF
+Carcharhinus leucas,Euthynnus alletteratus,YES,YES
+Carcharhinus leucas,Hypanus americanus,YES,YES
+Carcharhinus leucas,invertebrates,YES,NF
+Carcharhinus leucas,invertebrates,YES,NF
+Carcharhinus leucas,invertebrates,YES,NF
+Carcharhinus leucas,Mustelus canis,YES,YES
+Carcharhinus leucas,Negaprion brevirostris,YES,YES
+Carcharhinus leucas,Ogcocephalus nasutus,YES,YES
+Carcharhinus leucas,Rhizoprionodon porosus,YES,YES
+Carcharhinus leucas,Scomberomorus cavalla,YES,YES
+Carcharhinus leucas,Scomberomorus regalis,YES,YES
+Carcharhinus leucas,Sphyrna tiburo,YES,YES
+Carcharhinus leucas,vertebrates,YES,NF
+Carcharhinus limbatus,Anchoa hepsetus,YES,YES
+Carcharhinus limbatus,Anchoa lyolepis,YES,YES
+Carcharhinus limbatus,Atherinomorus stipes,YES,YES
+Carcharhinus limbatus,Brachygenys chrysargyreum,YES,YES
+Carcharhinus limbatus,Haemulon carbonarium,YES,YES
+Carcharhinus limbatus,Haemulon flavolineatum,YES,YES
+Carcharhinus limbatus,Haemulon vittatum,YES,YES
+Carcharhinus limbatus,Harengula clupeola,YES,YES
+Carcharhinus limbatus,Harengula humeralis,YES,YES
+Carcharhinus limbatus,Hemiramphus balao,YES,YES
+Carcharhinus limbatus,Hemiramphus brasiliensis,YES,YES
+Carcharhinus limbatus,Hypanus americanus,YES,YES
+Carcharhinus limbatus,Hypoatherina harringtonensis,YES,YES
+Carcharhinus limbatus,Hypoplectrus nigricans,YES,YES
+Carcharhinus limbatus,Hyporhamphus unifasciatus,YES,YES
+Carcharhinus limbatus,invertebrates,YES,NF
+Carcharhinus limbatus,Ogcocephalus nasutus,YES,YES
+Carcharhinus limbatus,Oligoplites saurus,YES,YES
+Carcharhinus limbatus,Opisthonema oglinum,YES,YES
+Carcharhinus limbatus,Scorpaenodes caribbaeus,YES,YES
+Carcharhinus longimanus,Caranx bartholomaei,YES,YES
+Carcharhinus longimanus,Caranx latus,YES,YES
+Carcharhinus longimanus,Caranx ruber,YES,YES
+Carcharhinus longimanus,Decapterus punctatus,YES,YES
+Carcharhinus longimanus,detritus,YES,NF
+Carcharhinus longimanus,Euthynnus alletteratus,YES,YES
+Carcharhinus longimanus,invertebrates,YES,NF
+Carcharhinus longimanus,invertebrates,YES,NF
+Carcharhinus longimanus,Oligoplites saurus,YES,YES
+Carcharhinus longimanus,Scomberomorus cavalla,YES,YES
+Carcharhinus longimanus,Scomberomorus regalis,YES,YES
+Carcharhinus longimanus,Selar crumenophthalmus,YES,YES
+Carcharhinus longimanus,Seriola dumerili,YES,YES
+Carcharhinus longimanus,Trachinotus falcatus,YES,YES
+Carcharhinus longimanus,Trachinotus goodei,YES,YES
+Carcharhinus longimanus,vertebrates,YES,NF
+Carcharhinus perezii,Abudefduf saxatilis,YES,YES
+Carcharhinus perezii,Abudefduf taurus,YES,YES
+Carcharhinus perezii,Acanthostracion polygonium,YES,YES
+Carcharhinus perezii,Acanthostracion quadricornis,YES,YES
+Carcharhinus perezii,Acanthurus bahianus,YES,YES
+Carcharhinus perezii,Acanthurus chirurgus,YES,YES
+Carcharhinus perezii,Acanthurus coeruleus,YES,YES
+Carcharhinus perezii,Alphestes afer,YES,YES
+Carcharhinus perezii,Aluterus schoepfii,YES,YES
+Carcharhinus perezii,Aluterus scriptus,YES,YES
+Carcharhinus perezii,Amblycirrhitus pinos,YES,YES
+Carcharhinus perezii,Anchoa hepsetus,YES,YES
+Carcharhinus perezii,Anchoa lyolepis,YES,YES
+Carcharhinus perezii,Anisotremus surinamensis,YES,YES
+Carcharhinus perezii,Anisotremus virginicus,YES,YES
+Carcharhinus perezii,Antennarius multiocellatus,YES,YES
+Carcharhinus perezii,Antennarius striatus,YES,YES
+Carcharhinus perezii,Apogon maculatus,YES,YES
+Carcharhinus perezii,Archosargus rhomboidalis,YES,YES
+Carcharhinus perezii,Atherinomorus stipes,YES,YES
+Carcharhinus perezii,Aulostomus maculatus,YES,YES
+Carcharhinus perezii,Azurina cyanea,YES,YES
+Carcharhinus perezii,Azurina multilineata,YES,YES
+Carcharhinus perezii,Balistes vetula,YES,YES
+Carcharhinus perezii,Bodianus rufus,YES,YES
+Carcharhinus perezii,Bothus lunatus,YES,YES
+Carcharhinus perezii,Bothus ocellatus,YES,YES
+Carcharhinus perezii,Brachygenys chrysargyreum,YES,YES
+Carcharhinus perezii,Calamus bajonado,YES,YES
+Carcharhinus perezii,Calamus calamus,YES,YES
+Carcharhinus perezii,Calamus pennatula,YES,YES
+Carcharhinus perezii,Cantherhines macrocerus,YES,YES
+Carcharhinus perezii,Cantherhines pullus,YES,YES
+Carcharhinus perezii,Canthidermis sufflamen,YES,YES
+Carcharhinus perezii,Canthigaster rostrata,YES,YES
+Carcharhinus perezii,Caranx bartholomaei,YES,YES
+Carcharhinus perezii,Caranx latus,YES,YES
+Carcharhinus perezii,Caranx ruber,YES,YES
+Carcharhinus perezii,Carcharhinus acronotus,YES,YES
+Carcharhinus perezii,Centropyge argi,YES,YES
+Carcharhinus perezii,Cephalopholis cruentata,YES,YES
+Carcharhinus perezii,Cephalopholis fulva,YES,YES
+Carcharhinus perezii,Chaetodipterus faber,YES,YES
+Carcharhinus perezii,Chaetodon capistratus,YES,YES
+Carcharhinus perezii,Chaetodon sedentarius,YES,YES
+Carcharhinus perezii,Chaetodon striatus,YES,YES
+Carcharhinus perezii,Chilomycterus antennatus,YES,YES
+Carcharhinus perezii,Clepticus parrae,YES,YES
+Carcharhinus perezii,Coryphopterus glaucofraenum,YES,YES
+Carcharhinus perezii,Dactylopterus volitans,YES,YES
+Carcharhinus perezii,Decapterus punctatus,YES,YES
+Carcharhinus perezii,Diodon holocanthus,YES,YES
+Carcharhinus perezii,Diodon hystrix,YES,YES
+Carcharhinus perezii,Diplodus caudimacula,YES,YES
+Carcharhinus perezii,Echidna catenata,YES,YES
+Carcharhinus perezii,Elacatinus evelynae,YES,YES
+Carcharhinus perezii,Entomacrodus nigricans,YES,YES
+Carcharhinus perezii,Epinephelus adscensionis,YES,YES
+Carcharhinus perezii,Epinephelus guttatus,YES,YES
+Carcharhinus perezii,Epinephelus striatus,YES,YES
+Carcharhinus perezii,Eques lanceolatus,YES,YES
+Carcharhinus perezii,Equetus punctatus,YES,YES
+Carcharhinus perezii,Eucinostomus argenteus,YES,YES
+Carcharhinus perezii,Euthynnus alletteratus,YES,YES
+Carcharhinus perezii,Fistularia tabacaria,YES,YES
+Carcharhinus perezii,Gerres cinereus,YES,YES
+Carcharhinus perezii,Gnatholepis thompsoni,YES,YES
+Carcharhinus perezii,Gobioclinus guppyi,YES,YES
+Carcharhinus perezii,Gramma loreto,YES,YES
+Carcharhinus perezii,Gramma melacara,YES,YES
+Carcharhinus perezii,Gymnothorax moringa,YES,YES
+Carcharhinus perezii,Gymnothorax vicinus,YES,YES
+Carcharhinus perezii,Haemulon album,YES,YES
+Carcharhinus perezii,Haemulon aurolineatum,YES,YES
+Carcharhinus perezii,Haemulon carbonarium,YES,YES
+Carcharhinus perezii,Haemulon flavolineatum,YES,YES
+Carcharhinus perezii,Haemulon macrostomum,YES,YES
+Carcharhinus perezii,Haemulon parra,YES,YES
+Carcharhinus perezii,Haemulon plumierii,YES,YES
+Carcharhinus perezii,Haemulon sciurus,YES,YES
+Carcharhinus perezii,Haemulon vittatum,YES,YES
+Carcharhinus perezii,Halichoeres bivittatus,YES,YES
+Carcharhinus perezii,Halichoeres garnoti,YES,YES
+Carcharhinus perezii,Halichoeres maculipinna,YES,YES
+Carcharhinus perezii,Halichoeres poeyi,YES,YES
+Carcharhinus perezii,Halichoeres radiatus,YES,YES
+Carcharhinus perezii,Harengula clupeola,YES,YES
+Carcharhinus perezii,Harengula humeralis,YES,YES
+Carcharhinus perezii,Hemiramphus balao,YES,YES
+Carcharhinus perezii,Hemiramphus brasiliensis,YES,YES
+Carcharhinus perezii,Heteroconger longissimus,YES,YES
+Carcharhinus perezii,Heteropriacanthus cruentatus,YES,YES
+Carcharhinus perezii,Holacanthus ciliaris,YES,YES
+Carcharhinus perezii,Holacanthus tricolor,YES,YES
+Carcharhinus perezii,Holocentrus adscensionis,YES,YES
+Carcharhinus perezii,Holocentrus rufus,YES,YES
+Carcharhinus perezii,Hypoatherina harringtonensis,YES,YES
+Carcharhinus perezii,Hypoplectrus aberrans,YES,YES
+Carcharhinus perezii,Hypoplectrus chlorurus,YES,YES
+Carcharhinus perezii,Hypoplectrus nigricans,YES,YES
+Carcharhinus perezii,Hypoplectrus puella,YES,YES
+Carcharhinus perezii,Hyporhamphus unifasciatus,YES,YES
+Carcharhinus perezii,Kyphosus incisor,YES,YES
+Carcharhinus perezii,Kyphosus sectatrix,YES,YES
+Carcharhinus perezii,Labrisomus nuchipinnis,YES,YES
+Carcharhinus perezii,Lachnolaimus maximus,YES,YES
+Carcharhinus perezii,Lactophrys bicaudalis,YES,YES
+Carcharhinus perezii,Lactophrys trigonus,YES,YES
+Carcharhinus perezii,Lactophrys triqueter,YES,YES
+Carcharhinus perezii,Lutjanus analis,YES,YES
+Carcharhinus perezii,Lutjanus apodus,YES,YES
+Carcharhinus perezii,Lutjanus cyanopterus,YES,YES
+Carcharhinus perezii,Lutjanus griseus,YES,YES
+Carcharhinus perezii,Lutjanus jocu,YES,YES
+Carcharhinus perezii,Lutjanus mahogoni,YES,YES
+Carcharhinus perezii,Lutjanus synagris,YES,YES
+Carcharhinus perezii,Malacanthus plumieri,YES,YES
+Carcharhinus perezii,Melichthys niger,YES,YES
+Carcharhinus perezii,Microspathodon chrysurus,YES,YES
+Carcharhinus perezii,Monacanthus ciliatus,YES,YES
+Carcharhinus perezii,Mugil curema,YES,YES
+Carcharhinus perezii,Mulloidichthys martinicus,YES,YES
+Carcharhinus perezii,Mustelus canis,YES,YES
+Carcharhinus perezii,Mycteroperca bonaci,YES,YES
+Carcharhinus perezii,Mycteroperca tigris,YES,YES
+Carcharhinus perezii,Mycteroperca venenosa,YES,YES
+Carcharhinus perezii,Myrichthys breviceps,YES,YES
+Carcharhinus perezii,Myrichthys ocellatus,YES,YES
+Carcharhinus perezii,Myripristis jacobus,YES,YES
+Carcharhinus perezii,Negaprion brevirostris,YES,YES
+Carcharhinus perezii,Neoniphon marianus,YES,YES
+Carcharhinus perezii,Neoniphon vexillarium,YES,YES
+Carcharhinus perezii,Ocyurus chrysurus,YES,YES
+Carcharhinus perezii,Odontoscion dentex,YES,YES
+Carcharhinus perezii,Ogcocephalus nasutus,YES,YES
+Carcharhinus perezii,Oligoplites saurus,YES,YES
+Carcharhinus perezii,Ophichthus ophis,YES,YES
+Carcharhinus perezii,Ophioblennius atlanticus,YES,YES
+Carcharhinus perezii,Opisthonema oglinum,YES,YES
+Carcharhinus perezii,Opistognathus aurifrons,YES,YES
+Carcharhinus perezii,Opistognathus maxillosus,YES,YES
+Carcharhinus perezii,Opistognathus whitehursti,YES,YES
+Carcharhinus perezii,Parablennius marmoreus,YES,YES
+Carcharhinus perezii,Paranthias furcifer,YES,YES
+Carcharhinus perezii,Pareques acuminatus,YES,YES
+Carcharhinus perezii,Pempheris schomburgkii,YES,YES
+Carcharhinus perezii,Phaeoptyx conklini,YES,YES
+Carcharhinus perezii,Platybelone argalus,YES,YES
+Carcharhinus perezii,Pomacanthus arcuatus,YES,YES
+Carcharhinus perezii,Pomacanthus paru,YES,YES
+Carcharhinus perezii,Priacanthus arenatus,YES,YES
+Carcharhinus perezii,Prognathodes aculeatus,YES,YES
+Carcharhinus perezii,Pseudupeneus maculatus,YES,YES
+Carcharhinus perezii,Rhizoprionodon porosus,YES,YES
+Carcharhinus perezii,Rypticus saponaceus,YES,YES
+Carcharhinus perezii,Sargocentron coruscum,YES,YES
+Carcharhinus perezii,Scartella cristata,YES,YES
+Carcharhinus perezii,Scarus coelestinus,YES,YES
+Carcharhinus perezii,Scarus guacamaia,YES,YES
+Carcharhinus perezii,Scarus iseri,YES,YES
+Carcharhinus perezii,Scarus taeniopterus,YES,YES
+Carcharhinus perezii,Scarus vetula,YES,YES
+Carcharhinus perezii,Scomberomorus cavalla,YES,YES
+Carcharhinus perezii,Scomberomorus regalis,YES,YES
+Carcharhinus perezii,Scorpaena brasiliensis,YES,YES
+Carcharhinus perezii,Scorpaena grandicornis,YES,YES
+Carcharhinus perezii,Scorpaena inermis,YES,YES
+Carcharhinus perezii,Scorpaena plumieri,YES,YES
+Carcharhinus perezii,Scorpaenodes caribbaeus,YES,YES
+Carcharhinus perezii,Selar crumenophthalmus,YES,YES
+Carcharhinus perezii,Seriola dumerili,YES,YES
+Carcharhinus perezii,Serranus tigrinus,YES,YES
+Carcharhinus perezii,Sparisoma aurofrenatum,YES,YES
+Carcharhinus perezii,Sparisoma chrysopterum,YES,YES
+Carcharhinus perezii,Sparisoma radians,YES,YES
+Carcharhinus perezii,Sparisoma rubripinne,YES,YES
+Carcharhinus perezii,Sparisoma viride,YES,YES
+Carcharhinus perezii,Sphoeroides spengleri,YES,YES
+Carcharhinus perezii,Sphyraena barracuda,YES,YES
+Carcharhinus perezii,Sphyraena picudilla,YES,YES
+Carcharhinus perezii,Sphyrna tiburo,YES,YES
+Carcharhinus perezii,Stegastes fuscus,YES,YES
+Carcharhinus perezii,Stegastes leucostictus,YES,YES
+Carcharhinus perezii,Stegastes planifrons,YES,YES
+Carcharhinus perezii,Stegastes variabilis,YES,YES
+Carcharhinus perezii,Strongylura timucu,YES,YES
+Carcharhinus perezii,Synodus foetens,YES,YES
+Carcharhinus perezii,Synodus intermedius,YES,YES
+Carcharhinus perezii,Synodus synodus,YES,YES
+Carcharhinus perezii,Thalassoma bifasciatum,YES,YES
+Carcharhinus perezii,Trachinotus falcatus,YES,YES
+Carcharhinus perezii,Trachinotus goodei,YES,YES
+Carcharhinus perezii,Tylosurus acus,YES,YES
+Carcharhinus perezii,Tylosurus crocodilus,YES,YES
+Carcharhinus perezii,Xyrichtys novacula,YES,YES
+Carcharhinus perezii,Xyrichtys splendens,YES,YES
+Centropyge argi,detritus,YES,NF
+Centropyge argi,plants/algae,YES,NF
+Cephalopholis cruentata,Abudefduf saxatilis,YES,YES
+Cephalopholis cruentata,Apogon maculatus,YES,YES
+Cephalopholis cruentata,Brachygenys chrysargyreum,YES,YES
+Cephalopholis cruentata,Chaetodon capistratus,YES,YES
+Cephalopholis cruentata,Chaetodon sedentarius,YES,YES
+Cephalopholis cruentata,Chaetodon striatus,YES,YES
+Cephalopholis cruentata,Coryphopterus glaucofraenum,YES,YES
+Cephalopholis cruentata,Haemulon album,YES,YES
+Cephalopholis cruentata,Haemulon aurolineatum,YES,YES
+Cephalopholis cruentata,Haemulon carbonarium,YES,YES
+Cephalopholis cruentata,Haemulon flavolineatum,YES,YES
+Cephalopholis cruentata,Haemulon macrostomum,YES,YES
+Cephalopholis cruentata,Haemulon parra,YES,YES
+Cephalopholis cruentata,Haemulon plumierii,YES,YES
+Cephalopholis cruentata,Haemulon sciurus,YES,YES
+Cephalopholis cruentata,invertebrates,YES,NF
+Cephalopholis cruentata,invertebrates,YES,NF
+Cephalopholis cruentata,invertebrates,YES,NF
+Cephalopholis cruentata,invertebrates,YES,NF
+Cephalopholis cruentata,Phaeoptyx conklini,YES,YES
+Cephalopholis cruentata,Prognathodes aculeatus,YES,YES
+Cephalopholis cruentata,Sargocentron coruscum,YES,YES
+Cephalopholis fulva,Acanthurus bahianus,YES,YES
+Cephalopholis fulva,Acanthurus chirurgus,YES,YES
+Cephalopholis fulva,Acanthurus coeruleus,YES,YES
+Cephalopholis fulva,Amblycirrhitus pinos,YES,YES
+Cephalopholis fulva,Aulostomus maculatus,YES,YES
+Cephalopholis fulva,Cantherhines pullus,YES,YES
+Cephalopholis fulva,Gobioclinus guppyi,YES,YES
+Cephalopholis fulva,invertebrates,YES,NF
+Cephalopholis fulva,invertebrates,YES,NF
+Cephalopholis fulva,invertebrates,YES,NF
+Cephalopholis fulva,Monacanthus ciliatus,YES,YES
+Cephalopholis fulva,Scarus coelestinus,YES,YES
+Cephalopholis fulva,Scarus guacamaia,YES,YES
+Cephalopholis fulva,Scarus iseri,YES,YES
+Cephalopholis fulva,Scarus taeniopterus,YES,YES
+Cephalopholis fulva,Scarus vetula,YES,YES
+Cephalopholis fulva,Sparisoma aurofrenatum,YES,YES
+Cephalopholis fulva,Sparisoma chrysopterum,YES,YES
+Cephalopholis fulva,Sparisoma radians,YES,YES
+Cephalopholis fulva,Sparisoma rubripinne,YES,YES
+Cephalopholis fulva,Sparisoma viride,YES,YES
+Cephalopholis fulva,Sphoeroides spengleri,YES,YES
+Chaetodipterus faber,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Chaetodipterus faber,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Chaetodipterus faber,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Chaetodipterus faber,invertebrates,YES,NF
+Chaetodipterus faber,invertebrates,YES,NF
+Chaetodipterus faber,invertebrates,YES,NF
+Chaetodipterus faber,invertebrates,YES,NF
+Chaetodipterus faber,invertebrates,YES,NF
+Chaetodipterus faber,plants/algae,YES,NF
+Chaetodipterus faber,plants/algae,YES,NF
+Chaetodipterus faber,gelatinous animals,YES,NF
+Chaetodipterus faber,detritus,YES,NF
+Chaetodon capistratus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Chaetodon capistratus,invertebrates,YES,NF
+Chaetodon capistratus,invertebrates,YES,NF
+Chaetodon capistratus,invertebrates,YES,NF
+Chaetodon capistratus,invertebrates,YES,NF
+Chaetodon capistratus,plants/algae,YES,NF
+Chaetodon sedentarius,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Chaetodon sedentarius,invertebrates,YES,NF
+Chaetodon sedentarius,invertebrates,YES,NF
+Chaetodon sedentarius,invertebrates,YES,NF
+Chaetodon sedentarius,plants/algae,YES,NF
+Chaetodon striatus,invertebrates,YES,NF
+Chaetodon striatus,invertebrates,YES,NF
+Chaetodon striatus,invertebrates,YES,NF
+Chaetodon striatus,invertebrates,YES,NF
+Chaetodon striatus,invertebrates,YES,NF
+Chaetodon striatus,invertebrates,YES,NF
+Chaetodon striatus,plankton,YES,NF
+Chilomycterus antennatus,invertebrates,YES,NF
+Chilomycterus antennatus,invertebrates,YES,NF
+Chilomycterus antennatus,invertebrates,YES,NF
+Chilomycterus antennatus,invertebrates,YES,NF
+Chilomycterus antennatus,invertebrates,YES,NF
+Clepticus parrae,invertebrates,YES,NF
+Clepticus parrae,plankton,YES,NF
+Clepticus parrae,gelatinous animals,YES,NF
+coral/sponges/bryozoans/firecoral/tunicates,detritus,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,detritus,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,detritus,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,detritus,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,detritus,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,invertebrates,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,plankton,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,plankton,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,plankton,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,plankton,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,plankton,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,plants/algae,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,plants/algae,NF,NF
+coral/sponges/bryozoans/firecoral/tunicates,plants/algae,NF,NF
+Coryphopterus glaucofraenum,detritus,YES,NF
+Coryphopterus glaucofraenum,invertebrates,YES,NF
+Coryphopterus glaucofraenum,invertebrates,YES,NF
+Coryphopterus glaucofraenum,invertebrates,YES,NF
+Coryphopterus glaucofraenum,plants/algae,YES,NF
+Dactylopterus volitans,invertebrates,YES,NF
+Dactylopterus volitans,invertebrates,YES,NF
+Dactylopterus volitans,invertebrates,YES,NF
+Dactylopterus volitans,invertebrates,YES,NF
+Dactylopterus volitans,invertebrates,YES,NF
+Decapterus punctatus,invertebrates,YES,NF
+Decapterus punctatus,plankton,YES,NF
+Decapterus punctatus,detritus,YES,NF
+Diodon holocanthus,invertebrates,YES,NF
+Diodon holocanthus,invertebrates,YES,NF
+Diodon holocanthus,invertebrates,YES,NF
+Diodon holocanthus,invertebrates,YES,NF
+Diodon holocanthus,invertebrates,YES,NF
+Diodon hystrix,invertebrates,YES,NF
+Diodon hystrix,invertebrates,YES,NF
+Diodon hystrix,invertebrates,YES,NF
+Diodon hystrix,invertebrates,YES,NF
+Diodon hystrix,invertebrates,YES,NF
+Diplodus caudimacula,invertebrates,YES,NF
+Diplodus caudimacula,invertebrates,YES,NF
+Diplodus caudimacula,invertebrates,YES,NF
+Diplodus caudimacula,plants/algae,YES,NF
+Diplodus caudimacula,plankton,YES,NF
+Echidna catenata,invertebrates,YES,NF
+Echidna catenata,invertebrates,YES,NF
+Elacatinus evelynae,invertebrates,YES,NF
+Elacatinus evelynae,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Entomacrodus nigricans,detritus,YES,NF
+Entomacrodus nigricans,invertebrates,YES,NF
+Entomacrodus nigricans,plants/algae,YES,NF
+Epinephelus adscensionis,Cantherhines pullus,YES,YES
+Epinephelus adscensionis,invertebrates,YES,NF
+Epinephelus adscensionis,invertebrates,YES,NF
+Epinephelus adscensionis,invertebrates,YES,NF
+Epinephelus adscensionis,invertebrates,YES,NF
+Epinephelus adscensionis,Sparisoma aurofrenatum,YES,YES
+Epinephelus adscensionis,Sparisoma chrysopterum,YES,YES
+Epinephelus adscensionis,Sparisoma radians,YES,YES
+Epinephelus adscensionis,Sparisoma rubripinne,YES,YES
+Epinephelus adscensionis,Sparisoma viride,YES,YES
+Epinephelus adscensionis,invertebrates,YES,NF
+Epinephelus guttatus,Aulostomus maculatus,YES,YES
+Epinephelus guttatus,Cantherhines pullus,YES,YES
+Epinephelus guttatus,Gymnothorax moringa,YES,YES
+Epinephelus guttatus,Gymnothorax vicinus,YES,YES
+Epinephelus guttatus,Haemulon vittatum,YES,YES
+Epinephelus guttatus,invertebrates,YES,NF
+Epinephelus guttatus,invertebrates,YES,NF
+Epinephelus guttatus,invertebrates,YES,NF
+Epinephelus guttatus,invertebrates,YES,NF
+Epinephelus guttatus,invertebrates,YES,NF
+Epinephelus guttatus,Mulloidichthys martinicus,YES,YES
+Epinephelus guttatus,Scarus coelestinus,YES,YES
+Epinephelus guttatus,Scarus guacamaia,YES,YES
+Epinephelus guttatus,Scarus iseri,YES,YES
+Epinephelus guttatus,Scarus taeniopterus,YES,YES
+Epinephelus guttatus,Scarus vetula,YES,YES
+Epinephelus guttatus,Sparisoma aurofrenatum,YES,YES
+Epinephelus guttatus,Sparisoma chrysopterum,YES,YES
+Epinephelus guttatus,Sparisoma radians,YES,YES
+Epinephelus guttatus,Sparisoma rubripinne,YES,YES
+Epinephelus guttatus,Sparisoma viride,YES,YES
+Epinephelus guttatus,invertebrates,YES,NF
+Epinephelus itajara,Diodon holocanthus,YES,YES
+Epinephelus itajara,Diodon hystrix,YES,YES
+Epinephelus itajara,Hypanus americanus,YES,YES
+Epinephelus itajara,invertebrates,YES,NF
+Epinephelus itajara,invertebrates,YES,NF
+Epinephelus itajara,invertebrates,YES,NF
+Epinephelus itajara,vertebrates,YES,NF
+Epinephelus striatus,Acanthostracion quadricornis,YES,YES
+Epinephelus striatus,Acanthurus bahianus,YES,YES
+Epinephelus striatus,Acanthurus chirurgus,YES,YES
+Epinephelus striatus,Acanthurus coeruleus,YES,YES
+Epinephelus striatus,Anchoa hepsetus,YES,YES
+Epinephelus striatus,Anchoa lyolepis,YES,YES
+Epinephelus striatus,Atherinomorus stipes,YES,YES
+Epinephelus striatus,Azurina cyanea,YES,YES
+Epinephelus striatus,Azurina multilineata,YES,YES
+Epinephelus striatus,Cantherhines pullus,YES,YES
+Epinephelus striatus,Cephalopholis fulva,YES,YES
+Epinephelus striatus,Clepticus parrae,YES,YES
+Epinephelus striatus,Echidna catenata,YES,YES
+Epinephelus striatus,Gymnothorax moringa,YES,YES
+Epinephelus striatus,Gymnothorax vicinus,YES,YES
+Epinephelus striatus,Haemulon aurolineatum,YES,YES
+Epinephelus striatus,Haemulon flavolineatum,YES,YES
+Epinephelus striatus,Halichoeres bivittatus,YES,YES
+Epinephelus striatus,Halichoeres garnoti,YES,YES
+Epinephelus striatus,Harengula clupeola,YES,YES
+Epinephelus striatus,Holocentrus adscensionis,YES,YES
+Epinephelus striatus,Holocentrus rufus,YES,YES
+Epinephelus striatus,Hypoatherina harringtonensis,YES,YES
+Epinephelus striatus,Hypoplectrus puella,YES,YES
+Epinephelus striatus,Hyporhamphus unifasciatus,YES,YES
+Epinephelus striatus,invertebrates,YES,NF
+Epinephelus striatus,invertebrates,YES,NF
+Epinephelus striatus,invertebrates,YES,NF
+Epinephelus striatus,invertebrates,YES,NF
+Epinephelus striatus,invertebrates,YES,NF
+Epinephelus striatus,invertebrates,YES,NF
+Epinephelus striatus,invertebrates,YES,NF
+Epinephelus striatus,invertebrates,YES,NF
+Epinephelus striatus,invertebrates,YES,NF
+Epinephelus striatus,invertebrates,YES,NF
+Epinephelus striatus,Lutjanus analis,YES,YES
+Epinephelus striatus,Lutjanus apodus,YES,YES
+Epinephelus striatus,Lutjanus cyanopterus,YES,YES
+Epinephelus striatus,Lutjanus griseus,YES,YES
+Epinephelus striatus,Lutjanus jocu,YES,YES
+Epinephelus striatus,Lutjanus mahogoni,YES,YES
+Epinephelus striatus,Lutjanus synagris,YES,YES
+Epinephelus striatus,Microspathodon chrysurus,YES,YES
+Epinephelus striatus,Myripristis jacobus,YES,YES
+Epinephelus striatus,Neoniphon marianus,YES,YES
+Epinephelus striatus,Neoniphon vexillarium,YES,YES
+Epinephelus striatus,Ocyurus chrysurus,YES,YES
+Epinephelus striatus,Priacanthus arenatus,YES,YES
+Epinephelus striatus,Pseudupeneus maculatus,YES,YES
+Epinephelus striatus,Sargocentron coruscum,YES,YES
+Epinephelus striatus,Scarus coelestinus,YES,YES
+Epinephelus striatus,Scarus guacamaia,YES,YES
+Epinephelus striatus,Scarus iseri,YES,YES
+Epinephelus striatus,Scarus taeniopterus,YES,YES
+Epinephelus striatus,Scarus vetula,YES,YES
+Epinephelus striatus,Sparisoma aurofrenatum,YES,YES
+Epinephelus striatus,Sparisoma chrysopterum,YES,YES
+Epinephelus striatus,Sparisoma radians,YES,YES
+Epinephelus striatus,Sparisoma rubripinne,YES,YES
+Epinephelus striatus,Sparisoma viride,YES,YES
+Epinephelus striatus,Stegastes fuscus,YES,YES
+Epinephelus striatus,Stegastes leucostictus,YES,YES
+Epinephelus striatus,Stegastes planifrons,YES,YES
+Epinephelus striatus,Stegastes variabilis,YES,YES
+Epinephelus striatus,Synodus foetens,YES,YES
+Epinephelus striatus,Synodus intermedius,YES,YES
+Epinephelus striatus,Synodus synodus,YES,YES
+Epinephelus striatus,plankton,YES,NF
+Eques lanceolatus,invertebrates,YES,NF
+Eques lanceolatus,invertebrates,YES,NF
+Eques lanceolatus,invertebrates,YES,NF
+Equetus punctatus,invertebrates,YES,NF
+Equetus punctatus,invertebrates,YES,NF
+Equetus punctatus,invertebrates,YES,NF
+Equetus punctatus,invertebrates,YES,NF
+Equetus punctatus,invertebrates,YES,NF
+Equetus punctatus,invertebrates,YES,NF
+Equetus punctatus,invertebrates,YES,NF
+Equetus punctatus,invertebrates,YES,NF
+Equetus punctatus,invertebrates,YES,NF
+Eucinostomus argenteus,invertebrates,YES,NF
+Eucinostomus argenteus,invertebrates,YES,NF
+Eucinostomus argenteus,invertebrates,YES,NF
+Eucinostomus argenteus,invertebrates,YES,NF
+Eucinostomus argenteus,invertebrates,YES,NF
+Eucinostomus argenteus,invertebrates,YES,NF
+Eucinostomus argenteus,invertebrates,YES,NF
+Eucinostomus argenteus,invertebrates,YES,NF
+Eucinostomus argenteus,invertebrates,YES,NF
+Eucinostomus argenteus,detritus,YES,NF
+Euthynnus alletteratus,Anchoa hepsetus,YES,YES
+Euthynnus alletteratus,Atherinomorus stipes,YES,YES
+Euthynnus alletteratus,Haemulon vittatum,YES,YES
+Euthynnus alletteratus,Harengula clupeola,YES,YES
+Euthynnus alletteratus,Harengula humeralis,YES,YES
+Euthynnus alletteratus,Hypoatherina harringtonensis,YES,YES
+Euthynnus alletteratus,Hyporhamphus unifasciatus,YES,YES
+Euthynnus alletteratus,invertebrates,YES,NF
+Euthynnus alletteratus,invertebrates,YES,NF
+Euthynnus alletteratus,Mulloidichthys martinicus,YES,YES
+Euthynnus alletteratus,Opisthonema oglinum,YES,YES
+Fistularia tabacaria,Monacanthus ciliatus,YES,YES
+Fistularia tabacaria,Pseudupeneus maculatus,YES,YES
+Galeocerdo cuvier,Abudefduf saxatilis,YES,YES
+Galeocerdo cuvier,Abudefduf taurus,YES,YES
+Galeocerdo cuvier,Acanthostracion polygonium,YES,YES
+Galeocerdo cuvier,Acanthostracion quadricornis,YES,YES
+Galeocerdo cuvier,Acanthurus bahianus,YES,YES
+Galeocerdo cuvier,Acanthurus chirurgus,YES,YES
+Galeocerdo cuvier,Acanthurus coeruleus,YES,YES
+Galeocerdo cuvier,Aetobatus narinari,YES,YES
+Galeocerdo cuvier,Alphestes afer,YES,YES
+Galeocerdo cuvier,Aluterus schoepfii,YES,YES
+Galeocerdo cuvier,Aluterus scriptus,YES,YES
+Galeocerdo cuvier,Anisotremus surinamensis,YES,YES
+Galeocerdo cuvier,Anisotremus virginicus,YES,YES
+Galeocerdo cuvier,Archosargus rhomboidalis,YES,YES
+Galeocerdo cuvier,Aulostomus maculatus,YES,YES
+Galeocerdo cuvier,Azurina multilineata,YES,YES
+Galeocerdo cuvier,Balistes vetula,YES,YES
+Galeocerdo cuvier,Bodianus rufus,YES,YES
+Galeocerdo cuvier,Bothus lunatus,YES,YES
+Galeocerdo cuvier,Bothus ocellatus,YES,YES
+Galeocerdo cuvier,Brachygenys chrysargyreum,YES,YES
+Galeocerdo cuvier,Calamus bajonado,YES,YES
+Galeocerdo cuvier,Calamus calamus,YES,YES
+Galeocerdo cuvier,Calamus pennatula,YES,YES
+Galeocerdo cuvier,Cantherhines macrocerus,YES,YES
+Galeocerdo cuvier,Cantherhines pullus,YES,YES
+Galeocerdo cuvier,Canthidermis sufflamen,YES,YES
+Galeocerdo cuvier,Caranx bartholomaei,YES,YES
+Galeocerdo cuvier,Caranx latus,YES,YES
+Galeocerdo cuvier,Caranx ruber,YES,YES
+Galeocerdo cuvier,Carcharhinus acronotus,YES,YES
+Galeocerdo cuvier,Carcharhinus falciformis,YES,YES
+Galeocerdo cuvier,Carcharhinus leucas,YES,YES
+Galeocerdo cuvier,Carcharhinus limbatus,YES,YES
+Galeocerdo cuvier,Carcharhinus longimanus,YES,YES
+Galeocerdo cuvier,Carcharhinus perezii,YES,YES
+Galeocerdo cuvier,Cephalopholis cruentata,YES,YES
+Galeocerdo cuvier,Cephalopholis fulva,YES,YES
+Galeocerdo cuvier,Chaetodipterus faber,YES,YES
+Galeocerdo cuvier,Chaetodon capistratus,YES,YES
+Galeocerdo cuvier,Chaetodon sedentarius,YES,YES
+Galeocerdo cuvier,Chaetodon striatus,YES,YES
+Galeocerdo cuvier,Chilomycterus antennatus,YES,YES
+Galeocerdo cuvier,Clepticus parrae,YES,YES
+Galeocerdo cuvier,Dactylopterus volitans,YES,YES
+Galeocerdo cuvier,Decapterus punctatus,YES,YES
+Galeocerdo cuvier,detritus,YES,NF
+Galeocerdo cuvier,Diodon holocanthus,YES,YES
+Galeocerdo cuvier,Diodon hystrix,YES,YES
+Galeocerdo cuvier,Diplodus caudimacula,YES,YES
+Galeocerdo cuvier,Echidna catenata,YES,YES
+Galeocerdo cuvier,Epinephelus adscensionis,YES,YES
+Galeocerdo cuvier,Epinephelus guttatus,YES,YES
+Galeocerdo cuvier,Epinephelus itajara,YES,YES
+Galeocerdo cuvier,Epinephelus striatus,YES,YES
+Galeocerdo cuvier,Eques lanceolatus,YES,YES
+Galeocerdo cuvier,Equetus punctatus,YES,YES
+Galeocerdo cuvier,Eucinostomus argenteus,YES,YES
+Galeocerdo cuvier,Euthynnus alletteratus,YES,YES
+Galeocerdo cuvier,Fistularia tabacaria,YES,YES
+Galeocerdo cuvier,Gerres cinereus,YES,YES
+Galeocerdo cuvier,Ginglymostoma cirratum,YES,YES
+Galeocerdo cuvier,Gymnothorax moringa,YES,YES
+Galeocerdo cuvier,Gymnothorax vicinus,YES,YES
+Galeocerdo cuvier,Haemulon album,YES,YES
+Galeocerdo cuvier,Haemulon aurolineatum,YES,YES
+Galeocerdo cuvier,Haemulon carbonarium,YES,YES
+Galeocerdo cuvier,Haemulon flavolineatum,YES,YES
+Galeocerdo cuvier,Haemulon macrostomum,YES,YES
+Galeocerdo cuvier,Haemulon parra,YES,YES
+Galeocerdo cuvier,Haemulon plumierii,YES,YES
+Galeocerdo cuvier,Haemulon sciurus,YES,YES
+Galeocerdo cuvier,Haemulon vittatum,YES,YES
+Galeocerdo cuvier,Halichoeres bivittatus,YES,YES
+Galeocerdo cuvier,Halichoeres garnoti,YES,YES
+Galeocerdo cuvier,Halichoeres poeyi,YES,YES
+Galeocerdo cuvier,Halichoeres radiatus,YES,YES
+Galeocerdo cuvier,Harengula clupeola,YES,YES
+Galeocerdo cuvier,Harengula humeralis,YES,YES
+Galeocerdo cuvier,Hemiramphus balao,YES,YES
+Galeocerdo cuvier,Hemiramphus brasiliensis,YES,YES
+Galeocerdo cuvier,Heteroconger longissimus,YES,YES
+Galeocerdo cuvier,Heteropriacanthus cruentatus,YES,YES
+Galeocerdo cuvier,Holacanthus ciliaris,YES,YES
+Galeocerdo cuvier,Holacanthus tricolor,YES,YES
+Galeocerdo cuvier,Holocentrus adscensionis,YES,YES
+Galeocerdo cuvier,Holocentrus rufus,YES,YES
+Galeocerdo cuvier,Hypanus americanus,YES,YES
+Galeocerdo cuvier,invertebrates,YES,NF
+Galeocerdo cuvier,invertebrates,YES,NF
+Galeocerdo cuvier,invertebrates,YES,NF
+Galeocerdo cuvier,Kyphosus incisor,YES,YES
+Galeocerdo cuvier,Kyphosus sectatrix,YES,YES
+Galeocerdo cuvier,Lachnolaimus maximus,YES,YES
+Galeocerdo cuvier,Lactophrys bicaudalis,YES,YES
+Galeocerdo cuvier,Lactophrys trigonus,YES,YES
+Galeocerdo cuvier,Lactophrys triqueter,YES,YES
+Galeocerdo cuvier,Lutjanus analis,YES,YES
+Galeocerdo cuvier,Lutjanus apodus,YES,YES
+Galeocerdo cuvier,Lutjanus cyanopterus,YES,YES
+Galeocerdo cuvier,Lutjanus griseus,YES,YES
+Galeocerdo cuvier,Lutjanus jocu,YES,YES
+Galeocerdo cuvier,Lutjanus mahogoni,YES,YES
+Galeocerdo cuvier,Lutjanus synagris,YES,YES
+Galeocerdo cuvier,Malacanthus plumieri,YES,YES
+Galeocerdo cuvier,Megalops atlanticus,YES,YES
+Galeocerdo cuvier,Melichthys niger,YES,YES
+Galeocerdo cuvier,Microspathodon chrysurus,YES,YES
+Galeocerdo cuvier,Monacanthus ciliatus,YES,YES
+Galeocerdo cuvier,Mugil curema,YES,YES
+Galeocerdo cuvier,Mulloidichthys martinicus,YES,YES
+Galeocerdo cuvier,Mustelus canis,YES,YES
+Galeocerdo cuvier,Mycteroperca bonaci,YES,YES
+Galeocerdo cuvier,Mycteroperca tigris,YES,YES
+Galeocerdo cuvier,Mycteroperca venenosa,YES,YES
+Galeocerdo cuvier,Myrichthys breviceps,YES,YES
+Galeocerdo cuvier,Myrichthys ocellatus,YES,YES
+Galeocerdo cuvier,Myripristis jacobus,YES,YES
+Galeocerdo cuvier,Negaprion brevirostris,YES,YES
+Galeocerdo cuvier,Neoniphon marianus,YES,YES
+Galeocerdo cuvier,Neoniphon vexillarium,YES,YES
+Galeocerdo cuvier,Ocyurus chrysurus,YES,YES
+Galeocerdo cuvier,Odontoscion dentex,YES,YES
+Galeocerdo cuvier,Ogcocephalus nasutus,YES,YES
+Galeocerdo cuvier,Oligoplites saurus,YES,YES
+Galeocerdo cuvier,Ophichthus ophis,YES,YES
+Galeocerdo cuvier,Opisthonema oglinum,YES,YES
+Galeocerdo cuvier,Paranthias furcifer,YES,YES
+Galeocerdo cuvier,Pareques acuminatus,YES,YES
+Galeocerdo cuvier,Pempheris schomburgkii,YES,YES
+Galeocerdo cuvier,Platybelone argalus,YES,YES
+Galeocerdo cuvier,Pomacanthus arcuatus,YES,YES
+Galeocerdo cuvier,Pomacanthus paru,YES,YES
+Galeocerdo cuvier,Priacanthus arenatus,YES,YES
+Galeocerdo cuvier,Pseudupeneus maculatus,YES,YES
+Galeocerdo cuvier,Rhizoprionodon porosus,YES,YES
+Galeocerdo cuvier,Rypticus saponaceus,YES,YES
+Galeocerdo cuvier,Scarus coelestinus,YES,YES
+Galeocerdo cuvier,Scarus guacamaia,YES,YES
+Galeocerdo cuvier,Scarus iseri,YES,YES
+Galeocerdo cuvier,Scarus taeniopterus,YES,YES
+Galeocerdo cuvier,Scarus vetula,YES,YES
+Galeocerdo cuvier,Scomberomorus cavalla,YES,YES
+Galeocerdo cuvier,Scomberomorus regalis,YES,YES
+Galeocerdo cuvier,Scorpaena brasiliensis,YES,YES
+Galeocerdo cuvier,Scorpaena grandicornis,YES,YES
+Galeocerdo cuvier,Scorpaena plumieri,YES,YES
+Galeocerdo cuvier,Selar crumenophthalmus,YES,YES
+Galeocerdo cuvier,Seriola dumerili,YES,YES
+Galeocerdo cuvier,Sparisoma aurofrenatum,YES,YES
+Galeocerdo cuvier,Sparisoma chrysopterum,YES,YES
+Galeocerdo cuvier,Sparisoma radians,YES,YES
+Galeocerdo cuvier,Sparisoma rubripinne,YES,YES
+Galeocerdo cuvier,Sparisoma viride,YES,YES
+Galeocerdo cuvier,Sphyraena barracuda,YES,YES
+Galeocerdo cuvier,Sphyraena picudilla,YES,YES
+Galeocerdo cuvier,Sphyrna lewini,YES,YES
+Galeocerdo cuvier,Sphyrna tiburo,YES,YES
+Galeocerdo cuvier,Stegastes fuscus,YES,YES
+Galeocerdo cuvier,Strongylura timucu,YES,YES
+Galeocerdo cuvier,Synodus foetens,YES,YES
+Galeocerdo cuvier,Synodus intermedius,YES,YES
+Galeocerdo cuvier,Synodus synodus,YES,YES
+Galeocerdo cuvier,Trachinotus falcatus,YES,YES
+Galeocerdo cuvier,Trachinotus goodei,YES,YES
+Galeocerdo cuvier,Tylosurus acus,YES,YES
+Galeocerdo cuvier,Tylosurus crocodilus,YES,YES
+Galeocerdo cuvier,vertebrates,YES,NF
+Galeocerdo cuvier,vertebrates,YES,NF
+Galeocerdo cuvier,Xyrichtys novacula,YES,YES
+Galeocerdo cuvier,gelatinous animals,YES,NF
+Gerres cinereus,invertebrates,YES,NF
+Gerres cinereus,invertebrates,YES,NF
+Gerres cinereus,invertebrates,YES,NF
+Gerres cinereus,invertebrates,YES,NF
+Gerres cinereus,invertebrates,YES,NF
+Gerres cinereus,invertebrates,YES,NF
+Gerres cinereus,invertebrates,YES,NF
+Gerres cinereus,invertebrates,YES,NF
+Gerres cinereus,invertebrates,YES,NF
+Gerres cinereus,invertebrates,YES,NF
+Ginglymostoma cirratum,Abudefduf saxatilis,YES,YES
+Ginglymostoma cirratum,Abudefduf taurus,YES,YES
+Ginglymostoma cirratum,Acanthurus bahianus,YES,YES
+Ginglymostoma cirratum,Acanthurus chirurgus,YES,YES
+Ginglymostoma cirratum,Acanthurus coeruleus,YES,YES
+Ginglymostoma cirratum,Amblycirrhitus pinos,YES,YES
+Ginglymostoma cirratum,Anchoa hepsetus,YES,YES
+Ginglymostoma cirratum,Anchoa lyolepis,YES,YES
+Ginglymostoma cirratum,Anisotremus virginicus,YES,YES
+Ginglymostoma cirratum,Antennarius multiocellatus,YES,YES
+Ginglymostoma cirratum,Antennarius striatus,YES,YES
+Ginglymostoma cirratum,Apogon maculatus,YES,YES
+Ginglymostoma cirratum,Atherinomorus stipes,YES,YES
+Ginglymostoma cirratum,Aulostomus maculatus,YES,YES
+Ginglymostoma cirratum,Azurina cyanea,YES,YES
+Ginglymostoma cirratum,Azurina multilineata,YES,YES
+Ginglymostoma cirratum,Bothus ocellatus,YES,YES
+Ginglymostoma cirratum,Brachygenys chrysargyreum,YES,YES
+Ginglymostoma cirratum,Cantherhines pullus,YES,YES
+Ginglymostoma cirratum,Canthigaster rostrata,YES,YES
+Ginglymostoma cirratum,Cephalopholis cruentata,YES,YES
+Ginglymostoma cirratum,Cephalopholis fulva,YES,YES
+Ginglymostoma cirratum,Chaetodon capistratus,YES,YES
+Ginglymostoma cirratum,Chaetodon sedentarius,YES,YES
+Ginglymostoma cirratum,Chaetodon striatus,YES,YES
+Ginglymostoma cirratum,Clepticus parrae,YES,YES
+Ginglymostoma cirratum,Decapterus punctatus,YES,YES
+Ginglymostoma cirratum,Diplodus caudimacula,YES,YES
+Ginglymostoma cirratum,Echidna catenata,YES,YES
+Ginglymostoma cirratum,Eques lanceolatus,YES,YES
+Ginglymostoma cirratum,Equetus punctatus,YES,YES
+Ginglymostoma cirratum,Eucinostomus argenteus,YES,YES
+Ginglymostoma cirratum,Gerres cinereus,YES,YES
+Ginglymostoma cirratum,Gramma loreto,YES,YES
+Ginglymostoma cirratum,Gramma melacara,YES,YES
+Ginglymostoma cirratum,Gymnothorax vicinus,YES,YES
+Ginglymostoma cirratum,Haemulon aurolineatum,YES,YES
+Ginglymostoma cirratum,Haemulon carbonarium,YES,YES
+Ginglymostoma cirratum,Haemulon flavolineatum,YES,YES
+Ginglymostoma cirratum,Haemulon vittatum,YES,YES
+Ginglymostoma cirratum,Halichoeres bivittatus,YES,YES
+Ginglymostoma cirratum,Halichoeres garnoti,YES,YES
+Ginglymostoma cirratum,Halichoeres maculipinna,YES,YES
+Ginglymostoma cirratum,Halichoeres radiatus,YES,YES
+Ginglymostoma cirratum,Harengula clupeola,YES,YES
+Ginglymostoma cirratum,Harengula humeralis,YES,YES
+Ginglymostoma cirratum,Hemiramphus balao,YES,YES
+Ginglymostoma cirratum,Hemiramphus brasiliensis,YES,YES
+Ginglymostoma cirratum,Heteroconger longissimus,YES,YES
+Ginglymostoma cirratum,Holocentrus adscensionis,YES,YES
+Ginglymostoma cirratum,Holocentrus rufus,YES,YES
+Ginglymostoma cirratum,Hypoatherina harringtonensis,YES,YES
+Ginglymostoma cirratum,Hypoplectrus aberrans,YES,YES
+Ginglymostoma cirratum,Hypoplectrus chlorurus,YES,YES
+Ginglymostoma cirratum,Hypoplectrus nigricans,YES,YES
+Ginglymostoma cirratum,Hypoplectrus puella,YES,YES
+Ginglymostoma cirratum,Hyporhamphus unifasciatus,YES,YES
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,invertebrates,YES,NF
+Ginglymostoma cirratum,Labrisomus nuchipinnis,YES,YES
+Ginglymostoma cirratum,Lutjanus mahogoni,YES,YES
+Ginglymostoma cirratum,Melichthys niger,YES,YES
+Ginglymostoma cirratum,Microspathodon chrysurus,YES,YES
+Ginglymostoma cirratum,Monacanthus ciliatus,YES,YES
+Ginglymostoma cirratum,Mugil curema,YES,YES
+Ginglymostoma cirratum,Mulloidichthys martinicus,YES,YES
+Ginglymostoma cirratum,Myrichthys breviceps,YES,YES
+Ginglymostoma cirratum,Myrichthys ocellatus,YES,YES
+Ginglymostoma cirratum,Myripristis jacobus,YES,YES
+Ginglymostoma cirratum,Neoniphon marianus,YES,YES
+Ginglymostoma cirratum,Neoniphon vexillarium,YES,YES
+Ginglymostoma cirratum,Odontoscion dentex,YES,YES
+Ginglymostoma cirratum,Ophioblennius atlanticus,YES,YES
+Ginglymostoma cirratum,Opisthonema oglinum,YES,YES
+Ginglymostoma cirratum,Opistognathus aurifrons,YES,YES
+Ginglymostoma cirratum,Opistognathus maxillosus,YES,YES
+Ginglymostoma cirratum,Pareques acuminatus,YES,YES
+Ginglymostoma cirratum,Pempheris schomburgkii,YES,YES
+Ginglymostoma cirratum,Phaeoptyx conklini,YES,YES
+Ginglymostoma cirratum,Platybelone argalus,YES,YES
+Ginglymostoma cirratum,Priacanthus arenatus,YES,YES
+Ginglymostoma cirratum,Prognathodes aculeatus,YES,YES
+Ginglymostoma cirratum,Pseudupeneus maculatus,YES,YES
+Ginglymostoma cirratum,Rypticus saponaceus,YES,YES
+Ginglymostoma cirratum,Sargocentron coruscum,YES,YES
+Ginglymostoma cirratum,Scartella cristata,YES,YES
+Ginglymostoma cirratum,Scarus iseri,YES,YES
+Ginglymostoma cirratum,Scorpaena grandicornis,YES,YES
+Ginglymostoma cirratum,Scorpaenodes caribbaeus,YES,YES
+Ginglymostoma cirratum,Selar crumenophthalmus,YES,YES
+Ginglymostoma cirratum,Serranus tigrinus,YES,YES
+Ginglymostoma cirratum,Sparisoma aurofrenatum,YES,YES
+Ginglymostoma cirratum,Sparisoma radians,YES,YES
+Ginglymostoma cirratum,Sphoeroides spengleri,YES,YES
+Ginglymostoma cirratum,Stegastes fuscus,YES,YES
+Ginglymostoma cirratum,Stegastes leucostictus,YES,YES
+Ginglymostoma cirratum,Stegastes planifrons,YES,YES
+Ginglymostoma cirratum,Stegastes variabilis,YES,YES
+Ginglymostoma cirratum,Strongylura timucu,YES,YES
+Ginglymostoma cirratum,Synodus synodus,YES,YES
+Ginglymostoma cirratum,Thalassoma bifasciatum,YES,YES
+Ginglymostoma cirratum,Xyrichtys novacula,YES,YES
+Ginglymostoma cirratum,Xyrichtys splendens,YES,YES
+Gnatholepis thompsoni,detritus,YES,NF
+Gnatholepis thompsoni,invertebrates,YES,NF
+Gnatholepis thompsoni,invertebrates,YES,NF
+Gnatholepis thompsoni,plants/algae,YES,NF
+Gobioclinus guppyi,invertebrates,YES,NF
+Gobioclinus guppyi,invertebrates,YES,NF
+Gobioclinus guppyi,invertebrates,YES,NF
+Gobioclinus guppyi,invertebrates,YES,NF
+Gramma loreto,invertebrates,YES,NF
+Gramma loreto,plankton,YES,NF
+Gramma melacara,invertebrates,YES,NF
+Gymnothorax moringa,invertebrates,YES,NF
+Gymnothorax moringa,invertebrates,YES,NF
+Gymnothorax moringa,Scarus coelestinus,YES,YES
+Gymnothorax moringa,Scarus guacamaia,YES,YES
+Gymnothorax moringa,Scarus iseri,YES,YES
+Gymnothorax moringa,Scarus taeniopterus,YES,YES
+Gymnothorax moringa,Scarus vetula,YES,YES
+Gymnothorax vicinus,Haemulon aurolineatum,YES,YES
+Gymnothorax vicinus,Lutjanus griseus,YES,YES
+Gymnothorax vicinus,invertebrates,YES,NF
+Haemulon album,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Haemulon album,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,invertebrates,YES,NF
+Haemulon album,Monacanthus ciliatus,YES,YES
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,invertebrates,YES,NF
+Haemulon aurolineatum,plankton,YES,NF
+Haemulon aurolineatum,plants/algae,YES,NF
+Haemulon aurolineatum,detritus,YES,NF
+Haemulon carbonarium,Entomacrodus nigricans,YES,YES
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,invertebrates,YES,NF
+Haemulon carbonarium,Ophioblennius atlanticus,YES,YES
+Haemulon carbonarium,Parablennius marmoreus,YES,YES
+Haemulon carbonarium,Scartella cristata,YES,YES
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon flavolineatum,invertebrates,YES,NF
+Haemulon macrostomum,invertebrates,YES,NF
+Haemulon macrostomum,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon parra,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon plumierii,invertebrates,YES,NF
+Haemulon sciurus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon sciurus,invertebrates,YES,NF
+Haemulon vittatum,invertebrates,YES,NF
+Haemulon vittatum,invertebrates,YES,NF
+Haemulon vittatum,gelatinous animals,YES,NF
+Haemulon vittatum,plankton,YES,NF
+Halichoeres bivittatus,invertebrates,YES,NF
+Halichoeres bivittatus,invertebrates,YES,NF
+Halichoeres bivittatus,invertebrates,YES,NF
+Halichoeres bivittatus,invertebrates,YES,NF
+Halichoeres bivittatus,invertebrates,YES,NF
+Halichoeres bivittatus,invertebrates,YES,NF
+Halichoeres bivittatus,invertebrates,YES,NF
+Halichoeres bivittatus,invertebrates,YES,NF
+Halichoeres bivittatus,invertebrates,YES,NF
+Halichoeres bivittatus,invertebrates,YES,NF
+Halichoeres bivittatus,plankton,YES,NF
+Halichoeres garnoti,invertebrates,YES,NF
+Halichoeres garnoti,invertebrates,YES,NF
+Halichoeres garnoti,invertebrates,YES,NF
+Halichoeres garnoti,invertebrates,YES,NF
+Halichoeres garnoti,invertebrates,YES,NF
+Halichoeres garnoti,invertebrates,YES,NF
+Halichoeres garnoti,invertebrates,YES,NF
+Halichoeres garnoti,invertebrates,YES,NF
+Halichoeres garnoti,invertebrates,YES,NF
+Halichoeres garnoti,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres maculipinna,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres poeyi,invertebrates,YES,NF
+Halichoeres radiatus,invertebrates,YES,NF
+Halichoeres radiatus,invertebrates,YES,NF
+Halichoeres radiatus,invertebrates,YES,NF
+Halichoeres radiatus,invertebrates,YES,NF
+Halichoeres radiatus,invertebrates,YES,NF
+Halichoeres radiatus,invertebrates,YES,NF
+Halichoeres radiatus,invertebrates,YES,NF
+Halichoeres radiatus,invertebrates,YES,NF
+Halichoeres radiatus,invertebrates,YES,NF
+Halichoeres radiatus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Harengula clupeola,invertebrates,YES,NF
+Harengula clupeola,invertebrates,YES,NF
+Harengula clupeola,plankton,YES,NF
+Harengula humeralis,invertebrates,YES,NF
+Harengula humeralis,invertebrates,YES,NF
+Harengula humeralis,plants/algae,YES,NF
+Hemiramphus balao,Hyporhamphus unifasciatus,YES,YES
+Hemiramphus balao,invertebrates,YES,NF
+Hemiramphus balao,invertebrates,YES,NF
+Hemiramphus balao,plankton,YES,NF
+Hemiramphus brasiliensis,Hyporhamphus unifasciatus,YES,YES
+Hemiramphus brasiliensis,plants/algae,YES,NF
+Heteroconger longissimus,invertebrates,YES,NF
+Heteroconger longissimus,plankton,YES,NF
+Heteroconger longissimus,detritus,YES,NF
+Heteropriacanthus cruentatus,Atherinomorus stipes,YES,YES
+Heteropriacanthus cruentatus,Hypoatherina harringtonensis,YES,YES
+Heteropriacanthus cruentatus,invertebrates,YES,NF
+Heteropriacanthus cruentatus,invertebrates,YES,NF
+Heteropriacanthus cruentatus,invertebrates,YES,NF
+Heteropriacanthus cruentatus,invertebrates,YES,NF
+Heteropriacanthus cruentatus,invertebrates,YES,NF
+Heteropriacanthus cruentatus,invertebrates,YES,NF
+Heteropriacanthus cruentatus,invertebrates,YES,NF
+Heteropriacanthus cruentatus,plankton,YES,NF
+Holacanthus ciliaris,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Holacanthus ciliaris,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Holacanthus ciliaris,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Holacanthus ciliaris,invertebrates,YES,NF
+Holacanthus ciliaris,plants/algae,YES,NF
+Holacanthus ciliaris,plants/algae,YES,NF
+Holacanthus ciliaris,gelatinous animals,YES,NF
+Holacanthus ciliaris,plankton,YES,NF
+Holacanthus tricolor,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Holacanthus tricolor,invertebrates,YES,NF
+Holacanthus tricolor,plants/algae,YES,NF
+Holocentrus adscensionis,invertebrates,YES,NF
+Holocentrus adscensionis,invertebrates,YES,NF
+Holocentrus adscensionis,invertebrates,YES,NF
+Holocentrus adscensionis,invertebrates,YES,NF
+Holocentrus adscensionis,invertebrates,YES,NF
+Holocentrus adscensionis,detritus,YES,NF
+Holocentrus rufus,invertebrates,YES,NF
+Holocentrus rufus,invertebrates,YES,NF
+Holocentrus rufus,invertebrates,YES,NF
+Holocentrus rufus,invertebrates,YES,NF
+Holocentrus rufus,invertebrates,YES,NF
+Holocentrus rufus,invertebrates,YES,NF
+Holocentrus rufus,invertebrates,YES,NF
+Holocentrus rufus,invertebrates,YES,NF
+Holocentrus rufus,invertebrates,YES,NF
+Hypanus americanus,Acanthurus bahianus,YES,YES
+Hypanus americanus,Acanthurus chirurgus,YES,YES
+Hypanus americanus,Acanthurus coeruleus,YES,YES
+Hypanus americanus,Anchoa hepsetus,YES,YES
+Hypanus americanus,Anchoa lyolepis,YES,YES
+Hypanus americanus,invertebrates,YES,NF
+Hypanus americanus,invertebrates,YES,NF
+Hypanus americanus,invertebrates,YES,NF
+Hypanus americanus,invertebrates,YES,NF
+Hypanus americanus,invertebrates,YES,NF
+Hypanus americanus,invertebrates,YES,NF
+Hypanus americanus,invertebrates,YES,NF
+Hypanus americanus,Opistognathus aurifrons,YES,YES
+Hypanus americanus,Opistognathus maxillosus,YES,YES
+Hypanus americanus,Opistognathus whitehursti,YES,YES
+Hypanus americanus,Scorpaena plumieri,YES,YES
+Hypoatherina harringtonensis,invertebrates,YES,NF
+Hypoatherina harringtonensis,plankton,YES,NF
+Hypoplectrus aberrans,Entomacrodus nigricans,YES,YES
+Hypoplectrus aberrans,invertebrates,YES,NF
+Hypoplectrus aberrans,invertebrates,YES,NF
+Hypoplectrus aberrans,invertebrates,YES,NF
+Hypoplectrus aberrans,invertebrates,YES,NF
+Hypoplectrus aberrans,Ophioblennius atlanticus,YES,YES
+Hypoplectrus aberrans,Parablennius marmoreus,YES,YES
+Hypoplectrus aberrans,Scartella cristata,YES,YES
+Hypoplectrus chlorurus,Entomacrodus nigricans,YES,YES
+Hypoplectrus chlorurus,invertebrates,YES,NF
+Hypoplectrus chlorurus,invertebrates,YES,NF
+Hypoplectrus chlorurus,Ophioblennius atlanticus,YES,YES
+Hypoplectrus chlorurus,Parablennius marmoreus,YES,YES
+Hypoplectrus chlorurus,Scartella cristata,YES,YES
+Hypoplectrus nigricans,Entomacrodus nigricans,YES,YES
+Hypoplectrus nigricans,invertebrates,YES,NF
+Hypoplectrus nigricans,invertebrates,YES,NF
+Hypoplectrus nigricans,invertebrates,YES,NF
+Hypoplectrus nigricans,invertebrates,YES,NF
+Hypoplectrus nigricans,Ophioblennius atlanticus,YES,YES
+Hypoplectrus nigricans,Parablennius marmoreus,YES,YES
+Hypoplectrus nigricans,Scartella cristata,YES,YES
+Hypoplectrus puella,Entomacrodus nigricans,YES,YES
+Hypoplectrus puella,invertebrates,YES,NF
+Hypoplectrus puella,invertebrates,YES,NF
+Hypoplectrus puella,invertebrates,YES,NF
+Hypoplectrus puella,invertebrates,YES,NF
+Hypoplectrus puella,invertebrates,YES,NF
+Hypoplectrus puella,Ophioblennius atlanticus,YES,YES
+Hypoplectrus puella,Parablennius marmoreus,YES,YES
+Hypoplectrus puella,Scartella cristata,YES,YES
+Hyporhamphus unifasciatus,invertebrates,YES,NF
+Hyporhamphus unifasciatus,invertebrates,YES,NF
+Hyporhamphus unifasciatus,plankton,YES,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,detritus,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,invertebrates,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plankton,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,plants/algae,NF,NF
+invertebrates,fish,NF,NO
+Kyphosus incisor,plants/algae,YES,NF
+Kyphosus sectatrix,plants/algae,YES,NF
+Kyphosus sectatrix,invertebrates,YES,NF
+Labrisomus nuchipinnis,invertebrates,YES,NF
+Labrisomus nuchipinnis,invertebrates,YES,NF
+Labrisomus nuchipinnis,invertebrates,YES,NF
+Labrisomus nuchipinnis,invertebrates,YES,NF
+Labrisomus nuchipinnis,invertebrates,YES,NF
+Labrisomus nuchipinnis,invertebrates,YES,NF
+Labrisomus nuchipinnis,invertebrates,YES,NF
+Lachnolaimus maximus,invertebrates,YES,NF
+Lachnolaimus maximus,invertebrates,YES,NF
+Lachnolaimus maximus,invertebrates,YES,NF
+Lachnolaimus maximus,invertebrates,YES,NF
+Lachnolaimus maximus,invertebrates,YES,NF
+Lachnolaimus maximus,invertebrates,YES,NF
+Lachnolaimus maximus,invertebrates,YES,NF
+Lachnolaimus maximus,invertebrates,YES,NF
+Lachnolaimus maximus,detritus,YES,NF
+Lactophrys bicaudalis,invertebrates,YES,NF
+Lactophrys bicaudalis,invertebrates,YES,NF
+Lactophrys bicaudalis,invertebrates,YES,NF
+Lactophrys bicaudalis,invertebrates,YES,NF
+Lactophrys bicaudalis,invertebrates,YES,NF
+Lactophrys bicaudalis,invertebrates,YES,NF
+Lactophrys bicaudalis,invertebrates,YES,NF
+Lactophrys bicaudalis,invertebrates,YES,NF
+Lactophrys bicaudalis,plants/algae,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,invertebrates,YES,NF
+Lactophrys trigonus,plants/algae,YES,NF
+Lactophrys triqueter,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,invertebrates,YES,NF
+Lactophrys triqueter,plants/algae,YES,NF
+Lutjanus analis,Acanthurus bahianus,YES,YES
+Lutjanus analis,Coryphopterus glaucofraenum,YES,YES
+Lutjanus analis,Diodon holocanthus,YES,YES
+Lutjanus analis,Diodon hystrix,YES,YES
+Lutjanus analis,Elacatinus evelynae,YES,YES
+Lutjanus analis,Fistularia tabacaria,YES,YES
+Lutjanus analis,Gnatholepis thompsoni,YES,YES
+Lutjanus analis,Haemulon aurolineatum,YES,YES
+Lutjanus analis,Haemulon flavolineatum,YES,YES
+Lutjanus analis,Haemulon plumierii,YES,YES
+Lutjanus analis,Halichoeres garnoti,YES,YES
+Lutjanus analis,Holocentrus adscensionis,YES,YES
+Lutjanus analis,invertebrates,YES,NF
+Lutjanus analis,invertebrates,YES,NF
+Lutjanus analis,invertebrates,YES,NF
+Lutjanus analis,invertebrates,YES,NF
+Lutjanus analis,invertebrates,YES,NF
+Lutjanus analis,invertebrates,YES,NF
+Lutjanus analis,invertebrates,YES,NF
+Lutjanus analis,Malacanthus plumieri,YES,YES
+Lutjanus analis,Monacanthus ciliatus,YES,YES
+Lutjanus analis,Pseudupeneus maculatus,YES,YES
+Lutjanus analis,Scarus vetula,YES,YES
+Lutjanus analis,Scorpaena plumieri,YES,YES
+Lutjanus analis,Sphoeroides spengleri,YES,YES
+Lutjanus apodus,Alphestes afer,YES,YES
+Lutjanus apodus,Atherinomorus stipes,YES,YES
+Lutjanus apodus,Aulostomus maculatus,YES,YES
+Lutjanus apodus,Azurina multilineata,YES,YES
+Lutjanus apodus,Bodianus rufus,YES,YES
+Lutjanus apodus,Brachygenys chrysargyreum,YES,YES
+Lutjanus apodus,Cantherhines pullus,YES,YES
+Lutjanus apodus,Cephalopholis cruentata,YES,YES
+Lutjanus apodus,Cephalopholis fulva,YES,YES
+Lutjanus apodus,Gymnothorax vicinus,YES,YES
+Lutjanus apodus,Haemulon album,YES,YES
+Lutjanus apodus,Haemulon aurolineatum,YES,YES
+Lutjanus apodus,Haemulon carbonarium,YES,YES
+Lutjanus apodus,Haemulon flavolineatum,YES,YES
+Lutjanus apodus,Haemulon macrostomum,YES,YES
+Lutjanus apodus,Haemulon parra,YES,YES
+Lutjanus apodus,Haemulon plumierii,YES,YES
+Lutjanus apodus,Haemulon sciurus,YES,YES
+Lutjanus apodus,Hypoatherina harringtonensis,YES,YES
+Lutjanus apodus,Hypoplectrus aberrans,YES,YES
+Lutjanus apodus,Hypoplectrus chlorurus,YES,YES
+Lutjanus apodus,Hypoplectrus nigricans,YES,YES
+Lutjanus apodus,Hypoplectrus puella,YES,YES
+Lutjanus apodus,Hyporhamphus unifasciatus,YES,YES
+Lutjanus apodus,invertebrates,YES,NF
+Lutjanus apodus,invertebrates,YES,NF
+Lutjanus apodus,invertebrates,YES,NF
+Lutjanus apodus,invertebrates,YES,NF
+Lutjanus apodus,invertebrates,YES,NF
+Lutjanus apodus,Scarus coelestinus,YES,YES
+Lutjanus apodus,Scarus guacamaia,YES,YES
+Lutjanus apodus,Scarus iseri,YES,YES
+Lutjanus apodus,Scarus taeniopterus,YES,YES
+Lutjanus apodus,Scarus vetula,YES,YES
+Lutjanus apodus,Scorpaena brasiliensis,YES,YES
+Lutjanus apodus,Scorpaena grandicornis,YES,YES
+Lutjanus apodus,Scorpaena inermis,YES,YES
+Lutjanus apodus,Scorpaena plumieri,YES,YES
+Lutjanus apodus,Scorpaenodes caribbaeus,YES,YES
+Lutjanus apodus,Serranus tigrinus,YES,YES
+Lutjanus apodus,Sparisoma aurofrenatum,YES,YES
+Lutjanus apodus,Sparisoma chrysopterum,YES,YES
+Lutjanus apodus,Sparisoma radians,YES,YES
+Lutjanus apodus,Sparisoma rubripinne,YES,YES
+Lutjanus apodus,Sparisoma viride,YES,YES
+Lutjanus apodus,Stegastes fuscus,YES,YES
+Lutjanus cyanopterus,Diodon holocanthus,YES,YES
+Lutjanus cyanopterus,Diodon hystrix,YES,YES
+Lutjanus cyanopterus,Haemulon aurolineatum,YES,YES
+Lutjanus cyanopterus,Haemulon sciurus,YES,YES
+Lutjanus cyanopterus,Harengula clupeola,YES,YES
+Lutjanus cyanopterus,Harengula humeralis,YES,YES
+Lutjanus cyanopterus,Hyporhamphus unifasciatus,YES,YES
+Lutjanus cyanopterus,Opisthonema oglinum,YES,YES
+Lutjanus cyanopterus,Scarus coelestinus,YES,YES
+Lutjanus cyanopterus,Scarus guacamaia,YES,YES
+Lutjanus cyanopterus,Scarus iseri,YES,YES
+Lutjanus cyanopterus,Scarus taeniopterus,YES,YES
+Lutjanus cyanopterus,Scarus vetula,YES,YES
+Lutjanus cyanopterus,Sparisoma aurofrenatum,YES,YES
+Lutjanus cyanopterus,Sparisoma chrysopterum,YES,YES
+Lutjanus cyanopterus,Sparisoma radians,YES,YES
+Lutjanus cyanopterus,Sparisoma rubripinne,YES,YES
+Lutjanus cyanopterus,Sparisoma viride,YES,YES
+Lutjanus cyanopterus,invertebrates,YES,NF
+Lutjanus griseus,Hyporhamphus unifasciatus,YES,YES
+Lutjanus griseus,invertebrates,YES,NF
+Lutjanus griseus,invertebrates,YES,NF
+Lutjanus griseus,invertebrates,YES,NF
+Lutjanus griseus,invertebrates,YES,NF
+Lutjanus griseus,plankton,YES,NF
+Lutjanus jocu,Atherinomorus stipes,YES,YES
+Lutjanus jocu,Aulostomus maculatus,YES,YES
+Lutjanus jocu,Brachygenys chrysargyreum,YES,YES
+Lutjanus jocu,Cephalopholis cruentata,YES,YES
+Lutjanus jocu,Cephalopholis fulva,YES,YES
+Lutjanus jocu,Clepticus parrae,YES,YES
+Lutjanus jocu,Gymnothorax vicinus,YES,YES
+Lutjanus jocu,Haemulon album,YES,YES
+Lutjanus jocu,Haemulon aurolineatum,YES,YES
+Lutjanus jocu,Haemulon carbonarium,YES,YES
+Lutjanus jocu,Haemulon flavolineatum,YES,YES
+Lutjanus jocu,Haemulon macrostomum,YES,YES
+Lutjanus jocu,Haemulon parra,YES,YES
+Lutjanus jocu,Haemulon plumierii,YES,YES
+Lutjanus jocu,Haemulon sciurus,YES,YES
+Lutjanus jocu,Holacanthus tricolor,YES,YES
+Lutjanus jocu,Holocentrus adscensionis,YES,YES
+Lutjanus jocu,Holocentrus rufus,YES,YES
+Lutjanus jocu,Hypoatherina harringtonensis,YES,YES
+Lutjanus jocu,Hyporhamphus unifasciatus,YES,YES
+Lutjanus jocu,invertebrates,YES,NF
+Lutjanus jocu,invertebrates,YES,NF
+Lutjanus jocu,invertebrates,YES,NF
+Lutjanus jocu,invertebrates,YES,NF
+Lutjanus jocu,invertebrates,YES,NF
+Lutjanus jocu,invertebrates,YES,NF
+Lutjanus jocu,invertebrates,YES,NF
+Lutjanus jocu,Melichthys niger,YES,YES
+Lutjanus jocu,Myrichthys breviceps,YES,YES
+Lutjanus jocu,Myrichthys ocellatus,YES,YES
+Lutjanus jocu,Myripristis jacobus,YES,YES
+Lutjanus jocu,Neoniphon marianus,YES,YES
+Lutjanus jocu,Neoniphon vexillarium,YES,YES
+Lutjanus jocu,Ophichthus ophis,YES,YES
+Lutjanus jocu,Opisthonema oglinum,YES,YES
+Lutjanus jocu,Pseudupeneus maculatus,YES,YES
+Lutjanus jocu,Sargocentron coruscum,YES,YES
+Lutjanus jocu,Scarus coelestinus,YES,YES
+Lutjanus jocu,Scarus guacamaia,YES,YES
+Lutjanus jocu,Scarus iseri,YES,YES
+Lutjanus jocu,Scarus taeniopterus,YES,YES
+Lutjanus jocu,Scarus vetula,YES,YES
+Lutjanus jocu,Sparisoma aurofrenatum,YES,YES
+Lutjanus jocu,Sparisoma chrysopterum,YES,YES
+Lutjanus jocu,Sparisoma radians,YES,YES
+Lutjanus jocu,Sparisoma rubripinne,YES,YES
+Lutjanus jocu,Sparisoma viride,YES,YES
+Lutjanus mahogoni,Atherinomorus stipes,YES,YES
+Lutjanus mahogoni,Holocentrus adscensionis,YES,YES
+Lutjanus mahogoni,Holocentrus rufus,YES,YES
+Lutjanus mahogoni,Hypoatherina harringtonensis,YES,YES
+Lutjanus mahogoni,invertebrates,YES,NF
+Lutjanus mahogoni,invertebrates,YES,NF
+Lutjanus mahogoni,invertebrates,YES,NF
+Lutjanus mahogoni,Myripristis jacobus,YES,YES
+Lutjanus mahogoni,Neoniphon marianus,YES,YES
+Lutjanus mahogoni,Neoniphon vexillarium,YES,YES
+Lutjanus mahogoni,Sargocentron coruscum,YES,YES
+Lutjanus mahogoni,Synodus foetens,YES,YES
+Lutjanus mahogoni,Synodus intermedius,YES,YES
+Lutjanus mahogoni,Synodus synodus,YES,YES
+Lutjanus synagris,Anchoa hepsetus,YES,YES
+Lutjanus synagris,Anchoa lyolepis,YES,YES
+Lutjanus synagris,Atherinomorus stipes,YES,YES
+Lutjanus synagris,Chilomycterus antennatus,YES,YES
+Lutjanus synagris,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Lutjanus synagris,Diodon holocanthus,YES,YES
+Lutjanus synagris,Diodon hystrix,YES,YES
+Lutjanus synagris,Heteroconger longissimus,YES,YES
+Lutjanus synagris,Hypoatherina harringtonensis,YES,YES
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,invertebrates,YES,NF
+Lutjanus synagris,Phaeoptyx conklini,YES,YES
+Lutjanus synagris,plants/algae,YES,NF
+Malacanthus plumieri,Halichoeres bivittatus,YES,YES
+Malacanthus plumieri,Halichoeres garnoti,YES,YES
+Malacanthus plumieri,Halichoeres maculipinna,YES,YES
+Malacanthus plumieri,Halichoeres poeyi,YES,YES
+Malacanthus plumieri,Halichoeres radiatus,YES,YES
+Malacanthus plumieri,Heteroconger longissimus,YES,YES
+Malacanthus plumieri,invertebrates,YES,NF
+Malacanthus plumieri,invertebrates,YES,NF
+Malacanthus plumieri,invertebrates,YES,NF
+Malacanthus plumieri,invertebrates,YES,NF
+Malacanthus plumieri,invertebrates,YES,NF
+Malacanthus plumieri,invertebrates,YES,NF
+Malacanthus plumieri,invertebrates,YES,NF
+Malacanthus plumieri,invertebrates,YES,NF
+Malacanthus plumieri,invertebrates,YES,NF
+Megalops atlanticus,Atherinomorus stipes,YES,YES
+Megalops atlanticus,Hypoatherina harringtonensis,YES,YES
+Megalops atlanticus,plankton,YES,NF
+Megalops atlanticus,invertebrates,YES,NF
+Megalops atlanticus,plants/algae,YES,NF
+Melichthys niger,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Melichthys niger,invertebrates,YES,NF
+Melichthys niger,invertebrates,YES,NF
+Melichthys niger,invertebrates,YES,NF
+Melichthys niger,invertebrates,YES,NF
+Melichthys niger,plankton,YES,NF
+Melichthys niger,plants/algae,YES,NF
+Melichthys niger,plants/algae,YES,NF
+Melichthys niger,gelatinous animals,YES,NF
+Microspathodon chrysurus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Microspathodon chrysurus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Microspathodon chrysurus,detritus,YES,NF
+Microspathodon chrysurus,invertebrates,YES,NF
+Microspathodon chrysurus,invertebrates,YES,NF
+Microspathodon chrysurus,invertebrates,YES,NF
+Microspathodon chrysurus,invertebrates,YES,NF
+Microspathodon chrysurus,invertebrates,YES,NF
+Microspathodon chrysurus,plants/algae,YES,NF
+Microspathodon chrysurus,plants/algae,YES,NF
+Monacanthus ciliatus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Monacanthus ciliatus,detritus,YES,NF
+Monacanthus ciliatus,invertebrates,YES,NF
+Monacanthus ciliatus,invertebrates,YES,NF
+Monacanthus ciliatus,invertebrates,YES,NF
+Monacanthus ciliatus,invertebrates,YES,NF
+Monacanthus ciliatus,invertebrates,YES,NF
+Monacanthus ciliatus,invertebrates,YES,NF
+Monacanthus ciliatus,invertebrates,YES,NF
+Monacanthus ciliatus,invertebrates,YES,NF
+Monacanthus ciliatus,plants/algae,YES,NF
+Monacanthus ciliatus,plants/algae,YES,NF
+Monacanthus ciliatus,plankton,YES,NF
+Mugil curema,detritus,YES,NF
+Mugil curema,plants/algae,YES,NF
+Mugil curema,plankton,YES,NF
+Mugil curema,invertebrates,YES,NF
+Mugil curema,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mulloidichthys martinicus,invertebrates,YES,NF
+Mustelus canis,Abudefduf saxatilis,YES,YES
+Mustelus canis,Abudefduf taurus,YES,YES
+Mustelus canis,Acanthurus bahianus,YES,YES
+Mustelus canis,Acanthurus chirurgus,YES,YES
+Mustelus canis,Acanthurus coeruleus,YES,YES
+Mustelus canis,Amblycirrhitus pinos,YES,YES
+Mustelus canis,Anchoa hepsetus,YES,YES
+Mustelus canis,Anchoa lyolepis,YES,YES
+Mustelus canis,Anisotremus virginicus,YES,YES
+Mustelus canis,Antennarius multiocellatus,YES,YES
+Mustelus canis,Antennarius striatus,YES,YES
+Mustelus canis,Apogon maculatus,YES,YES
+Mustelus canis,Atherinomorus stipes,YES,YES
+Mustelus canis,Aulostomus maculatus,YES,YES
+Mustelus canis,Azurina cyanea,YES,YES
+Mustelus canis,Azurina multilineata,YES,YES
+Mustelus canis,Brachygenys chrysargyreum,YES,YES
+Mustelus canis,Cantherhines pullus,YES,YES
+Mustelus canis,Cephalopholis cruentata,YES,YES
+Mustelus canis,Cephalopholis fulva,YES,YES
+Mustelus canis,Chaetodon capistratus,YES,YES
+Mustelus canis,Chaetodon sedentarius,YES,YES
+Mustelus canis,Chaetodon striatus,YES,YES
+Mustelus canis,Clepticus parrae,YES,YES
+Mustelus canis,Diplodus caudimacula,YES,YES
+Mustelus canis,Echidna catenata,YES,YES
+Mustelus canis,Eques lanceolatus,YES,YES
+Mustelus canis,Equetus punctatus,YES,YES
+Mustelus canis,Eucinostomus argenteus,YES,YES
+Mustelus canis,Gerres cinereus,YES,YES
+Mustelus canis,Gramma loreto,YES,YES
+Mustelus canis,Gramma melacara,YES,YES
+Mustelus canis,Gymnothorax vicinus,YES,YES
+Mustelus canis,Haemulon aurolineatum,YES,YES
+Mustelus canis,Haemulon carbonarium,YES,YES
+Mustelus canis,Haemulon flavolineatum,YES,YES
+Mustelus canis,Haemulon vittatum,YES,YES
+Mustelus canis,Halichoeres bivittatus,YES,YES
+Mustelus canis,Halichoeres garnoti,YES,YES
+Mustelus canis,Halichoeres maculipinna,YES,YES
+Mustelus canis,Halichoeres radiatus,YES,YES
+Mustelus canis,Harengula clupeola,YES,YES
+Mustelus canis,Harengula humeralis,YES,YES
+Mustelus canis,Hemiramphus balao,YES,YES
+Mustelus canis,Hemiramphus brasiliensis,YES,YES
+Mustelus canis,Heteroconger longissimus,YES,YES
+Mustelus canis,Holocentrus adscensionis,YES,YES
+Mustelus canis,Holocentrus rufus,YES,YES
+Mustelus canis,Hypoatherina harringtonensis,YES,YES
+Mustelus canis,Hypoplectrus aberrans,YES,YES
+Mustelus canis,Hypoplectrus chlorurus,YES,YES
+Mustelus canis,Hypoplectrus nigricans,YES,YES
+Mustelus canis,Hypoplectrus puella,YES,YES
+Mustelus canis,Hyporhamphus unifasciatus,YES,YES
+Mustelus canis,invertebrates,YES,NF
+Mustelus canis,invertebrates,YES,NF
+Mustelus canis,invertebrates,YES,NF
+Mustelus canis,invertebrates,YES,NF
+Mustelus canis,invertebrates,YES,NF
+Mustelus canis,invertebrates,YES,NF
+Mustelus canis,invertebrates,YES,NF
+Mustelus canis,invertebrates,YES,NF
+Mustelus canis,invertebrates,YES,NF
+Mustelus canis,Labrisomus nuchipinnis,YES,YES
+Mustelus canis,Lutjanus mahogoni,YES,YES
+Mustelus canis,Melichthys niger,YES,YES
+Mustelus canis,Microspathodon chrysurus,YES,YES
+Mustelus canis,Monacanthus ciliatus,YES,YES
+Mustelus canis,Mugil curema,YES,YES
+Mustelus canis,Mulloidichthys martinicus,YES,YES
+Mustelus canis,Myrichthys breviceps,YES,YES
+Mustelus canis,Myrichthys ocellatus,YES,YES
+Mustelus canis,Myripristis jacobus,YES,YES
+Mustelus canis,Neoniphon marianus,YES,YES
+Mustelus canis,Neoniphon vexillarium,YES,YES
+Mustelus canis,Odontoscion dentex,YES,YES
+Mustelus canis,Oligoplites saurus,YES,YES
+Mustelus canis,Ophioblennius atlanticus,YES,YES
+Mustelus canis,Opisthonema oglinum,YES,YES
+Mustelus canis,Opistognathus aurifrons,YES,YES
+Mustelus canis,Opistognathus maxillosus,YES,YES
+Mustelus canis,Paranthias furcifer,YES,YES
+Mustelus canis,Pareques acuminatus,YES,YES
+Mustelus canis,Pempheris schomburgkii,YES,YES
+Mustelus canis,Phaeoptyx conklini,YES,YES
+Mustelus canis,Platybelone argalus,YES,YES
+Mustelus canis,Prognathodes aculeatus,YES,YES
+Mustelus canis,Pseudupeneus maculatus,YES,YES
+Mustelus canis,Rypticus saponaceus,YES,YES
+Mustelus canis,Sargocentron coruscum,YES,YES
+Mustelus canis,Scartella cristata,YES,YES
+Mustelus canis,Scarus coelestinus,YES,YES
+Mustelus canis,Scarus guacamaia,YES,YES
+Mustelus canis,Scarus vetula,YES,YES
+Mustelus canis,Scorpaena grandicornis,YES,YES
+Mustelus canis,Scorpaenodes caribbaeus,YES,YES
+Mustelus canis,Serranus tigrinus,YES,YES
+Mustelus canis,Sparisoma chrysopterum,YES,YES
+Mustelus canis,Sparisoma radians,YES,YES
+Mustelus canis,Sphoeroides spengleri,YES,YES
+Mustelus canis,Stegastes fuscus,YES,YES
+Mustelus canis,Stegastes leucostictus,YES,YES
+Mustelus canis,Stegastes planifrons,YES,YES
+Mustelus canis,Stegastes variabilis,YES,YES
+Mustelus canis,Strongylura timucu,YES,YES
+Mustelus canis,Synodus foetens,YES,YES
+Mustelus canis,Synodus synodus,YES,YES
+Mustelus canis,Thalassoma bifasciatum,YES,YES
+Mustelus canis,Xyrichtys novacula,YES,YES
+Mustelus canis,Xyrichtys splendens,YES,YES
+Mustelus canis,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Mycteroperca bonaci,Fistularia tabacaria,YES,YES
+Mycteroperca bonaci,Haemulon flavolineatum,YES,YES
+Mycteroperca tigris,Acanthurus bahianus,YES,YES
+Mycteroperca tigris,Acanthurus chirurgus,YES,YES
+Mycteroperca tigris,Acanthurus coeruleus,YES,YES
+Mycteroperca tigris,Atherinomorus stipes,YES,YES
+Mycteroperca tigris,Brachygenys chrysargyreum,YES,YES
+Mycteroperca tigris,Cantherhines pullus,YES,YES
+Mycteroperca tigris,Haemulon album,YES,YES
+Mycteroperca tigris,Haemulon aurolineatum,YES,YES
+Mycteroperca tigris,Haemulon carbonarium,YES,YES
+Mycteroperca tigris,Haemulon flavolineatum,YES,YES
+Mycteroperca tigris,Haemulon macrostomum,YES,YES
+Mycteroperca tigris,Haemulon parra,YES,YES
+Mycteroperca tigris,Haemulon plumierii,YES,YES
+Mycteroperca tigris,Haemulon sciurus,YES,YES
+Mycteroperca tigris,Hypoatherina harringtonensis,YES,YES
+Mycteroperca tigris,Hyporhamphus unifasciatus,YES,YES
+Mycteroperca tigris,Odontoscion dentex,YES,YES
+Mycteroperca tigris,Ophioblennius atlanticus,YES,YES
+Mycteroperca tigris,Scarus coelestinus,YES,YES
+Mycteroperca tigris,Scarus guacamaia,YES,YES
+Mycteroperca tigris,Scarus iseri,YES,YES
+Mycteroperca tigris,Scarus taeniopterus,YES,YES
+Mycteroperca tigris,Scarus vetula,YES,YES
+Mycteroperca tigris,Sparisoma aurofrenatum,YES,YES
+Mycteroperca tigris,Sparisoma chrysopterum,YES,YES
+Mycteroperca tigris,Sparisoma radians,YES,YES
+Mycteroperca tigris,Sparisoma rubripinne,YES,YES
+Mycteroperca tigris,Sparisoma viride,YES,YES
+Mycteroperca tigris,Stegastes fuscus,YES,YES
+Mycteroperca tigris,Stegastes planifrons,YES,YES
+Mycteroperca venenosa,Abudefduf saxatilis,YES,YES
+Mycteroperca venenosa,Acanthurus bahianus,YES,YES
+Mycteroperca venenosa,Alphestes afer,YES,YES
+Mycteroperca venenosa,Aluterus schoepfii,YES,YES
+Mycteroperca venenosa,Aluterus scriptus,YES,YES
+Mycteroperca venenosa,Atherinomorus stipes,YES,YES
+Mycteroperca venenosa,Aulostomus maculatus,YES,YES
+Mycteroperca venenosa,Azurina cyanea,YES,YES
+Mycteroperca venenosa,Azurina multilineata,YES,YES
+Mycteroperca venenosa,Cantherhines macrocerus,YES,YES
+Mycteroperca venenosa,Cantherhines pullus,YES,YES
+Mycteroperca venenosa,Caranx ruber,YES,YES
+Mycteroperca venenosa,Cephalopholis cruentata,YES,YES
+Mycteroperca venenosa,Cephalopholis fulva,YES,YES
+Mycteroperca venenosa,Epinephelus adscensionis,YES,YES
+Mycteroperca venenosa,Epinephelus guttatus,YES,YES
+Mycteroperca venenosa,Epinephelus itajara,YES,YES
+Mycteroperca venenosa,Epinephelus striatus,YES,YES
+Mycteroperca venenosa,Haemulon flavolineatum,YES,YES
+Mycteroperca venenosa,Holocentrus adscensionis,YES,YES
+Mycteroperca venenosa,Holocentrus rufus,YES,YES
+Mycteroperca venenosa,Hypoatherina harringtonensis,YES,YES
+Mycteroperca venenosa,Hypoplectrus aberrans,YES,YES
+Mycteroperca venenosa,Hypoplectrus chlorurus,YES,YES
+Mycteroperca venenosa,Hypoplectrus nigricans,YES,YES
+Mycteroperca venenosa,Hypoplectrus puella,YES,YES
+Mycteroperca venenosa,invertebrates,YES,NF
+Mycteroperca venenosa,invertebrates,YES,NF
+Mycteroperca venenosa,Monacanthus ciliatus,YES,YES
+Mycteroperca venenosa,Mycteroperca bonaci,YES,YES
+Mycteroperca venenosa,Mycteroperca tigris,YES,YES
+Mycteroperca venenosa,Mycteroperca venenosa,YES,YES
+Mycteroperca venenosa,Myripristis jacobus,YES,YES
+Mycteroperca venenosa,Neoniphon marianus,YES,YES
+Mycteroperca venenosa,Neoniphon vexillarium,YES,YES
+Mycteroperca venenosa,Paranthias furcifer,YES,YES
+Mycteroperca venenosa,Sargocentron coruscum,YES,YES
+Mycteroperca venenosa,Scarus coelestinus,YES,YES
+Mycteroperca venenosa,Scarus guacamaia,YES,YES
+Mycteroperca venenosa,Scarus iseri,YES,YES
+Mycteroperca venenosa,Scarus taeniopterus,YES,YES
+Mycteroperca venenosa,Scarus vetula,YES,YES
+Mycteroperca venenosa,Serranus tigrinus,YES,YES
+Mycteroperca venenosa,Sparisoma aurofrenatum,YES,YES
+Mycteroperca venenosa,Sparisoma chrysopterum,YES,YES
+Mycteroperca venenosa,Sparisoma radians,YES,YES
+Mycteroperca venenosa,Sparisoma rubripinne,YES,YES
+Mycteroperca venenosa,Sparisoma viride,YES,YES
+Mycteroperca venenosa,Stegastes fuscus,YES,YES
+Mycteroperca venenosa,Stegastes leucostictus,YES,YES
+Mycteroperca venenosa,Stegastes planifrons,YES,YES
+Mycteroperca venenosa,Stegastes variabilis,YES,YES
+Mycteroperca venenosa,Synodus intermedius,YES,YES
+Mycteroperca venenosa,Thalassoma bifasciatum,YES,YES
+Myrichthys breviceps,invertebrates,YES,NF
+Myrichthys breviceps,invertebrates,YES,NF
+Myrichthys breviceps,invertebrates,YES,NF
+Myrichthys ocellatus,invertebrates,YES,NF
+Myrichthys ocellatus,invertebrates,YES,NF
+Myrichthys ocellatus,invertebrates,YES,NF
+Myrichthys ocellatus,invertebrates,YES,NF
+Myripristis jacobus,invertebrates,YES,NF
+Myripristis jacobus,invertebrates,YES,NF
+Myripristis jacobus,invertebrates,YES,NF
+Myripristis jacobus,invertebrates,YES,NF
+Myripristis jacobus,invertebrates,YES,NF
+Myripristis jacobus,invertebrates,YES,NF
+Myripristis jacobus,detritus,YES,NF
+Negaprion brevirostris,Abudefduf saxatilis,YES,YES
+Negaprion brevirostris,Abudefduf taurus,YES,YES
+Negaprion brevirostris,Acanthurus bahianus,YES,YES
+Negaprion brevirostris,Acanthurus chirurgus,YES,YES
+Negaprion brevirostris,Acanthurus coeruleus,YES,YES
+Negaprion brevirostris,Aetobatus narinari,YES,YES
+Negaprion brevirostris,Amblycirrhitus pinos,YES,YES
+Negaprion brevirostris,Anchoa hepsetus,YES,YES
+Negaprion brevirostris,Anchoa lyolepis,YES,YES
+Negaprion brevirostris,Anisotremus virginicus,YES,YES
+Negaprion brevirostris,Antennarius multiocellatus,YES,YES
+Negaprion brevirostris,Antennarius striatus,YES,YES
+Negaprion brevirostris,Apogon maculatus,YES,YES
+Negaprion brevirostris,Atherinomorus stipes,YES,YES
+Negaprion brevirostris,Aulostomus maculatus,YES,YES
+Negaprion brevirostris,Azurina cyanea,YES,YES
+Negaprion brevirostris,Azurina multilineata,YES,YES
+Negaprion brevirostris,Brachygenys chrysargyreum,YES,YES
+Negaprion brevirostris,Cantherhines pullus,YES,YES
+Negaprion brevirostris,Cephalopholis cruentata,YES,YES
+Negaprion brevirostris,Cephalopholis fulva,YES,YES
+Negaprion brevirostris,Chaetodon capistratus,YES,YES
+Negaprion brevirostris,Chaetodon sedentarius,YES,YES
+Negaprion brevirostris,Chaetodon striatus,YES,YES
+Negaprion brevirostris,Clepticus parrae,YES,YES
+Negaprion brevirostris,detritus,YES,NF
+Negaprion brevirostris,Diplodus caudimacula,YES,YES
+Negaprion brevirostris,Echidna catenata,YES,YES
+Negaprion brevirostris,Eques lanceolatus,YES,YES
+Negaprion brevirostris,Equetus punctatus,YES,YES
+Negaprion brevirostris,Eucinostomus argenteus,YES,YES
+Negaprion brevirostris,Gerres cinereus,YES,YES
+Negaprion brevirostris,Gramma loreto,YES,YES
+Negaprion brevirostris,Gramma melacara,YES,YES
+Negaprion brevirostris,Gymnothorax vicinus,YES,YES
+Negaprion brevirostris,Haemulon aurolineatum,YES,YES
+Negaprion brevirostris,Haemulon carbonarium,YES,YES
+Negaprion brevirostris,Haemulon flavolineatum,YES,YES
+Negaprion brevirostris,Haemulon vittatum,YES,YES
+Negaprion brevirostris,Halichoeres bivittatus,YES,YES
+Negaprion brevirostris,Halichoeres garnoti,YES,YES
+Negaprion brevirostris,Halichoeres maculipinna,YES,YES
+Negaprion brevirostris,Halichoeres radiatus,YES,YES
+Negaprion brevirostris,Harengula clupeola,YES,YES
+Negaprion brevirostris,Harengula humeralis,YES,YES
+Negaprion brevirostris,Hemiramphus balao,YES,YES
+Negaprion brevirostris,Hemiramphus brasiliensis,YES,YES
+Negaprion brevirostris,Heteroconger longissimus,YES,YES
+Negaprion brevirostris,Holocentrus adscensionis,YES,YES
+Negaprion brevirostris,Holocentrus rufus,YES,YES
+Negaprion brevirostris,Hypanus americanus,YES,YES
+Negaprion brevirostris,Hypoatherina harringtonensis,YES,YES
+Negaprion brevirostris,Hypoplectrus aberrans,YES,YES
+Negaprion brevirostris,Hypoplectrus chlorurus,YES,YES
+Negaprion brevirostris,Hypoplectrus nigricans,YES,YES
+Negaprion brevirostris,Hypoplectrus puella,YES,YES
+Negaprion brevirostris,Hyporhamphus unifasciatus,YES,YES
+Negaprion brevirostris,invertebrates,YES,NF
+Negaprion brevirostris,invertebrates,YES,NF
+Negaprion brevirostris,Labrisomus nuchipinnis,YES,YES
+Negaprion brevirostris,Lutjanus mahogoni,YES,YES
+Negaprion brevirostris,Melichthys niger,YES,YES
+Negaprion brevirostris,Microspathodon chrysurus,YES,YES
+Negaprion brevirostris,Monacanthus ciliatus,YES,YES
+Negaprion brevirostris,Mugil curema,YES,YES
+Negaprion brevirostris,Mulloidichthys martinicus,YES,YES
+Negaprion brevirostris,Myrichthys breviceps,YES,YES
+Negaprion brevirostris,Myrichthys ocellatus,YES,YES
+Negaprion brevirostris,Myripristis jacobus,YES,YES
+Negaprion brevirostris,Neoniphon marianus,YES,YES
+Negaprion brevirostris,Neoniphon vexillarium,YES,YES
+Negaprion brevirostris,Odontoscion dentex,YES,YES
+Negaprion brevirostris,Oligoplites saurus,YES,YES
+Negaprion brevirostris,Ophioblennius atlanticus,YES,YES
+Negaprion brevirostris,Opisthonema oglinum,YES,YES
+Negaprion brevirostris,Opistognathus aurifrons,YES,YES
+Negaprion brevirostris,Opistognathus maxillosus,YES,YES
+Negaprion brevirostris,Paranthias furcifer,YES,YES
+Negaprion brevirostris,Pareques acuminatus,YES,YES
+Negaprion brevirostris,Pempheris schomburgkii,YES,YES
+Negaprion brevirostris,Phaeoptyx conklini,YES,YES
+Negaprion brevirostris,Platybelone argalus,YES,YES
+Negaprion brevirostris,Priacanthus arenatus,YES,YES
+Negaprion brevirostris,Prognathodes aculeatus,YES,YES
+Negaprion brevirostris,Pseudupeneus maculatus,YES,YES
+Negaprion brevirostris,Rypticus saponaceus,YES,YES
+Negaprion brevirostris,Sargocentron coruscum,YES,YES
+Negaprion brevirostris,Scartella cristata,YES,YES
+Negaprion brevirostris,Scarus iseri,YES,YES
+Negaprion brevirostris,Scarus taeniopterus,YES,YES
+Negaprion brevirostris,Scorpaena grandicornis,YES,YES
+Negaprion brevirostris,Scorpaenodes caribbaeus,YES,YES
+Negaprion brevirostris,Serranus tigrinus,YES,YES
+Negaprion brevirostris,Sparisoma aurofrenatum,YES,YES
+Negaprion brevirostris,Sparisoma radians,YES,YES
+Negaprion brevirostris,Sphoeroides spengleri,YES,YES
+Negaprion brevirostris,Stegastes fuscus,YES,YES
+Negaprion brevirostris,Stegastes leucostictus,YES,YES
+Negaprion brevirostris,Stegastes planifrons,YES,YES
+Negaprion brevirostris,Stegastes variabilis,YES,YES
+Negaprion brevirostris,Strongylura timucu,YES,YES
+Negaprion brevirostris,Synodus foetens,YES,YES
+Negaprion brevirostris,Synodus synodus,YES,YES
+Negaprion brevirostris,Thalassoma bifasciatum,YES,YES
+Negaprion brevirostris,Xyrichtys novacula,YES,YES
+Negaprion brevirostris,Xyrichtys splendens,YES,YES
+Negaprion brevirostris,vertebrates,YES,NF
+Neoniphon marianus,invertebrates,YES,NF
+Neoniphon marianus,invertebrates,YES,NF
+Neoniphon marianus,invertebrates,YES,NF
+Neoniphon vexillarium,Acanthurus bahianus,YES,YES
+Neoniphon vexillarium,Acanthurus chirurgus,YES,YES
+Neoniphon vexillarium,Acanthurus coeruleus,YES,YES
+Neoniphon vexillarium,invertebrates,YES,NF
+Neoniphon vexillarium,invertebrates,YES,NF
+Neoniphon vexillarium,invertebrates,YES,NF
+Neoniphon vexillarium,invertebrates,YES,NF
+Neoniphon vexillarium,invertebrates,YES,NF
+Neoniphon vexillarium,invertebrates,YES,NF
+Neoniphon vexillarium,invertebrates,YES,NF
+Ocyurus chrysurus,Hyporhamphus unifasciatus,YES,YES
+Ocyurus chrysurus,invertebrates,YES,NF
+Ocyurus chrysurus,invertebrates,YES,NF
+Ocyurus chrysurus,invertebrates,YES,NF
+Ocyurus chrysurus,invertebrates,YES,NF
+Ocyurus chrysurus,invertebrates,YES,NF
+Ocyurus chrysurus,invertebrates,YES,NF
+Ocyurus chrysurus,invertebrates,YES,NF
+Ocyurus chrysurus,invertebrates,YES,NF
+Ocyurus chrysurus,gelatinous animals,YES,NF
+Ocyurus chrysurus,plankton,YES,NF
+Odontoscion dentex,invertebrates,YES,NF
+Odontoscion dentex,invertebrates,YES,NF
+Odontoscion dentex,invertebrates,YES,NF
+Odontoscion dentex,invertebrates,YES,NF
+Odontoscion dentex,plankton,YES,NF
+Ogcocephalus nasutus,invertebrates,YES,NF
+Ogcocephalus nasutus,invertebrates,YES,NF
+Ogcocephalus nasutus,invertebrates,YES,NF
+Ogcocephalus nasutus,invertebrates,YES,NF
+Ogcocephalus nasutus,invertebrates,YES,NF
+Ogcocephalus nasutus,plants/algae,YES,NF
+Ogcocephalus nasutus,Sphoeroides spengleri,YES,YES
+Oligoplites saurus,Hyporhamphus unifasciatus,YES,YES
+Oligoplites saurus,invertebrates,YES,NF
+Oligoplites saurus,detritus,YES,NF
+Oligoplites saurus,plankton,YES,NF
+Ophichthus ophis,Haemulon aurolineatum,YES,YES
+Ophichthus ophis,invertebrates,YES,NF
+Ophioblennius atlanticus,detritus,YES,NF
+Ophioblennius atlanticus,invertebrates,YES,NF
+Ophioblennius atlanticus,plants/algae,YES,NF
+Ophioblennius atlanticus,plankton,YES,NF
+Opisthonema oglinum,invertebrates,YES,NF
+Opisthonema oglinum,invertebrates,YES,NF
+Opisthonema oglinum,invertebrates,YES,NF
+Opisthonema oglinum,gelatinous animals,YES,NF
+Opisthonema oglinum,plankton,YES,NF
+Opisthonema oglinum,detritus,YES,NF
+Opistognathus aurifrons,invertebrates,YES,NF
+Opistognathus aurifrons,gelatinous animals,YES,NF
+Opistognathus aurifrons,plankton,YES,NF
+Opistognathus maxillosus,invertebrates,YES,NF
+Opistognathus maxillosus,invertebrates,YES,NF
+Opistognathus maxillosus,invertebrates,YES,NF
+Opistognathus maxillosus,invertebrates,YES,NF
+Opistognathus whitehursti,invertebrates,YES,NF
+Opistognathus whitehursti,invertebrates,YES,NF
+Opistognathus whitehursti,invertebrates,YES,NF
+Opistognathus whitehursti,invertebrates,YES,NF
+Parablennius marmoreus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Parablennius marmoreus,detritus,YES,NF
+Parablennius marmoreus,invertebrates,YES,NF
+Parablennius marmoreus,invertebrates,YES,NF
+Parablennius marmoreus,plants/algae,YES,NF
+Parablennius marmoreus,plants/algae,YES,NF
+Parablennius marmoreus,plankton,YES,NF
+Paranthias furcifer,invertebrates,YES,NF
+Paranthias furcifer,invertebrates,YES,NF
+Paranthias furcifer,invertebrates,YES,NF
+Paranthias furcifer,plankton,YES,NF
+Pareques acuminatus,invertebrates,YES,NF
+Pareques acuminatus,invertebrates,YES,NF
+Pareques acuminatus,invertebrates,YES,NF
+Pareques acuminatus,invertebrates,YES,NF
+Pareques acuminatus,invertebrates,YES,NF
+Pempheris schomburgkii,invertebrates,YES,NF
+Pempheris schomburgkii,invertebrates,YES,NF
+Pempheris schomburgkii,invertebrates,YES,NF
+Pempheris schomburgkii,plankton,YES,NF
+Phaeoptyx conklini,invertebrates,YES,NF
+Phaeoptyx conklini,invertebrates,YES,NF
+Phaeoptyx conklini,invertebrates,YES,NF
+Phaeoptyx conklini,invertebrates,YES,NF
+Phaeoptyx conklini,invertebrates,YES,NF
+plankton,invertebrates,NF,NF
+plankton,plankton,NF,NF
+Platybelone argalus,Hyporhamphus unifasciatus,YES,YES
+Platybelone argalus,invertebrates,YES,NF
+Pomacanthus arcuatus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Pomacanthus arcuatus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Pomacanthus arcuatus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Pomacanthus arcuatus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Pomacanthus arcuatus,invertebrates,YES,NF
+Pomacanthus arcuatus,invertebrates,YES,NF
+Pomacanthus arcuatus,invertebrates,YES,NF
+Pomacanthus arcuatus,plants/algae,YES,NF
+Pomacanthus arcuatus,plants/algae,YES,NF
+Pomacanthus paru,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Pomacanthus paru,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Pomacanthus paru,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Pomacanthus paru,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Pomacanthus paru,invertebrates,YES,NF
+Pomacanthus paru,invertebrates,YES,NF
+Pomacanthus paru,invertebrates,YES,NF
+Pomacanthus paru,plants/algae,YES,NF
+Pomacanthus paru,plants/algae,YES,NF
+Pomacanthus paru,detritus,YES,NF
+Priacanthus arenatus,Hyporhamphus unifasciatus,YES,YES
+Priacanthus arenatus,invertebrates,YES,NF
+Priacanthus arenatus,invertebrates,YES,NF
+Priacanthus arenatus,invertebrates,YES,NF
+Priacanthus arenatus,invertebrates,YES,NF
+Priacanthus arenatus,invertebrates,YES,NF
+Priacanthus arenatus,invertebrates,YES,NF
+Priacanthus arenatus,invertebrates,YES,NF
+Priacanthus arenatus,invertebrates,YES,NF
+Priacanthus arenatus,invertebrates,YES,NF
+Priacanthus arenatus,plankton,YES,NF
+Priacanthus arenatus,detritus,YES,NF
+Prognathodes aculeatus,invertebrates,YES,NF
+Prognathodes aculeatus,invertebrates,YES,NF
+Prognathodes aculeatus,invertebrates,YES,NF
+Prognathodes aculeatus,invertebrates,YES,NF
+Prognathodes aculeatus,invertebrates,YES,NF
+Pseudupeneus maculatus,Coryphopterus glaucofraenum,YES,YES
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Pseudupeneus maculatus,invertebrates,YES,NF
+Rhizoprionodon porosus,Abudefduf saxatilis,YES,YES
+Rhizoprionodon porosus,Abudefduf taurus,YES,YES
+Rhizoprionodon porosus,Acanthurus bahianus,YES,YES
+Rhizoprionodon porosus,Acanthurus chirurgus,YES,YES
+Rhizoprionodon porosus,Acanthurus coeruleus,YES,YES
+Rhizoprionodon porosus,Amblycirrhitus pinos,YES,YES
+Rhizoprionodon porosus,Anchoa hepsetus,YES,YES
+Rhizoprionodon porosus,Anchoa lyolepis,YES,YES
+Rhizoprionodon porosus,Anisotremus virginicus,YES,YES
+Rhizoprionodon porosus,Antennarius multiocellatus,YES,YES
+Rhizoprionodon porosus,Antennarius striatus,YES,YES
+Rhizoprionodon porosus,Apogon maculatus,YES,YES
+Rhizoprionodon porosus,Atherinomorus stipes,YES,YES
+Rhizoprionodon porosus,Aulostomus maculatus,YES,YES
+Rhizoprionodon porosus,Azurina cyanea,YES,YES
+Rhizoprionodon porosus,Azurina multilineata,YES,YES
+Rhizoprionodon porosus,Brachygenys chrysargyreum,YES,YES
+Rhizoprionodon porosus,Cantherhines pullus,YES,YES
+Rhizoprionodon porosus,Cephalopholis cruentata,YES,YES
+Rhizoprionodon porosus,Cephalopholis fulva,YES,YES
+Rhizoprionodon porosus,Chaetodon capistratus,YES,YES
+Rhizoprionodon porosus,Chaetodon sedentarius,YES,YES
+Rhizoprionodon porosus,Chaetodon striatus,YES,YES
+Rhizoprionodon porosus,Clepticus parrae,YES,YES
+Rhizoprionodon porosus,Diplodus caudimacula,YES,YES
+Rhizoprionodon porosus,Echidna catenata,YES,YES
+Rhizoprionodon porosus,Eques lanceolatus,YES,YES
+Rhizoprionodon porosus,Equetus punctatus,YES,YES
+Rhizoprionodon porosus,Eucinostomus argenteus,YES,YES
+Rhizoprionodon porosus,Gerres cinereus,YES,YES
+Rhizoprionodon porosus,Gramma loreto,YES,YES
+Rhizoprionodon porosus,Gramma melacara,YES,YES
+Rhizoprionodon porosus,Gymnothorax vicinus,YES,YES
+Rhizoprionodon porosus,Haemulon aurolineatum,YES,YES
+Rhizoprionodon porosus,Haemulon carbonarium,YES,YES
+Rhizoprionodon porosus,Haemulon flavolineatum,YES,YES
+Rhizoprionodon porosus,Haemulon vittatum,YES,YES
+Rhizoprionodon porosus,Halichoeres bivittatus,YES,YES
+Rhizoprionodon porosus,Halichoeres garnoti,YES,YES
+Rhizoprionodon porosus,Halichoeres maculipinna,YES,YES
+Rhizoprionodon porosus,Halichoeres radiatus,YES,YES
+Rhizoprionodon porosus,Harengula clupeola,YES,YES
+Rhizoprionodon porosus,Harengula humeralis,YES,YES
+Rhizoprionodon porosus,Hemiramphus balao,YES,YES
+Rhizoprionodon porosus,Hemiramphus brasiliensis,YES,YES
+Rhizoprionodon porosus,Heteroconger longissimus,YES,YES
+Rhizoprionodon porosus,Holocentrus adscensionis,YES,YES
+Rhizoprionodon porosus,Holocentrus rufus,YES,YES
+Rhizoprionodon porosus,Hypoatherina harringtonensis,YES,YES
+Rhizoprionodon porosus,Hypoplectrus aberrans,YES,YES
+Rhizoprionodon porosus,Hypoplectrus chlorurus,YES,YES
+Rhizoprionodon porosus,Hypoplectrus nigricans,YES,YES
+Rhizoprionodon porosus,Hypoplectrus puella,YES,YES
+Rhizoprionodon porosus,Hyporhamphus unifasciatus,YES,YES
+Rhizoprionodon porosus,invertebrates,YES,NF
+Rhizoprionodon porosus,invertebrates,YES,NF
+Rhizoprionodon porosus,Lutjanus mahogoni,YES,YES
+Rhizoprionodon porosus,Melichthys niger,YES,YES
+Rhizoprionodon porosus,Microspathodon chrysurus,YES,YES
+Rhizoprionodon porosus,Monacanthus ciliatus,YES,YES
+Rhizoprionodon porosus,Mugil curema,YES,YES
+Rhizoprionodon porosus,Mulloidichthys martinicus,YES,YES
+Rhizoprionodon porosus,Myrichthys breviceps,YES,YES
+Rhizoprionodon porosus,Myrichthys ocellatus,YES,YES
+Rhizoprionodon porosus,Myripristis jacobus,YES,YES
+Rhizoprionodon porosus,Neoniphon marianus,YES,YES
+Rhizoprionodon porosus,Neoniphon vexillarium,YES,YES
+Rhizoprionodon porosus,Odontoscion dentex,YES,YES
+Rhizoprionodon porosus,Oligoplites saurus,YES,YES
+Rhizoprionodon porosus,Ophioblennius atlanticus,YES,YES
+Rhizoprionodon porosus,Opisthonema oglinum,YES,YES
+Rhizoprionodon porosus,Opistognathus aurifrons,YES,YES
+Rhizoprionodon porosus,Opistognathus maxillosus,YES,YES
+Rhizoprionodon porosus,Paranthias furcifer,YES,YES
+Rhizoprionodon porosus,Pareques acuminatus,YES,YES
+Rhizoprionodon porosus,Pempheris schomburgkii,YES,YES
+Rhizoprionodon porosus,Phaeoptyx conklini,YES,YES
+Rhizoprionodon porosus,Platybelone argalus,YES,YES
+Rhizoprionodon porosus,Priacanthus arenatus,YES,YES
+Rhizoprionodon porosus,Prognathodes aculeatus,YES,YES
+Rhizoprionodon porosus,Pseudupeneus maculatus,YES,YES
+Rhizoprionodon porosus,Rypticus saponaceus,YES,YES
+Rhizoprionodon porosus,Sargocentron coruscum,YES,YES
+Rhizoprionodon porosus,Scartella cristata,YES,YES
+Rhizoprionodon porosus,Scarus iseri,YES,YES
+Rhizoprionodon porosus,Scarus taeniopterus,YES,YES
+Rhizoprionodon porosus,Scorpaena grandicornis,YES,YES
+Rhizoprionodon porosus,Scorpaenodes caribbaeus,YES,YES
+Rhizoprionodon porosus,Serranus tigrinus,YES,YES
+Rhizoprionodon porosus,Sparisoma aurofrenatum,YES,YES
+Rhizoprionodon porosus,Sparisoma radians,YES,YES
+Rhizoprionodon porosus,Sphoeroides spengleri,YES,YES
+Rhizoprionodon porosus,Stegastes fuscus,YES,YES
+Rhizoprionodon porosus,Stegastes leucostictus,YES,YES
+Rhizoprionodon porosus,Stegastes planifrons,YES,YES
+Rhizoprionodon porosus,Stegastes variabilis,YES,YES
+Rhizoprionodon porosus,Strongylura timucu,YES,YES
+Rhizoprionodon porosus,Synodus foetens,YES,YES
+Rhizoprionodon porosus,Synodus synodus,YES,YES
+Rhizoprionodon porosus,Thalassoma bifasciatum,YES,YES
+Rhizoprionodon porosus,Xyrichtys novacula,YES,YES
+Rhizoprionodon porosus,Xyrichtys splendens,YES,YES
+Rypticus saponaceus,Coryphopterus glaucofraenum,YES,YES
+Rypticus saponaceus,Elacatinus evelynae,YES,YES
+Rypticus saponaceus,Gnatholepis thompsoni,YES,YES
+Rypticus saponaceus,Halichoeres poeyi,YES,YES
+Rypticus saponaceus,invertebrates,YES,NF
+Rypticus saponaceus,invertebrates,YES,NF
+Rypticus saponaceus,invertebrates,YES,NF
+Rypticus saponaceus,Thalassoma bifasciatum,YES,YES
+Sargocentron coruscum,invertebrates,YES,NF
+Sargocentron coruscum,invertebrates,YES,NF
+Scartella cristata,detritus,YES,NF
+Scartella cristata,invertebrates,YES,NF
+Scartella cristata,plants/algae,YES,NF
+Scartella cristata,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Scarus coelestinus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Scarus coelestinus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Scarus coelestinus,invertebrates,YES,NF
+Scarus coelestinus,invertebrates,YES,NF
+Scarus coelestinus,invertebrates,YES,NF
+Scarus coelestinus,invertebrates,YES,NF
+Scarus coelestinus,invertebrates,YES,NF
+Scarus coelestinus,invertebrates,YES,NF
+Scarus coelestinus,invertebrates,YES,NF
+Scarus coelestinus,invertebrates,YES,NF
+Scarus coelestinus,invertebrates,YES,NF
+Scarus coelestinus,plankton,YES,NF
+Scarus coelestinus,plants/algae,YES,NF
+Scarus coelestinus,plants/algae,YES,NF
+Scarus guacamaia,plants/algae,YES,NF
+Scarus iseri,plants/algae,YES,NF
+Scarus taeniopterus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Scarus taeniopterus,plants/algae,YES,NF
+Scarus vetula,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Scarus vetula,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Scarus vetula,plants/algae,YES,NF
+Scarus vetula,plants/algae,YES,NF
+Scomberomorus cavalla,Alphestes afer,YES,YES
+Scomberomorus cavalla,Brachygenys chrysargyreum,YES,YES
+Scomberomorus cavalla,Cephalopholis cruentata,YES,YES
+Scomberomorus cavalla,Cephalopholis fulva,YES,YES
+Scomberomorus cavalla,Epinephelus adscensionis,YES,YES
+Scomberomorus cavalla,Epinephelus guttatus,YES,YES
+Scomberomorus cavalla,Epinephelus striatus,YES,YES
+Scomberomorus cavalla,Euthynnus alletteratus,YES,YES
+Scomberomorus cavalla,Haemulon album,YES,YES
+Scomberomorus cavalla,Haemulon aurolineatum,YES,YES
+Scomberomorus cavalla,Haemulon carbonarium,YES,YES
+Scomberomorus cavalla,Haemulon flavolineatum,YES,YES
+Scomberomorus cavalla,Haemulon macrostomum,YES,YES
+Scomberomorus cavalla,Haemulon parra,YES,YES
+Scomberomorus cavalla,Haemulon plumierii,YES,YES
+Scomberomorus cavalla,Haemulon sciurus,YES,YES
+Scomberomorus cavalla,Harengula clupeola,YES,YES
+Scomberomorus cavalla,Harengula humeralis,YES,YES
+Scomberomorus cavalla,Hemiramphus balao,YES,YES
+Scomberomorus cavalla,Hemiramphus brasiliensis,YES,YES
+Scomberomorus cavalla,Hyporhamphus unifasciatus,YES,YES
+Scomberomorus cavalla,invertebrates,YES,NF
+Scomberomorus cavalla,invertebrates,YES,NF
+Scomberomorus cavalla,invertebrates,YES,NF
+Scomberomorus cavalla,Lutjanus analis,YES,YES
+Scomberomorus cavalla,Lutjanus apodus,YES,YES
+Scomberomorus cavalla,Lutjanus cyanopterus,YES,YES
+Scomberomorus cavalla,Lutjanus griseus,YES,YES
+Scomberomorus cavalla,Lutjanus jocu,YES,YES
+Scomberomorus cavalla,Lutjanus mahogoni,YES,YES
+Scomberomorus cavalla,Lutjanus synagris,YES,YES
+Scomberomorus cavalla,Mugil curema,YES,YES
+Scomberomorus cavalla,Mycteroperca tigris,YES,YES
+Scomberomorus cavalla,Mycteroperca venenosa,YES,YES
+Scomberomorus cavalla,Ocyurus chrysurus,YES,YES
+Scomberomorus cavalla,Opisthonema oglinum,YES,YES
+Scomberomorus cavalla,Paranthias furcifer,YES,YES
+Scomberomorus cavalla,Scomberomorus cavalla,YES,YES
+Scomberomorus cavalla,Scomberomorus regalis,YES,YES
+Scomberomorus cavalla,Serranus tigrinus,YES,YES
+Scomberomorus regalis,Anchoa hepsetus,YES,YES
+Scomberomorus regalis,Atherinomorus stipes,YES,YES
+Scomberomorus regalis,Azurina cyanea,YES,YES
+Scomberomorus regalis,Azurina multilineata,YES,YES
+Scomberomorus regalis,Bodianus rufus,YES,YES
+Scomberomorus regalis,Caranx ruber,YES,YES
+Scomberomorus regalis,Clepticus parrae,YES,YES
+Scomberomorus regalis,Haemulon vittatum,YES,YES
+Scomberomorus regalis,Halichoeres bivittatus,YES,YES
+Scomberomorus regalis,Halichoeres garnoti,YES,YES
+Scomberomorus regalis,Halichoeres maculipinna,YES,YES
+Scomberomorus regalis,Halichoeres poeyi,YES,YES
+Scomberomorus regalis,Halichoeres radiatus,YES,YES
+Scomberomorus regalis,Harengula clupeola,YES,YES
+Scomberomorus regalis,Harengula humeralis,YES,YES
+Scomberomorus regalis,Hemiramphus brasiliensis,YES,YES
+Scomberomorus regalis,Hypoatherina harringtonensis,YES,YES
+Scomberomorus regalis,Hyporhamphus unifasciatus,YES,YES
+Scomberomorus regalis,invertebrates,YES,NF
+Scomberomorus regalis,invertebrates,YES,NF
+Scomberomorus regalis,Lachnolaimus maximus,YES,YES
+Scomberomorus regalis,Opisthonema oglinum,YES,YES
+Scomberomorus regalis,Platybelone argalus,YES,YES
+Scomberomorus regalis,Selar crumenophthalmus,YES,YES
+Scomberomorus regalis,Strongylura timucu,YES,YES
+Scomberomorus regalis,Thalassoma bifasciatum,YES,YES
+Scomberomorus regalis,Tylosurus acus,YES,YES
+Scomberomorus regalis,Tylosurus crocodilus,YES,YES
+Scomberomorus regalis,Xyrichtys novacula,YES,YES
+Scomberomorus regalis,Xyrichtys splendens,YES,YES
+Scorpaena brasiliensis,invertebrates,YES,NF
+Scorpaena brasiliensis,invertebrates,YES,NF
+Scorpaena brasiliensis,invertebrates,YES,NF
+Scorpaena grandicornis,invertebrates,YES,NF
+Scorpaena inermis,invertebrates,YES,NF
+Scorpaena inermis,invertebrates,YES,NF
+Scorpaena inermis,invertebrates,YES,NF
+Scorpaena plumieri,Acanthurus bahianus,YES,YES
+Scorpaena plumieri,Acanthurus chirurgus,YES,YES
+Scorpaena plumieri,Acanthurus coeruleus,YES,YES
+Scorpaena plumieri,Heteroconger longissimus,YES,YES
+Scorpaena plumieri,Hyporhamphus unifasciatus,YES,YES
+Scorpaena plumieri,invertebrates,YES,NF
+Scorpaena plumieri,invertebrates,YES,NF
+Scorpaena plumieri,invertebrates,YES,NF
+Scorpaena plumieri,invertebrates,YES,NF
+Scorpaenodes caribbaeus,Holacanthus ciliaris,YES,YES
+Scorpaenodes caribbaeus,Holacanthus tricolor,YES,YES
+Scorpaenodes caribbaeus,invertebrates,YES,NF
+Scorpaenodes caribbaeus,invertebrates,YES,NF
+Selar crumenophthalmus,invertebrates,YES,NF
+Selar crumenophthalmus,detritus,YES,NF
+Selar crumenophthalmus,plankton,YES,NF
+Seriola dumerili,Balistes vetula,YES,YES
+Seriola dumerili,Calamus bajonado,YES,YES
+Seriola dumerili,Calamus calamus,YES,YES
+Seriola dumerili,Calamus pennatula,YES,YES
+Seriola dumerili,Canthidermis sufflamen,YES,YES
+Seriola dumerili,Caranx ruber,YES,YES
+Seriola dumerili,Haemulon aurolineatum,YES,YES
+Seriola dumerili,Heteropriacanthus cruentatus,YES,YES
+Seriola dumerili,Melichthys niger,YES,YES
+Seriola dumerili,invertebrates,YES,NF
+Seriola dumerili,plankton,YES,NF
+Serranus tigrinus,invertebrates,YES,NF
+Serranus tigrinus,invertebrates,YES,NF
+Serranus tigrinus,invertebrates,YES,NF
+Sparisoma aurofrenatum,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Sparisoma aurofrenatum,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Sparisoma aurofrenatum,Hypoatherina harringtonensis,YES,YES
+Sparisoma aurofrenatum,plants/algae,YES,NF
+Sparisoma aurofrenatum,plants/algae,YES,NF
+Sparisoma chrysopterum,plants/algae,YES,NF
+Sparisoma chrysopterum,plankton,YES,NF
+Sparisoma radians,plants/algae,YES,NF
+Sparisoma rubripinne,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Sparisoma rubripinne,plants/algae,YES,NF
+Sparisoma viride,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Sparisoma viride,plants/algae,YES,NF
+Sparisoma viride,plants/algae,YES,NF
+Sphoeroides spengleri,detritus,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,invertebrates,YES,NF
+Sphoeroides spengleri,plants/algae,YES,NF
+Sphyraena barracuda,Acanthurus bahianus,YES,YES
+Sphyraena barracuda,Atherinomorus stipes,YES,YES
+Sphyraena barracuda,Brachygenys chrysargyreum,YES,YES
+Sphyraena barracuda,Canthigaster rostrata,YES,YES
+Sphyraena barracuda,Caranx bartholomaei,YES,YES
+Sphyraena barracuda,Caranx latus,YES,YES
+Sphyraena barracuda,Caranx ruber,YES,YES
+Sphyraena barracuda,Decapterus punctatus,YES,YES
+Sphyraena barracuda,Diodon holocanthus,YES,YES
+Sphyraena barracuda,Diodon hystrix,YES,YES
+Sphyraena barracuda,Echidna catenata,YES,YES
+Sphyraena barracuda,Haemulon album,YES,YES
+Sphyraena barracuda,Haemulon aurolineatum,YES,YES
+Sphyraena barracuda,Haemulon carbonarium,YES,YES
+Sphyraena barracuda,Haemulon flavolineatum,YES,YES
+Sphyraena barracuda,Haemulon macrostomum,YES,YES
+Sphyraena barracuda,Haemulon parra,YES,YES
+Sphyraena barracuda,Haemulon plumierii,YES,YES
+Sphyraena barracuda,Haemulon sciurus,YES,YES
+Sphyraena barracuda,Harengula clupeola,YES,YES
+Sphyraena barracuda,Harengula humeralis,YES,YES
+Sphyraena barracuda,Hyporhamphus unifasciatus,YES,YES
+Sphyraena barracuda,invertebrates,YES,NF
+Sphyraena barracuda,invertebrates,YES,NF
+Sphyraena barracuda,Ocyurus chrysurus,YES,YES
+Sphyraena barracuda,Oligoplites saurus,YES,YES
+Sphyraena barracuda,Opisthonema oglinum,YES,YES
+Sphyraena barracuda,Platybelone argalus,YES,YES
+Sphyraena barracuda,Scarus coelestinus,YES,YES
+Sphyraena barracuda,Scarus guacamaia,YES,YES
+Sphyraena barracuda,Scarus iseri,YES,YES
+Sphyraena barracuda,Scarus taeniopterus,YES,YES
+Sphyraena barracuda,Scarus vetula,YES,YES
+Sphyraena barracuda,Selar crumenophthalmus,YES,YES
+Sphyraena barracuda,Seriola dumerili,YES,YES
+Sphyraena barracuda,Sparisoma aurofrenatum,YES,YES
+Sphyraena barracuda,Sparisoma chrysopterum,YES,YES
+Sphyraena barracuda,Sparisoma radians,YES,YES
+Sphyraena barracuda,Sparisoma rubripinne,YES,YES
+Sphyraena barracuda,Sparisoma viride,YES,YES
+Sphyraena barracuda,Sphyraena picudilla,YES,YES
+Sphyraena barracuda,Strongylura timucu,YES,YES
+Sphyraena barracuda,Synodus foetens,YES,YES
+Sphyraena barracuda,Synodus intermedius,YES,YES
+Sphyraena barracuda,Synodus synodus,YES,YES
+Sphyraena barracuda,Trachinotus falcatus,YES,YES
+Sphyraena barracuda,Tylosurus acus,YES,YES
+Sphyraena barracuda,Tylosurus crocodilus,YES,YES
+Sphyraena barracuda,plankton,YES,NF
+Sphyraena picudilla,Hypoatherina harringtonensis,YES,YES
+Sphyraena picudilla,invertebrates,YES,NF
+Sphyrna lewini,Aetobatus narinari,YES,YES
+Sphyrna lewini,Anchoa hepsetus,YES,YES
+Sphyrna lewini,Anchoa lyolepis,YES,YES
+Sphyrna lewini,Atherinomorus stipes,YES,YES
+Sphyrna lewini,Caranx bartholomaei,YES,YES
+Sphyrna lewini,Caranx latus,YES,YES
+Sphyrna lewini,Caranx ruber,YES,YES
+Sphyrna lewini,Carcharhinus acronotus,YES,YES
+Sphyrna lewini,Carcharhinus falciformis,YES,YES
+Sphyrna lewini,Carcharhinus leucas,YES,YES
+Sphyrna lewini,Carcharhinus limbatus,YES,YES
+Sphyrna lewini,Carcharhinus longimanus,YES,YES
+Sphyrna lewini,Carcharhinus perezii,YES,YES
+Sphyrna lewini,Decapterus punctatus,YES,YES
+Sphyrna lewini,Euthynnus alletteratus,YES,YES
+Sphyrna lewini,Harengula clupeola,YES,YES
+Sphyrna lewini,Harengula humeralis,YES,YES
+Sphyrna lewini,Hemiramphus balao,YES,YES
+Sphyrna lewini,Hemiramphus brasiliensis,YES,YES
+Sphyrna lewini,Hypanus americanus,YES,YES
+Sphyrna lewini,Hypoatherina harringtonensis,YES,YES
+Sphyrna lewini,Hyporhamphus unifasciatus,YES,YES
+Sphyrna lewini,invertebrates,YES,NF
+Sphyrna lewini,invertebrates,YES,NF
+Sphyrna lewini,Megalops atlanticus,YES,YES
+Sphyrna lewini,Mustelus canis,YES,YES
+Sphyrna lewini,Negaprion brevirostris,YES,YES
+Sphyrna lewini,Oligoplites saurus,YES,YES
+Sphyrna lewini,Opisthonema oglinum,YES,YES
+Sphyrna lewini,Platybelone argalus,YES,YES
+Sphyrna lewini,Rhizoprionodon porosus,YES,YES
+Sphyrna lewini,Scomberomorus cavalla,YES,YES
+Sphyrna lewini,Scomberomorus regalis,YES,YES
+Sphyrna lewini,Selar crumenophthalmus,YES,YES
+Sphyrna lewini,Seriola dumerili,YES,YES
+Sphyrna lewini,Sphyraena barracuda,YES,YES
+Sphyrna lewini,Sphyraena picudilla,YES,YES
+Sphyrna lewini,Sphyrna tiburo,YES,YES
+Sphyrna lewini,Strongylura timucu,YES,YES
+Sphyrna lewini,Trachinotus falcatus,YES,YES
+Sphyrna lewini,Trachinotus goodei,YES,YES
+Sphyrna lewini,Tylosurus acus,YES,YES
+Sphyrna lewini,Tylosurus crocodilus,YES,YES
+Sphyrna tiburo,Abudefduf saxatilis,YES,YES
+Sphyrna tiburo,Abudefduf taurus,YES,YES
+Sphyrna tiburo,Acanthurus bahianus,YES,YES
+Sphyrna tiburo,Acanthurus chirurgus,YES,YES
+Sphyrna tiburo,Acanthurus coeruleus,YES,YES
+Sphyrna tiburo,Amblycirrhitus pinos,YES,YES
+Sphyrna tiburo,Anchoa hepsetus,YES,YES
+Sphyrna tiburo,Anchoa lyolepis,YES,YES
+Sphyrna tiburo,Anisotremus virginicus,YES,YES
+Sphyrna tiburo,Antennarius multiocellatus,YES,YES
+Sphyrna tiburo,Antennarius striatus,YES,YES
+Sphyrna tiburo,Apogon maculatus,YES,YES
+Sphyrna tiburo,Atherinomorus stipes,YES,YES
+Sphyrna tiburo,Aulostomus maculatus,YES,YES
+Sphyrna tiburo,Azurina cyanea,YES,YES
+Sphyrna tiburo,Azurina multilineata,YES,YES
+Sphyrna tiburo,Brachygenys chrysargyreum,YES,YES
+Sphyrna tiburo,Cantherhines pullus,YES,YES
+Sphyrna tiburo,Cephalopholis cruentata,YES,YES
+Sphyrna tiburo,Cephalopholis fulva,YES,YES
+Sphyrna tiburo,Chaetodon capistratus,YES,YES
+Sphyrna tiburo,Chaetodon sedentarius,YES,YES
+Sphyrna tiburo,Chaetodon striatus,YES,YES
+Sphyrna tiburo,Clepticus parrae,YES,YES
+Sphyrna tiburo,Diplodus caudimacula,YES,YES
+Sphyrna tiburo,Echidna catenata,YES,YES
+Sphyrna tiburo,Eques lanceolatus,YES,YES
+Sphyrna tiburo,Equetus punctatus,YES,YES
+Sphyrna tiburo,Eucinostomus argenteus,YES,YES
+Sphyrna tiburo,Gerres cinereus,YES,YES
+Sphyrna tiburo,Gramma loreto,YES,YES
+Sphyrna tiburo,Gramma melacara,YES,YES
+Sphyrna tiburo,Gymnothorax vicinus,YES,YES
+Sphyrna tiburo,Haemulon aurolineatum,YES,YES
+Sphyrna tiburo,Haemulon carbonarium,YES,YES
+Sphyrna tiburo,Haemulon flavolineatum,YES,YES
+Sphyrna tiburo,Haemulon vittatum,YES,YES
+Sphyrna tiburo,Halichoeres bivittatus,YES,YES
+Sphyrna tiburo,Halichoeres garnoti,YES,YES
+Sphyrna tiburo,Halichoeres maculipinna,YES,YES
+Sphyrna tiburo,Halichoeres radiatus,YES,YES
+Sphyrna tiburo,Harengula clupeola,YES,YES
+Sphyrna tiburo,Harengula humeralis,YES,YES
+Sphyrna tiburo,Hemiramphus balao,YES,YES
+Sphyrna tiburo,Hemiramphus brasiliensis,YES,YES
+Sphyrna tiburo,Heteroconger longissimus,YES,YES
+Sphyrna tiburo,Holocentrus adscensionis,YES,YES
+Sphyrna tiburo,Holocentrus rufus,YES,YES
+Sphyrna tiburo,Hypoatherina harringtonensis,YES,YES
+Sphyrna tiburo,Hypoplectrus aberrans,YES,YES
+Sphyrna tiburo,Hypoplectrus chlorurus,YES,YES
+Sphyrna tiburo,Hypoplectrus nigricans,YES,YES
+Sphyrna tiburo,Hypoplectrus puella,YES,YES
+Sphyrna tiburo,Hyporhamphus unifasciatus,YES,YES
+Sphyrna tiburo,invertebrates,YES,NF
+Sphyrna tiburo,invertebrates,YES,NF
+Sphyrna tiburo,invertebrates,YES,NF
+Sphyrna tiburo,invertebrates,YES,NF
+Sphyrna tiburo,Labrisomus nuchipinnis,YES,YES
+Sphyrna tiburo,Lutjanus mahogoni,YES,YES
+Sphyrna tiburo,Melichthys niger,YES,YES
+Sphyrna tiburo,Microspathodon chrysurus,YES,YES
+Sphyrna tiburo,Monacanthus ciliatus,YES,YES
+Sphyrna tiburo,Mugil curema,YES,YES
+Sphyrna tiburo,Mulloidichthys martinicus,YES,YES
+Sphyrna tiburo,Myrichthys breviceps,YES,YES
+Sphyrna tiburo,Myrichthys ocellatus,YES,YES
+Sphyrna tiburo,Myripristis jacobus,YES,YES
+Sphyrna tiburo,Neoniphon marianus,YES,YES
+Sphyrna tiburo,Neoniphon vexillarium,YES,YES
+Sphyrna tiburo,Odontoscion dentex,YES,YES
+Sphyrna tiburo,Oligoplites saurus,YES,YES
+Sphyrna tiburo,Ophioblennius atlanticus,YES,YES
+Sphyrna tiburo,Opisthonema oglinum,YES,YES
+Sphyrna tiburo,Opistognathus aurifrons,YES,YES
+Sphyrna tiburo,Opistognathus maxillosus,YES,YES
+Sphyrna tiburo,Paranthias furcifer,YES,YES
+Sphyrna tiburo,Pareques acuminatus,YES,YES
+Sphyrna tiburo,Pempheris schomburgkii,YES,YES
+Sphyrna tiburo,Phaeoptyx conklini,YES,YES
+Sphyrna tiburo,Platybelone argalus,YES,YES
+Sphyrna tiburo,Priacanthus arenatus,YES,YES
+Sphyrna tiburo,Prognathodes aculeatus,YES,YES
+Sphyrna tiburo,Pseudupeneus maculatus,YES,YES
+Sphyrna tiburo,Rypticus saponaceus,YES,YES
+Sphyrna tiburo,Sargocentron coruscum,YES,YES
+Sphyrna tiburo,Scartella cristata,YES,YES
+Sphyrna tiburo,Scarus iseri,YES,YES
+Sphyrna tiburo,Scarus taeniopterus,YES,YES
+Sphyrna tiburo,Scorpaena grandicornis,YES,YES
+Sphyrna tiburo,Scorpaenodes caribbaeus,YES,YES
+Sphyrna tiburo,Serranus tigrinus,YES,YES
+Sphyrna tiburo,Sparisoma aurofrenatum,YES,YES
+Sphyrna tiburo,Sparisoma radians,YES,YES
+Sphyrna tiburo,Sphoeroides spengleri,YES,YES
+Sphyrna tiburo,Stegastes fuscus,YES,YES
+Sphyrna tiburo,Stegastes leucostictus,YES,YES
+Sphyrna tiburo,Stegastes planifrons,YES,YES
+Sphyrna tiburo,Stegastes variabilis,YES,YES
+Sphyrna tiburo,Strongylura timucu,YES,YES
+Sphyrna tiburo,Synodus foetens,YES,YES
+Sphyrna tiburo,Synodus synodus,YES,YES
+Sphyrna tiburo,Thalassoma bifasciatum,YES,YES
+Sphyrna tiburo,Xyrichtys novacula,YES,YES
+Sphyrna tiburo,Xyrichtys splendens,YES,YES
+Sphyrna tiburo,plants/algae,YES,NF
+Stegastes fuscus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Stegastes fuscus,detritus,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,invertebrates,YES,NF
+Stegastes fuscus,plants/algae,YES,NF
+Stegastes fuscus,plants/algae,YES,NF
+Stegastes fuscus,gelatinous animals,YES,NF
+Stegastes leucostictus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Stegastes leucostictus,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Stegastes leucostictus,detritus,YES,NF
+Stegastes leucostictus,invertebrates,YES,NF
+Stegastes leucostictus,invertebrates,YES,NF
+Stegastes leucostictus,invertebrates,YES,NF
+Stegastes leucostictus,invertebrates,YES,NF
+Stegastes leucostictus,invertebrates,YES,NF
+Stegastes leucostictus,invertebrates,YES,NF
+Stegastes leucostictus,invertebrates,YES,NF
+Stegastes leucostictus,invertebrates,YES,NF
+Stegastes leucostictus,plankton,YES,NF
+Stegastes leucostictus,plants/algae,YES,NF
+Stegastes leucostictus,plants/algae,YES,NF
+Stegastes planifrons,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Stegastes planifrons,detritus,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,invertebrates,YES,NF
+Stegastes planifrons,plants/algae,YES,NF
+Stegastes planifrons,plants/algae,YES,NF
+Stegastes planifrons,plankton,YES,NF
+Stegastes variabilis,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Stegastes variabilis,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Stegastes variabilis,coral/sponges/bryozoans/firecoral/tunicates,YES,NF
+Stegastes variabilis,detritus,YES,NF
+Stegastes variabilis,invertebrates,YES,NF
+Stegastes variabilis,invertebrates,YES,NF
+Stegastes variabilis,invertebrates,YES,NF
+Stegastes variabilis,invertebrates,YES,NF
+Stegastes variabilis,invertebrates,YES,NF
+Stegastes variabilis,invertebrates,YES,NF
+Stegastes variabilis,invertebrates,YES,NF
+Stegastes variabilis,invertebrates,YES,NF
+Stegastes variabilis,plants/algae,YES,NF
+Stegastes variabilis,plants/algae,YES,NF
+Strongylura timucu,Anchoa hepsetus,YES,YES
+Strongylura timucu,Anchoa lyolepis,YES,YES
+Strongylura timucu,Hyporhamphus unifasciatus,YES,YES
+Strongylura timucu,invertebrates,YES,NF
+Synodus foetens,Anchoa hepsetus,YES,YES
+Synodus foetens,Anchoa lyolepis,YES,YES
+Synodus intermedius,Atherinomorus stipes,YES,YES
+Synodus intermedius,Brachygenys chrysargyreum,YES,YES
+Synodus intermedius,Caranx bartholomaei,YES,YES
+Synodus intermedius,Caranx latus,YES,YES
+Synodus intermedius,Caranx ruber,YES,YES
+Synodus intermedius,Decapterus punctatus,YES,YES
+Synodus intermedius,Haemulon album,YES,YES
+Synodus intermedius,Haemulon aurolineatum,YES,YES
+Synodus intermedius,Haemulon carbonarium,YES,YES
+Synodus intermedius,Haemulon flavolineatum,YES,YES
+Synodus intermedius,Haemulon macrostomum,YES,YES
+Synodus intermedius,Haemulon parra,YES,YES
+Synodus intermedius,Haemulon plumierii,YES,YES
+Synodus intermedius,Haemulon sciurus,YES,YES
+Synodus intermedius,Harengula clupeola,YES,YES
+Synodus intermedius,Harengula humeralis,YES,YES
+Synodus intermedius,Hypoatherina harringtonensis,YES,YES
+Synodus intermedius,Hyporhamphus unifasciatus,YES,YES
+Synodus intermedius,invertebrates,YES,NF
+Synodus intermedius,invertebrates,YES,NF
+Synodus intermedius,Oligoplites saurus,YES,YES
+Synodus intermedius,Selar crumenophthalmus,YES,YES
+Synodus intermedius,Seriola dumerili,YES,YES
+Synodus intermedius,Serranus tigrinus,YES,YES
+Synodus intermedius,Trachinotus falcatus,YES,YES
+Synodus intermedius,Trachinotus goodei,YES,YES
+Thalassoma bifasciatum,invertebrates,YES,NF
+Thalassoma bifasciatum,invertebrates,YES,NF
+Thalassoma bifasciatum,invertebrates,YES,NF
+Thalassoma bifasciatum,invertebrates,YES,NF
+Thalassoma bifasciatum,invertebrates,YES,NF
+Thalassoma bifasciatum,invertebrates,YES,NF
+Thalassoma bifasciatum,invertebrates,YES,NF
+Thalassoma bifasciatum,invertebrates,YES,NF
+Thalassoma bifasciatum,invertebrates,YES,NF
+Thalassoma bifasciatum,invertebrates,YES,NF
+Thalassoma bifasciatum,plankton,YES,NF
+Trachinotus falcatus,invertebrates,YES,NF
+Trachinotus falcatus,invertebrates,YES,NF
+Trachinotus falcatus,invertebrates,YES,NF
+Trachinotus falcatus,invertebrates,YES,NF
+Trachinotus falcatus,invertebrates,YES,NF
+Trachinotus falcatus,plankton,YES,NF
+Trachinotus goodei,Anchoa hepsetus,YES,YES
+Trachinotus goodei,Anchoa lyolepis,YES,YES
+Trachinotus goodei,Hyporhamphus unifasciatus,YES,YES
+Trachinotus goodei,invertebrates,YES,NF
+Trachinotus goodei,invertebrates,YES,NF
+Trachinotus goodei,invertebrates,YES,NF
+Trachinotus goodei,invertebrates,YES,NF
+Tylosurus acus,Caranx bartholomaei,YES,YES
+Tylosurus acus,Caranx latus,YES,YES
+Tylosurus acus,Caranx ruber,YES,YES
+Tylosurus acus,Decapterus punctatus,YES,YES
+Tylosurus acus,invertebrates,YES,NF
+Tylosurus acus,Oligoplites saurus,YES,YES
+Tylosurus acus,Selar crumenophthalmus,YES,YES
+Tylosurus acus,Seriola dumerili,YES,YES
+Tylosurus acus,Trachinotus falcatus,YES,YES
+Tylosurus acus,Trachinotus goodei,YES,YES
+Tylosurus acus,Tylosurus acus,YES,YES
+Tylosurus acus,Tylosurus crocodilus,YES,YES
+Tylosurus crocodilus,Acanthurus bahianus,YES,YES
+Tylosurus crocodilus,Anchoa hepsetus,YES,YES
+Tylosurus crocodilus,Anchoa lyolepis,YES,YES
+Tylosurus crocodilus,Harengula humeralis,YES,YES
+Tylosurus crocodilus,invertebrates,YES,NF
+Tylosurus crocodilus,Mugil curema,YES,YES
+Tylosurus crocodilus,plankton,YES,NF
+vertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+vertebrates,coral/sponges/bryozoans/firecoral/tunicates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,invertebrates,NF,NF
+vertebrates,plankton,NF,NF
+vertebrates,plants/algae,NF,NF
+vertebrates,fish,NF,NO
+Xyrichtys novacula,invertebrates,YES,NF
+Xyrichtys novacula,invertebrates,YES,NF
+Xyrichtys novacula,invertebrates,YES,NF
+Xyrichtys novacula,invertebrates,YES,NF
+Xyrichtys novacula,invertebrates,YES,NF
+Xyrichtys novacula,invertebrates,YES,NF
+Xyrichtys novacula,invertebrates,YES,NF
+Xyrichtys splendens,invertebrates,YES,NF
+Xyrichtys splendens,invertebrates,YES,NF
+Xyrichtys splendens,invertebrates,YES,NF
+Xyrichtys splendens,invertebrates,YES,NF
+Xyrichtys splendens,invertebrates,YES,NF
+Xyrichtys splendens,plankton,YES,NF
+Synodus synodus,fish,YES,NO

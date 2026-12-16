@@ -1,0 +1,73 @@
+consumer_name,resource_name,consumer_to_species?,resource_to_species?,reference
+Acanthopagrus australis,invertebrates,YES,NF,
+Acanthopagrus australis,detritus,YES,NF,
+Acanthopagrus australis,plants/algae,YES,NF,
+Acanthopagrus australis,plankton,YES,NF,
+Acanthopagrus australis,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF,
+Ambassis agassizii,plankton,YES,NF,
+Ambassis agassizii,invertebrates,YES,NF,
+Ambassis jacksoniensis,plankton,YES,NF,
+Anguilla australis,Anguilla australis,YES,YES,
+Anguilla australis,invertebrates,YES,NF,
+Anguilla australis,Galaxias maculatus,YES,YES,
+Anguilla australis,Gobiomorphus australis,YES,YES,
+Anguilla australis,Retropinna semoni,YES,YES,
+Anguilla australis,plants/algae,YES,NF,
+Anguilla reinhardtii,Anguilla australis,YES,YES,
+Anguilla reinhardtii,Galaxias maculatus,YES,YES,
+Anguilla reinhardtii,invertebrates,YES,NF,
+Anguilla reinhardtii,Tandanus tandanus,YES,YES,
+Anguilla reinhardtii,detritus,YES,NF,
+Galaxias maculatus,invertebrates,YES,NF,
+Gerres subfasciatus,invertebrates,YES,NF,Fishes of Australia
+Gobiomorphus australis,invertebrates,YES,NF,
+Gobiomorphus coxii,invertebrates,YES,NF,
+Herklotsichthys castelnaui,plankton,YES,NF,
+Hypseleotris compressa,detritus,YES,NF,
+Hypseleotris compressa,invertebrates,YES,NF,
+Hypseleotris galii,invertebrates,YES,NF,
+Leiopotherapon unicolor,plants/algae,YES,NF,
+Leiopotherapon unicolor,invertebrates,YES,NF,
+Macquaria colonorum,invertebrates,YES,NF,
+Macquaria novemaculeata,invertebrates,YES,NF,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,Gobiomorphus australis,YES,YES,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,Gobiomorphus coxii,YES,YES,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,Hypseleotris compressa,YES,YES,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,Hypseleotris galii,YES,YES,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,Philypnodon grandiceps,YES,YES,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,Retropinna semoni,YES,YES,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,Potamalosa richmondia,YES,YES,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,Mugil cephalus,YES,YES,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,Anguilla australis,YES,YES,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,Anguilla reinhardtii,YES,YES,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,vertebrates,YES,NF,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Macquaria novemaculeata,plants/algae,YES,NF,"Harris, J.H., 1985. Diet of the Australian bass, Macquaria novemaculeata (Perciformes: Percichthyidae), in the Sydney basin. Marine and Freshwater Research, 36(2), pp.219-234.; Smith, J.A., Baumgartner, L.J., Suthers, I.M. and Taylor, M.D., 2011. Generalist niche, specialist strategy: the diet of an Australian percichthyid. Journal of fish Biology, 78(4), pp.1183-1199."
+Mugil cephalus,plankton,YES,NF,
+Mugil cephalus,invertebrates,YES,NF,
+Mugil cephalus,detritus,YES,NF,
+Mugil cephalus,plants/algae,YES,NF,
+Mugil cephalus,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF,
+Myxus petardi,plankton,YES,NF,
+Myxus petardi,detritus,YES,NF,
+Myxus petardi,plants/algae,YES,NF,Fishes of Australia
+Myxus petardi,invertebrates,YES,NF,Fishes of Australia
+Notesthes robusta,invertebrates,YES,NF,
+Notesthes robusta,plants/algae,YES,NF,
+Notesthes robusta,fish,YES,NO,
+Philypnodon grandiceps,invertebrates,YES,NF,
+Philypnodon grandiceps,fish,YES,NO,
+Philypnodon macrostomus,invertebrates,YES,NF,
+Platycephalus fuscus,invertebrates,YES,NF,
+Platycephalus fuscus,fish,YES,NO,
+Potamalosa richmondia,invertebrates,YES,NF,
+Pseudomugil signifer,invertebrates,YES,NF,
+Pseudomugil signifer,detritus,YES,NF,
+Pseudomugil signifer,plankton,YES,NF,
+Redigobius macrostoma,invertebrates,YES,NF,museumsvictoria.com.au
+Retropinna semoni,invertebrates,YES,NF,
+Retropinna semoni,plants/algae,YES,NF,
+Retropinna semoni,plankton,YES,NF,
+Tandanus tandanus,invertebrates,YES,NF,
+Tandanus tandanus,detritus,YES,NF,
+Tandanus tandanus,fish,YES,NO,
+Tandanus tandanus,plants/algae,YES,NF,

@@ -1,0 +1,59 @@
+﻿consumer_name,resource_name,consumer_to_species?,resource_to_species?
+Sprattus sprattus,plankton,YES,NF
+Clupea harengus,plankton,YES,NF
+Clupea harengus,invertebrates,YES,NF
+Clupea harengus,fish,YES,NO
+Clupea harengus,detritus,YES,NF
+Anguilla anguilla,invertebrates,YES,NF
+Anguilla anguilla,plankton,YES,NF
+Anguilla anguilla,fish,YES,NO
+Anguilla anguilla,gelatinous animals,YES,NF
+Syngnathus rostellatus,invertebrates,YES,NF
+Syngnathus rostellatus,plankton,YES,NF
+Pollachius virens,Pomatoschistus microps,YES,YES
+Pollachius virens,invertebrates,YES,NF
+Pollachius virens,plankton,YES,NF
+Pollachius virens,gelatinous animals,YES,NF
+Pollachius virens,coral/sponges/bryozoans/firecoral/tunicatesns/firecoral/tunicates,YES,NF
+Ciliata mustela,invertebrates,YES,NF
+Ciliata mustela,plankton,YES,NF
+Ciliata mustela,fish,YES,NO
+Ammodytes tobianus,invertebrates,YES,NF
+Ammodytes tobianus,plankton,YES,NF
+Pholis gunnellus,invertebrates,YES,NF
+Pholis gunnellus,plankton,YES,NF
+Pholis gunnellus,plants/algae,YES,NF
+Zoarces viviparus,invertebrates,YES,NF
+Zoarces viviparus,plankton,YES,NF
+Pomatoschistus minutus,invertebrates,YES,NF
+Pomatoschistus minutus,plankton,YES,NF
+Pomatoschistus minutus,fish,YES,NO
+Pomatoschistus microps,Pomatoschistus minutus,YES,YES
+Pomatoschistus microps,Pomatoschistus microps,YES,YES
+Pomatoschistus microps,invertebrates,YES,NF
+Pomatoschistus microps,plankton,YES,NF
+Myxocephalus scorpius,Pomatoschistus microps,YES,YES
+Myxocephalus scorpius,invertebrates,YES,NF
+Myxocephalus scorpius,plankton,YES,NF
+Agonus cataphractus,invertebrates,YES,NF
+Gasterosteus aculeatus,invertebrates,YES,NF
+Gasterosteus aculeatus,fish,YES,NO
+Gasterosteus aculeatus,plants/algae,YES,NF
+Pleuronectes platessa,invertebrates,YES,NF
+Pleuronectes platessa,plankton,YES,NF
+Pleuronectes platessa,Pomatoschistus minutus,YES,YES
+Platichthys flesus,Sprattus sprattus,YES,YES
+Platichthys flesus,Clupea harengus,YES,YES
+Platichthys flesus,Ammodytes tobianus,YES,YES
+Platichthys flesus,Pomatoschistus microps,YES,YES
+Platichthys flesus,Myxocephalus scorpius,YES,YES
+Platichthys flesus,Pleuronectes platessa,YES,YES
+Platichthys flesus,Platichthys flesus,YES,YES
+Platichthys flesus,invertebrates,YES,NF
+Platichthys flesus,plants/algae,YES,NF
+Salmo trutta,invertebrates,YES,NF
+Salmo trutta,Sprattus sprattus,YES,YES
+Salmo trutta,Clupea harengus,YES,YES
+Salmo trutta,Gasterosteus aculeatus,YES,YES
+Salmo trutta,plankton,YES,NF
+,,,
