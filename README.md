@@ -1,4 +1,5 @@
 # Similarity in fish trophic associations across deep time despite taxonomic and trait turnover
+<img align="right" src="www/elpistostegeTransp.png" width="400" style="margin-top: 20px"></a>
 
 Analysis code for predicting Devonian fish interactions and broad diet/resource-group use from modern fish interaction networks, trait data, and Devonian fossil traits.
 
@@ -260,7 +261,6 @@ For interactive inspection instead of PDF output, omit the `pdf()`/`dev.off()` w
 When modifying plot code inside script 4, run the analysis through the point where the required object is created, then select only the plotting block and click **Run**. For example, the first diet-breadth plot uses `yvals`, the second uses `yvals2`, and the resource-group plots use `yvals3` and `yvals4`. The latter two are created during the same script run and are not currently saved as standalone RDS files.
 
 ## validation and troubleshooting
-<img align="right" src="www/elpistostegeTransp.png" width="400" style="margin-top: 20px"></a>
 
 Run the focused smoke tests from the repository root:
 
