@@ -1,5 +1,6 @@
 figs/*
 out/*
+tests/*
 scripts/legacy_scripts/*
 scripts/1_combine and tidy modern interactions.R
 scripts/2_trait_imputation.R
