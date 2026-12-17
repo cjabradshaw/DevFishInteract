@@ -1,5 +1,5 @@
 # Similarity in fish trophic associations across deep time despite taxonomic and trait turnover
-<img align="right" src="www/elpistostegeTransp.png" width="400" style="margin-top: 20px"></a>
+<img align="right" src="www/elpistostegeTransp.png" width="300" style="margin-top: 20px"></a>
 
 Analysis code for predicting Devonian fish interactions and broad diet/resource-group use from modern fish interaction networks, trait data, and Devonian fossil traits.
 
